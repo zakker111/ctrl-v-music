@@ -4,6 +4,8 @@ Songs by CTRL-V with a simple mobile-friendly player page.
 
 Live page: https://zakker111.github.io/ctrl-v-music/
 
+Every song card shows the key (for example `A minor`, `D major`). If you ask for a song on the page in major or minor, the assistant edits the card and the page and publishes it.
+
 ## Song of the day — one new song every day
 
 The page has a **Song of the day** section at the top. A scheduled GitHub Actions workflow (`.github/workflows/daily-song.yml`, every day at 06:00 UTC, plus manual runs) renders one new instrumental song and commits its card and MP3 to `index.html` and `audio/`. Each song lands in the list with its date, e.g. `audio/daily-<style>-<YYYYMMDD>.mp3`.
