@@ -58,11 +58,12 @@ Three fast, silly 16-bit chip instrumentals with heavy bass and odd beats. Short
 | Song | Style | Key | BPM | Length | Listen |
 |------|-------|-----|-----|--------|--------|
 | PRESS PLAY | 16-bit arcade banger | A minor | 176 | 1:11 | [audio/press-play.mp3](audio/press-play.mp3) |
-| STAY UP | 16-bit all-night bounce | E minor | 168 | 1:14 | [audio/stay-up.mp3](audio/stay-up.mp3) |
+| STAY UP | 16-bit hardcore all-night bounce (v2) | E minor | 184 | 1:18 | [audio/stay-up.mp3](audio/stay-up.mp3) |
 | STAY DRUNK | 16-bit limping wobble | D minor | 160 | 1:18 | [audio/stay-drunk.mp3](audio/stay-drunk.mp3) |
 
 - Code: `studio/bangers.py`, `make_bangers.py`, `bin/ctrlv-bangers`. Files: `songs/CTRL-V_PRESS_PLAY.*`, `CTRL-V_STAY_UP.*`, `CTRL-V_STAY_DRUNK.*`.
-- Bass: PRESS PLAY `arcade_bass` (16th gallop), STAY UP `roll_bass` (rolling 16ths), STAY DRUNK `drunk_bass` (slur + wobble). Big sub under all three (low end 20-250 Hz: -2.16 / -0.90 / -0.85 dB rel).
+- Bass: PRESS PLAY `arcade_bass` (16th gallop), STAY UP `roll_bass` (rolling 16ths), STAY DRUNK `drunk_bass` (slur + wobble). Big sub under all three (low end 20-250 Hz: -2.16 / -0.91 / -0.85 dB rel).
+- STAY UP v2: 184 BPM, 60 bars, new `final` part, harder kick, offbeat handclaps, snare roll + riser into the bang. Uses the UPLIFT hardcore voices: `power_stab` (hardcore chord stab), `menace_bass` (dark growl riff in intro bars 2-3 and the break) and `siren`, plus a +12 lead, arp and bass layer in the final. Same link: [audio/stay-up.mp3](audio/stay-up.mp3).
 - Checks: 7/7 pass for each (length, 0 clips, true peak, loudness, stereo correlation, MIDI notes, big bass >= -2.5 dB rel).
 
 ## WTF_MACHINE — rough 8-bit NES-style banger
