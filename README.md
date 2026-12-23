@@ -17,6 +17,18 @@ Six checks guard every song: length >= 60 s, 0 clipped samples, MP3 true peak <=
 - Workflow run: `python make_daily.py --out build --site-dir . --publish`.
 - Re-run a date: same date, same song; the card is replaced, not doubled.
 
+## WTF_MACHINE — rough 8-bit NES-style banger
+
+A short, rough 8-bit (NES style) instrumental: high screeching bass, a heartbeat beat, big ups and downs, and a bright uplifting hook. No vocals. A minor, 152 BPM, 48 bars, 1:16.
+
+- Listen: [audio/wtf-machine.mp3](audio/wtf-machine.mp3)
+- New voice `screech_bass`: driven pulse stack + sine body + FM scream + band-passed noise, with a high band-pass layer (2.3 to 7 kHz) for the screech, plus a clean sub layer under it.
+- Heartbeat beat: chip kick pairs (lub-dub) under a popping chip snare and clap, 16th hats, open hats, ghost snares, tom fills.
+- Form and measured section level: intro (-18.7 dBFS) | drop1 (-14.0) | uplift (-14.0) | down (-17.5) | drop2 (-13.6) | uplift2 (-13.7) | outro with bang (-19.6).
+- Uplifting parts: bright 8-bar hook over F-G-Am-C in the two uplift parts, with bells and an octave lead.
+- Low end (20-250 Hz) is 56 % of the energy (-2.5 dB rel). Loudness -11.8 LUFS, MP3 true peak -1.1 dBFS, 0 clips, stereo correlation 0.97, 1199 MIDI notes.
+- Code: `studio/wtf.py`, `make_wtf.py`, `bin/ctrlv-wtf`. Files: `songs/CTRL-V_WTF_MACHINE.wav / .mp3 / .flac / .mid`. Checks: 7/7 pass (length, 0 clips, true peak, loudness, stereo correlation, MIDI notes, high bass).
+
 ## HERO SET — four big new songs
 
 Four long original instrumentals, each in a different style, key and tempo. Strong hooks, drops, heavy low end, big drums, and contrast between quiet and loud parts. Instrumental, no vocals.

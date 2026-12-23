@@ -98,6 +98,8 @@
   .badge.epic { background: linear-gradient(90deg, #ffe08a, #ffb020); color: #2a1600; }
   .badge.bass { background: linear-gradient(90deg, #a78bfa, #6d28d9); color: #f4efff; }
   .song.hero { border-color: #ffb02055; }
+  .badge.bit { background: linear-gradient(90deg, #d4ff4d, #7ee800); color: #102000; }
+  .song.wtf { border-color: #d4ff4d66; box-shadow: 0 0 0 1px #d4ff4d22 inset; }
   .badge + .badge { margin-left: 4px; }
   .section-title { margin: 22px 4px 10px; font-size: 0.78rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); font-weight: 700; }
   .section-title:first-of-type { margin-top: 6px; }
@@ -111,8 +113,21 @@
 <main>
   <header>
     <h1>CTRL-V</h1>
-    <p>NEW: the hero set — JUNGLE FURY (drum &amp; bass), IRON ENGINE (industrial metal-techno), TITAN'S GATE (epic trailer) and BASS REACTOR (dubstep). Lead song MIXABDANT is here. Six more songs in six styles and tempos: RAVE WING, SKY MODULE, PULSE RUNNER, FUNK BYTE, MIDNIGHT MODEM, NEON STATIC. Also: slow soul AFTERGLOW and Phobia II game-synth versions of SEPPO THE GREAT and HISTORY OF THE BEAT. And a new song every day (song of the day). Tap play and turn it up.</p>
+    <p>NEW: WTF_MACHINE — rough 8-bit NES-style banger with a heartbeat beat, a screaming screech bass, big ups and downs and an uplifting hook. Also new: the hero set — JUNGLE FURY (drum &amp; bass), IRON ENGINE (industrial metal-techno), TITAN'S GATE (epic trailer) and BASS REACTOR (dubstep). Lead song MIXABDANT is here. Six more songs in six styles and tempos: RAVE WING, SKY MODULE, PULSE RUNNER, FUNK BYTE, MIDNIGHT MODEM, NEON STATIC. Also: slow soul AFTERGLOW and Phobia II game-synth versions of SEPPO THE GREAT and HISTORY OF THE BEAT. And a new song every day (song of the day). Tap play and turn it up.</p>
   </header>
+
+  <h2 class="section-title">Newest song</h2>
+  <div class="list" id="newest">
+    <section class="song wtf">
+      <h2>WTF_MACHINE<span class="badge bit">8-BIT</span><span class="badge">NEW</span></h2>
+      <p class="meta">Rough 8-bit NES-style banger <span class="dot">·</span> 152 BPM <span class="dot">·</span> A minor <span class="dot">·</span> 1:16 <span class="dot">·</span> instrumental <span class="dot">·</span> heartbeat kick, screech bass, popping chip snare, big ups and downs, uplifting hook with bells</p>
+      <audio controls preload="metadata" src="audio/wtf-machine.mp3"></audio>
+      <div class="row">
+        <button class="btn play" type="button" onclick="toggle(this, 'wtf-machine.mp3')">▶ Play</button>
+        <a class="btn dl" href="audio/wtf-machine.mp3" download="CTRL-V_WTF_MACHINE.mp3">Download MP3</a>
+      </div>
+    </section>
+  </div>
 
   <h2 class="section-title">Hero set — 4 big new songs</h2>
   <div class="list" id="heroes">

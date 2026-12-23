@@ -1,0 +1,3 @@
+#!/usr/bin/env bash
+# CTRL-V WTF_MACHINE: rough 8-bit NES-style banger (heartbeat beat, screech bass).
+cd "$(dirname "$0")/.." && exec ./.venv/bin/python make_wtf.py "$@"
