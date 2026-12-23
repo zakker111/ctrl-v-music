@@ -16,12 +16,12 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Download index.html and the eight MP3 masters
+      - name: Download index.html and the nine MP3 masters
         run: |
           mkdir -p audio
           BASE="https://ctrl-v-songs-70unpl.freebuff.site"
           curl -fsSL --retry 4 --retry-delay 3 -o index.html "$BASE/index.html"
-          for n in paste-the-future pixel-heart fedora-reivi viimeinen-sieni sto-litsa seppo-the-great history-of-the-beat fedora-sieni-mix; do
+          for n in paste-the-future pixel-heart fedora-reivi viimeinen-sieni sto-litsa seppo-the-great history-of-the-beat fedora-sieni-mix mixabdant; do
             curl -fsSL --retry 4 --retry-delay 3 -o "audio/$n.mp3" "$BASE/audio/$n.mp3"
           done
           ls -l index.html audio
