@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Render CTRL-V UPLIFT: SUNSHINE SPRITE and PIXEL PARADE.
 
-Two fast, happy 16-bit chip bangers in major keys with new chord loops.
-Instrumental, heavy bass, short bouncy hooks.
+Two fast, happy, hardcore 16-bit chip bangers in major keys with new chord loops.
+Instrumental, heavy bass, short bouncy hooks, hard final part, dark menace growl.
 Writes WAV 24-bit + MP3 320 + FLAC + MIDI into songs/ and runs the checks.
 A failed check gives exit code 1.
 
@@ -29,7 +29,7 @@ from analyze import analyze_wav, ffmpeg_bin, measure_loudness, report   # noqa: 
 from studio import uplift                                               # noqa: E402
 
 SECTIONS = [("intro", 4), ("drop1", 8), ("hook", 8), ("drop2", 8),
-            ("break", 4), ("hook2", 8), ("drop3", 8), ("outro", 4)]
+            ("break", 4), ("hook2", 8), ("drop3", 8), ("final", 8), ("outro", 4)]
 
 
 def md5(path):
