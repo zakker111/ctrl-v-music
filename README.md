@@ -23,6 +23,23 @@ Live page: https://zakker111.github.io/ctrl-v-music/
 | 1:48 | hook 3 (final drop): chorus melody, everything on |
 | 2:01 | ending: groove, then BANG, BANG, BANG, BOOOOM at 2:04.8, 2:05.6, 2:06.0, 2:06.4 |
 
+## New: AFTERGLOW (slow soul, instrumental)
+
+[AFTERGLOW — 2:40](audio/afterglow.mp3) — a warm, slow soul ballad in D major at 72 BPM (48 bars, 160.0 s, −11.2 LUFS, true peak −0.8 dBFS). Real 7th/9th chords, deep round bass, soft drums (brush snare, rim, shaker, tambourine, soft hats), FM electric piano, drawbar organ, warm strings and wordless "ooh / aah" backing vocal harmonies. No lyrics and no lead vocal in the render.
+
+| Time | Part |
+|---|---|
+| 0:00 | intro: electric piano, organ, strings; bass and shaker enter |
+| 0:13 | verse 1: electric piano lead melody, soft drums, deep bass |
+| 0:40 | pre 1: rising melody, more "ooh" voices, snare build |
+| 0:53 | chorus 1: "aah" choir, full organ, lifting chords (Gmaj7 A7 F#m7 Bm7 Em7 A7 Dmaj7 A7sus) |
+| 1:20 | verse 2: organ doubles the melody |
+| 1:47 | pre 2: build |
+| 2:00 | chorus 2: the biggest lift, organ doubles the hook |
+| 2:27 | outro: groove, soft arpeggio, final Dmaj7 chord and clean fade |
+
+Original words for the hook (not in the render): "Stay in the afterglow, stay in the afterglow, let the morning wait outside the door."
+
 ## New: songs with words
 
 | Song | Base beat | Style | Length | Audio |
@@ -68,4 +85,4 @@ Both use a natural (human-like) voice, pitch 1.0, with no ring modulation or bit
 **STO LITSA POWER MIX**: hotter master of the pop track, built from the old stems. Rebuilt kick (deep thump + click), new power bass (sub sine + driven saw growl, pumped hard by the kick), new groove layers (swung shaker, tambourine, rim, flam claps), verse sits back and chorus hits full. −10.0 LUFS, true peak −0.5 dBFS (old: −11.4 LUFS). Compared with the old master: overall RMS +2.2 dB, sub bass +3.5 dB, bass 80–250 Hz +1.3 dB, highs +1.2 dB, chorus 2.3 dB louder than verse.
 
 - `index.html` — the player page (dark, mobile friendly, no external scripts).
-- `audio/` — the nine MP3 masters (320 kbps, 44.1 kHz stereo).
+- `audio/` — the ten MP3 masters (320 kbps, 44.1 kHz stereo).
