@@ -21,6 +21,19 @@ Six checks guard every song: length >= 60 s, 0 clipped samples, MP3 true peak <=
 - Workflow run: `python make_daily.py --out build --site-dir . --publish`.
 - Re-run a date: same date, same song; the card is replaced, not doubled.
 
+## SCRATCH DISK — fast 8-bit DOS scratch (1:50, high ending)
+
+A fast, rough, lo-fi DOS 8-bit instrumental with a very scratchy bass. It climbs up at the end to a very high part. No vocals. G minor, 188 BPM, 86 bars, 1:50.
+
+| Song | Style | Key | BPM | Length | Listen |
+|------|-------|-----|-----|--------|--------|
+| SCRATCH DISK | lo-fi DOS 8-bit scratch, very scratchy bass | G minor | 188 | 1:50 | [audio/scratch-disk.mp3](audio/scratch-disk.mp3) |
+
+- Bass: `scratch_bass`, a crushed scratchy chip bass (pulse stack + sub + noise scrape 2.5-7 kHz + fast flutter + 4-sample hold), 16th-note riffs, big sub under it.
+- Ending: "climb" goes up one octave, "high" (24 bars) stays one octave up with arp double and sparkle bells, and the last 8 bars go two octaves up. Bang on MIDI 108 (C8) and a falling high bell echo.
+- Measured: spectral centroid 1902 Hz (drop1) -> 3636 Hz (high) -> 5337 Hz (end), highest MIDI note 108, low end 20-250 Hz -2.46 dB rel, -12.1 LUFS, MP3 true peak -0.7 dBFS, 0 clips, 3530 MIDI notes.
+- Code: `studio/scratch.py`, `make_scratch.py`, `bin/ctrlv-scratch`. Files: `songs/CTRL-V_SCRATCH_DISK.wav / .mp3 / .flac / .mid`. Checks: 10/10 pass (length, 0 clips, true peak, loudness, stereo correlation, MIDI notes, big bass, high section centroid >= 1.5x drop1, end centroid >= 2x drop1, highest MIDI note >= 100).
+
 ## 16-bit bangers — PRESS PLAY, STAY UP, STAY DRUNK
 
 Three fast, silly 16-bit chip instrumentals with heavy bass and odd beats. Short looping hooks, same master chain. No vocals.

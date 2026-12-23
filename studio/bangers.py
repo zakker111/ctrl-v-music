@@ -203,9 +203,9 @@ def _melody(rhythm, chords, prog, start_bar, key_pc, lo, hi, seed):
     return out
 
 
-def _hook8(seed, chords, prog, start_bar, key_pc, lo, hi, gates):
+def _hook8(seed, chords, prog, start_bar, key_pc, lo, hi, gates, max_steps=4):
     """8-bar hook: the same 4-bar rhythm motive twice, new pitches each half."""
-    r = _rhythm(gates)
+    r = _rhythm(gates, max_steps=max_steps)
     a = _melody(r, chords, prog, start_bar, key_pc, lo, hi, seed)
     b = _melody(r, chords, prog, start_bar + 4, key_pc, lo, hi, seed + 101)
     return a + [(round(t + 16.0, 4), d, n) for t, d, n in b]

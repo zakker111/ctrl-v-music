@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+# CTRL-V 8-bit DOS scratch: SCRATCH DISK (one fast lo-fi song, high ending).
+#   ./bin/ctrlv-scratch [--out DIR] [--no-encode]
+cd "$(dirname "$0")/.." && exec ./.venv/bin/python make_scratch.py "$@"
