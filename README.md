@@ -4,6 +4,15 @@ Songs by CTRL-V with a simple mobile-friendly player page.
 
 Live page: https://zakker111.github.io/ctrl-v-music/
 
+## New: PHOBIA II reworks (old-school game synth, with words)
+
+Two of our songs with words are reworked in the dark old-school game synth style of the "Phobia II" (Wah-Software, 1998) menu theme. The old versions stay on the page. Same words and same bar slots, new music.
+
+- [SEPPO THE GREAT — PHOBIA II version — 1:33](audio/seppo-the-great-phobia2.mp3) — G minor, 124 BPM, 48 bars (92.90 s), −11.5 LUFS, true peak −0.6 dBFS.
+- [HISTORY OF THE BEAT — PHOBIA II version — 1:26](audio/history-of-the-beat-phobia2.mp3) — E minor, 140 BPM, 50 bars (85.71 s), −11.9 LUFS, true peak −0.6 dBFS.
+
+Growling FM bass ostinato, 16th-note tracker arps, dark FM pad, eerie wordless "Phobia" choir, a new FM+pulse lead theme, dark FM bells, hard OPL drums with a big gated snare, tom fills, risers and a final boom + brass chord. The same natural voice, coloured like an old game sample (light ring modulation, 22 kHz sample-hold, 9-bit crunch, band limit, ping-pong delay). No clipped samples; chorus about 1.8 dB louder than the verse. Files: `CTRL-V_SEPPO_THE_GREAT_PHOBIA2.*` and `CTRL-V_HISTORY_OF_THE_BEAT_PHOBIA2.*` (WAV, MP3, FLAC, MIDI, vocals, lyrics).
+
 ## Lead song: MIXABDANT (instrumental)
 
 [MIXABDANT — 2:08](audio/mixabdant.mp3) — the lead song: PIXEL HEART + PASTE THE FUTURE in one track at 150 BPM (C major / A minor). A new re-render, not a splice: PIXEL HEART melodies (chip lead, arps, bells, coin) over the PASTE THE FUTURE techno engine (909 kick, rolling 16th bass, offbeat stabs, techno lead). 80 bars, 128.0 s, −10.9 LUFS, true peak −0.8 dBFS (MP3). Ends in BANG, BANG, BANG, BOOOOM.
@@ -85,4 +94,4 @@ Both use a natural (human-like) voice, pitch 1.0, with no ring modulation or bit
 **STO LITSA POWER MIX**: hotter master of the pop track, built from the old stems. Rebuilt kick (deep thump + click), new power bass (sub sine + driven saw growl, pumped hard by the kick), new groove layers (swung shaker, tambourine, rim, flam claps), verse sits back and chorus hits full. −10.0 LUFS, true peak −0.5 dBFS (old: −11.4 LUFS). Compared with the old master: overall RMS +2.2 dB, sub bass +3.5 dB, bass 80–250 Hz +1.3 dB, highs +1.2 dB, chorus 2.3 dB louder than verse.
 
 - `index.html` — the player page (dark, mobile friendly, no external scripts).
-- `audio/` — the ten MP3 masters (320 kbps, 44.1 kHz stereo).
+- `audio/` — the twelve MP3 masters (320 kbps, 44.1 kHz stereo).
