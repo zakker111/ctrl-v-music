@@ -1,0 +1,38 @@
+name: Set up the song-of-the-day studio
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  setup:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Download the studio code pack
+        run: |
+          set -euo pipefail
+          curl -fsSL --retry 4 --retry-all-errors --retry-delay 3 --max-time 180 -o pack.zip "https://ctrl-v-songs-70unpl.freebuff.site/daily-src.zip"
+          unzip -o -q pack.zip -d .
+          rm -f pack.zip
+          ls studio | head -20
+
+      - name: Commit the studio code and the daily workflow
+        run: |
+          set -euo pipefail
+          git rm -q .github/workflows/fetch-audio.yml .github/workflows/fetch-site.yml .github/workflows/setup-daily.yml
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A studio make_daily.py analyze.py requirements.txt index.html README.md .github
+          git commit -m "Add the song-of-the-day studio code and workflow"
+          for try in 1 2 3 4 5; do
+            git pull --rebase --autostash origin main
+            if git push origin HEAD:main; then
+              break
+            fi
+            echo "push retry $try"
+            sleep 5
+          done
