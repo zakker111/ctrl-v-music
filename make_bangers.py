@@ -73,12 +73,12 @@ def sub_share(path):
     return 10.0 * np.log10(float(P[(f >= 20) & (f < 90)].sum()) / float(P.sum()) + 1e-12)
 
 
-def section_rms(path, bpm):
+def section_rms(path, bpm, sections=SECTIONS):
     x, sr = sf.read(str(path))
     mono = x.mean(axis=1)
     bar = 4 * 60.0 / bpm
     out, b = [], 0
-    for sn, nb in SECTIONS:
+    for sn, nb in sections:
         seg = mono[int(b * bar * sr):int((b + nb) * bar * sr)]
         out.append((sn, 20 * np.log10(max(float(np.sqrt(np.mean(seg ** 2))), 1e-9))))
         b += nb
@@ -122,7 +122,7 @@ def main():
         plan_len = res["bars"] * 4 * 60.0 / res["bpm"]
         print(f"   render time: {time.time() - t0:.1f} s | {res['bars']} bars | {res['duration_s']:.2f} s | "
               f"bpm {res['bpm']} | MIDI {res['notes']} notes")
-        for sn, v in section_rms(wav, res["bpm"]):
+        for sn, v in section_rms(wav, res["bpm"], bangers.STAY_SECS if name == "stay" else SECTIONS):
             print(f"   section {sn:7s} rms {v:6.1f} dBFS")
         print(f"   low end 20-250 Hz: {low_end_share(wav):.2f} dB rel | sub 20-90 Hz: {sub_share(wav):.2f} dB rel")
         if args.no_encode:
