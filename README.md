@@ -12,13 +12,13 @@ Live page: https://zakker111.github.io/ctrl-v-music/
 | HISTORY OF THE BEAT | FEDORA REIVI | FM rock remix, 140 BPM | 1:26 | [history-of-the-beat.mp3](audio/history-of-the-beat.mp3) |
 
 - **SEPPO THE GREAT** — an anthem for Seppo, the master builder of our songs. The verses tell the history of building; hook: "Seppo is the Great, the master builder!"
-- **HISTORY OF THE BEAT** — the history of rhythm. Hook: "Boom boom bap, from stone to speaker!" Final line: "Seppo keeps the beat alive!"
+- **HISTORY OF THE BEAT** — the history of rhythm: cave stone, skin drum, marching feet, church bell, telegraph wire, jazz drum kit, game chip, the rave. Hook: "Boom boom bap, from stone to speaker!" Final line: "Seppo keeps the beat alive!"
 
 Both use a natural (human-like) voice, pitch 1.0, with no ring modulation or bitcrush.
 
 ## New: FEDORA SIENI MIX (instrumental)
 
-[FEDORA SIENI MIX — 1:55](audio/fedora-sieni-mix.mp3) — FEDORA REIVI and VIIMEINEN SIENI in one instrumental track (69 bars, 114.86 s, −11.0 LUFS, true peak −0.4 dBFS).
+[FEDORA SIENI MIX — 1:55](audio/fedora-sieni-mix.mp3) — FEDORA REIVI and VIIMEINEN SIENI in one instrumental track (69 bars, 114.86 s, −11.7 LUFS, true peak −0.5 dBFS). New in the same DOS FM style: fast 16th-note "tch tch tch" hats, new FM shred riffs in E minor and D minor, and a BANG, BANG, BANG, BAAAAANG ending.
 
 | Mix time | Source | Bars | Feel |
 |---|---|---|---|
@@ -34,7 +34,7 @@ Both use a natural (human-like) voice, pitch 1.0, with no ring modulation or bit
 | 1:32 | VIIMEINEN SIENI riff | 20–23 | riff |
 | 1:39 | VIIMEINEN SIENI bridge | 32–35 | lift |
 | 1:45 | VIIMEINEN SIENI chorus 3 | 48–51 | final chorus |
-| 1:52 | VIIMEINEN SIENI outro | 52–53 | one ending: bang + ring-out |
+| 1:52 | VIIMEINEN SIENI outro | 52–53 | one ending: BANG, BANG, BANG, BAAAAANG + ring-out |
 
 ## Instrumental songs
 
@@ -46,7 +46,7 @@ Both use a natural (human-like) voice, pitch 1.0, with no ring modulation or bit
 | VIIMEINEN SIENI | DOS FM style, 150 BPM | 1:26 | [viimeinen-sieni.mp3](audio/viimeinen-sieni.mp3) |
 | 100ЛИЦЯ (STO LITSA) — POWER MIX | Dance pop, 124 BPM | 1:33 | [sto-litsa.mp3](audio/sto-litsa.mp3) |
 
-**STO LITSA POWER MIX**: hotter master of the pop track, built from the old stems. −10.0 LUFS, true peak −0.5 dBFS (old: −11.4 LUFS).
+**STO LITSA POWER MIX**: hotter master of the pop track, built from the old stems. Rebuilt kick (deep thump + click), new power bass (sub sine + driven saw growl, pumped hard by the kick), new groove layers (swung shaker, tambourine, rim, flam claps), verse sits back and chorus hits full. −10.0 LUFS, true peak −0.5 dBFS (old: −11.4 LUFS). Compared with the old master: overall RMS +2.2 dB, sub bass +3.5 dB, bass 80–250 Hz +1.3 dB, highs +1.2 dB, chorus 2.3 dB louder than verse.
 
 - `index.html` — the player page (dark, mobile friendly, no external scripts).
 - `audio/` — the eight MP3 masters (320 kbps, 44.1 kHz stereo).
