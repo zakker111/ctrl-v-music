@@ -93,6 +93,11 @@
   .badge.chill { background: linear-gradient(90deg, #9be8d0, #4fbfa0); color: #042a20; }
   .badge.night { background: linear-gradient(90deg, #e0a3ff, #b05cf0); color: #1c0630; }
   .badge.daily { background: linear-gradient(90deg, #ffffff, #c9d4ee); color: #10182b; }
+  .badge.dnb { background: linear-gradient(90deg, #7dff5c, #1fd14a); color: #04260c; }
+  .badge.iron { background: linear-gradient(90deg, #ff7b5c, #e02a1a); color: #2a0600; }
+  .badge.epic { background: linear-gradient(90deg, #ffe08a, #ffb020); color: #2a1600; }
+  .badge.bass { background: linear-gradient(90deg, #a78bfa, #6d28d9); color: #f4efff; }
+  .song.hero { border-color: #ffb02055; }
   .badge + .badge { margin-left: 4px; }
   .section-title { margin: 22px 4px 10px; font-size: 0.78rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); font-weight: 700; }
   .section-title:first-of-type { margin-top: 6px; }
@@ -106,8 +111,51 @@
 <main>
   <header>
     <h1>CTRL-V</h1>
-    <p>Lead song MIXABDANT is here. Six new songs in six styles and tempos: RAVE WING, SKY MODULE, PULSE RUNNER, FUNK BYTE, MIDNIGHT MODEM, NEON STATIC. Also: slow soul AFTERGLOW and Phobia II game-synth versions of SEPPO THE GREAT and HISTORY OF THE BEAT. And a new song every day (song of the day). Tap play and turn it up.</p>
+    <p>NEW: the hero set — JUNGLE FURY (drum &amp; bass), IRON ENGINE (industrial metal-techno), TITAN'S GATE (epic trailer) and BASS REACTOR (dubstep). Lead song MIXABDANT is here. Six more songs in six styles and tempos: RAVE WING, SKY MODULE, PULSE RUNNER, FUNK BYTE, MIDNIGHT MODEM, NEON STATIC. Also: slow soul AFTERGLOW and Phobia II game-synth versions of SEPPO THE GREAT and HISTORY OF THE BEAT. And a new song every day (song of the day). Tap play and turn it up.</p>
   </header>
+
+  <h2 class="section-title">Hero set — 4 big new songs</h2>
+  <div class="list" id="heroes">
+    <section class="song hero">
+      <h2>JUNGLE FURY<span class="badge dnb">D&amp;B</span><span class="badge">NEW</span></h2>
+      <p class="meta">Drum &amp; bass / jungle <span class="dot">·</span> 174 BPM <span class="dot">·</span> E minor <span class="dot">·</span> 1:39 <span class="dot">·</span> instrumental <span class="dot">·</span> two-step breakbeat, Reese bass, big lead hook, snare-roll break, half-time bang</p>
+      <audio controls preload="metadata" src="audio/jungle-fury.mp3"></audio>
+      <div class="row">
+        <button class="btn play" type="button" onclick="toggle(this, 'jungle-fury.mp3')">▶ Play</button>
+        <a class="btn dl" href="audio/jungle-fury.mp3" download="CTRL-V_JUNGLE_FURY.mp3">Download MP3</a>
+      </div>
+    </section>
+
+    <section class="song hero">
+      <h2>IRON ENGINE<span class="badge iron">IRON</span><span class="badge">NEW</span></h2>
+      <p class="meta">Industrial metal-techno <span class="dot">·</span> 128 BPM <span class="dot">·</span> D phrygian <span class="dot">·</span> 2:00 <span class="dot">·</span> instrumental <span class="dot">·</span> power-chord riff, machine kick, anvil hits, gated snare, siren, wobble break</p>
+      <audio controls preload="metadata" src="audio/iron-engine.mp3"></audio>
+      <div class="row">
+        <button class="btn play" type="button" onclick="toggle(this, 'iron-engine.mp3')">▶ Play</button>
+        <a class="btn dl" href="audio/iron-engine.mp3" download="CTRL-V_IRON_ENGINE.mp3">Download MP3</a>
+      </div>
+    </section>
+
+    <section class="song hero">
+      <h2>TITAN'S GATE<span class="badge epic">EPIC</span><span class="badge">NEW</span></h2>
+      <p class="meta">Epic cinematic trailer <span class="dot">·</span> 104 BPM <span class="dot">·</span> C minor <span class="dot">·</span> 2:09 <span class="dot">·</span> instrumental <span class="dot">·</span> taiko war drums, strings, choir, brass theme, EP middle part, big final hit</p>
+      <audio controls preload="metadata" src="audio/titans-gate.mp3"></audio>
+      <div class="row">
+        <button class="btn play" type="button" onclick="toggle(this, 'titans-gate.mp3')">▶ Play</button>
+        <a class="btn dl" href="audio/titans-gate.mp3" download="CTRL-V_TITANS_GATE.mp3">Download MP3</a>
+      </div>
+    </section>
+
+    <section class="song hero">
+      <h2>BASS REACTOR<span class="badge bass">BASS</span><span class="badge">NEW</span></h2>
+      <p class="meta">Dubstep / bass <span class="dot">·</span> 140 BPM <span class="dot">·</span> F minor <span class="dot">·</span> 1:36 <span class="dot">·</span> instrumental <span class="dot">·</span> half-time drop, growl wobble bass, bell hook, lazer hits, build-up roll</p>
+      <audio controls preload="metadata" src="audio/bass-reactor.mp3"></audio>
+      <div class="row">
+        <button class="btn play" type="button" onclick="toggle(this, 'bass-reactor.mp3')">▶ Play</button>
+        <a class="btn dl" href="audio/bass-reactor.mp3" download="CTRL-V_BASS_REACTOR.mp3">Download MP3</a>
+      </div>
+    </section>
+  </div>
 
   <h2 class="section-title">Song of the day</h2>
   <div class="list" id="daily">

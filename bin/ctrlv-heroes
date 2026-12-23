@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+# CTRL-V HERO SET: four big, very different instrumentals.
+#   jungle | iron | titan | bass
+cd "$(dirname "$0")/.." && exec ./.venv/bin/python make_heroes.py "$@"

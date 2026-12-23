@@ -17,6 +17,24 @@ Six checks guard every song: length >= 60 s, 0 clipped samples, MP3 true peak <=
 - Workflow run: `python make_daily.py --out build --site-dir . --publish`.
 - Re-run a date: same date, same song; the card is replaced, not doubled.
 
+## HERO SET — four big new songs
+
+Four long original instrumentals, each in a different style, key and tempo. Strong hooks, drops, heavy low end, big drums, and contrast between quiet and loud parts. Instrumental, no vocals.
+
+| Song | Style | Key | BPM | Length | Listen |
+|---|---|---|---|---|---|
+| JUNGLE FURY | Drum & bass / jungle | E minor | 174 | 1:39 | [audio/jungle-fury.mp3](audio/jungle-fury.mp3) |
+| IRON ENGINE | Industrial metal-techno | D phrygian | 128 | 2:00 | [audio/iron-engine.mp3](audio/iron-engine.mp3) |
+| TITAN'S GATE | Epic cinematic trailer | C minor | 104 | 2:09 | [audio/titans-gate.mp3](audio/titans-gate.mp3) |
+| BASS REACTOR | Dubstep / bass (half-time) | F minor | 140 | 1:36 | [audio/bass-reactor.mp3](audio/bass-reactor.mp3) |
+
+- JUNGLE FURY: two-step breakbeat, Reese bass, 16th chip arps, 16-bar lead hook, bell + snare-roll break, half-time bang ending.
+- IRON ENGINE: FM metal power-chord riff in 16ths, heavy machine kick, gated snare, anvil clangs, siren, wobble-bass break, full final riff with FM lead hook.
+- TITAN'S GATE: taiko war drums, strings, wordless choir, brass, heroic 8-bar lead theme, quiet electric-piano B part, big finale with bells and a long final hit.
+- BASS REACTOR: half-time drop, growl wobble bass (2.3 to 9.3 Hz wobble rates) with sub, bell hook, full lead hook in the second drop, lazer hits, build-up roll.
+
+Code: `studio/heroes.py`, `make_heroes.py`, `bin/ctrlv-heroes` (`--only jungle|iron|titan|bass`). Files: `songs/CTRL-V_JUNGLE_FURY.*`, `CTRL-V_IRON_ENGINE.*`, `CTRL-V_TITANS_GATE.*`, `CTRL-V_BASS_REACTOR.*` (WAV 24-bit, MP3 320, FLAC, MIDI). All four pass 6/6 checks (length, 0 clips, MP3 true peak <= -0.3 dBFS, loudness -12.5 .. -10.0 LUFS, stereo correlation >= 0.5, MIDI notes >= 150).
+
 ## MODULE ERA — six new songs in six styles and tempos
 
 Six new original instrumentals, inspired by fast old-school game tracker modules (the Wings game music of Toni Puronvarsi, "PUKE_W02" / "PUKE_W03") and by all our earlier songs. No copied melodies, no vocals. Fast ones first, slow ones last:
