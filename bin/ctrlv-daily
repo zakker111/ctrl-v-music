@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+# CTRL-V song of the day: one new song per date from the module-era engines,
+# plus the eight-bit WTF style every Sunday (from 2026-12-27).
+#   ./bin/ctrlv-daily [--date YYYY-MM-DD] [--publish] [--out DIR] [--site-dir DIR]
+cd "$(dirname "$0")/.." && exec ./.venv/bin/python make_daily.py "$@"

@@ -56,6 +56,9 @@ WTF_HOOK_B = [
     (28, 1, 84), (29, 1, 79), (30, .5, 84), (30.5, .5, 88), (31, 1, 91),
 ]
 
+# 16th arp outline (index into the 4 chord tones plus the octave above the first):
+WTF_ARP = [0, 1, 2, 3, 2, 1, 2, 3, 0, 1, 2, 4, 3, 2, 1, 2]
+
 # screech-bass step patterns: (step, semitone offset above bass root, screech amount)
 SB_A = [(0, 0, 0.50), (2, 0, 0.25), (3, 0, 0.90), (6, 12, 0.60), (7, 0, 0.30), (8, 0, 0.45), (10, 0, 0.30),
         (11, 0, 0.95), (14, 12, 0.75), (15, 7, 0.55)]
@@ -276,7 +279,7 @@ def build_wtf(spec=None):
                 g = 0.38
             else:
                 g = 0.34
-            for s, idx in enumerate([0, 1, 2, 3, 2, 1, 2, 3, 0, 1, 2, 4, 3, 2, 1, 2]):
+            for s, idx in enumerate(WTF_ARP):
                 y = note(cache, ("arp", tn[idx]), lambda q=tn[idx]: chip.arp_note(q, step * 0.9, duty=0.125))
                 v = 1.0 if s % 4 == 0 else (0.8 if s % 2 == 0 else 0.62)
                 m.add("arp", tb + s * step, y, g * v, pan=0.32 if s % 2 == 0 else -0.32)

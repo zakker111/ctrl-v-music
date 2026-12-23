@@ -10,11 +10,13 @@ Every song card shows the key (for example `A minor`, `D major`). If you ask for
 
 The page has a **Song of the day** section at the top. A scheduled GitHub Actions workflow (`.github/workflows/daily-song.yml`, every day at 06:00 UTC, plus manual runs) renders one new instrumental song and commits its card and MP3 to `index.html` and `audio/`. Each song lands in the list with its date, e.g. `audio/daily-<style>-<YYYYMMDD>.mp3`.
 
-Rules of the daily song (same as the six module-era songs): original melody, instrumental, one of the six styles (rave, tracker module, techno, tracker funk, lo-fi chill, dark synthwave), own key and tempo, form with a bang ending, same voices and master chain, no copied melodies, no vocals. The date is the seed: the same date always gives the same song. Per date the key, the tempo (inside the style window), the lead melodies, the lead rhythm, the bass riff (pulse, funk, modem) and the 16th arp contour change. Form, drum patterns, voices and the master stay from the style engine.
+Rules of the daily song (same as the six module-era songs): original melody, instrumental, one of the seven styles (rave, tracker module, techno, tracker funk, lo-fi chill, dark synthwave, and the new eight-bit style from WTF_MACHINE), own key and tempo, form with a bang ending, same voices and master chain, no copied melodies, no vocals. The date is the seed: the same date always gives the same song. Per date the key, the tempo (inside the style window), the lead melodies, the lead rhythm, the bass riff (pulse, funk, modem, eight-bit) and the 16th arp contour change. Form, drum patterns, voices and the master stay from the style engine.
+
+Eight-bit Sunday: the six module-era styles turn on six days of the week. Every Sunday from 2026-12-27 the song is the eight-bit style: the WTF_MACHINE engine with a new key, tempo (140-158 BPM), new drop and uplift hooks, new screech-bass offsets and a new arp contour, with the same master chain, the same six checks and the same publish flow (e.g. `audio/daily-wtf-<YYYYMMDD>.mp3`).
 
 Six checks guard every song: length >= 60 s, 0 clipped samples, MP3 true peak <= -0.3 dBFS, loudness -12.5 .. -10.0 LUFS, stereo correlation >= 0.5, MIDI notes >= 100. A song that fails a check is not published.
 
-- Code: `studio/daily.py` (variation engine on `studio/module6.py`), `make_daily.py`, `bin/ctrlv-daily`.
+- Code: `studio/daily.py` (variation engine on `studio/module6.py` and `studio/wtf.py`), `make_daily.py`, `bin/ctrlv-daily`.
 - Local run: `bin/ctrlv-daily --date 2026-12-24 --publish` (WAV 24-bit, MP3 320 kbps, FLAC, MIDI into `songs/`; card and MP3 into `site/`).
 - Workflow run: `python make_daily.py --out build --site-dir . --publish`.
 - Re-run a date: same date, same song; the card is replaced, not doubled.

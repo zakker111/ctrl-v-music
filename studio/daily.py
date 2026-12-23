@@ -1,9 +1,10 @@
-"""CTRL-V song of the day: one new variation from the module-era engines.
+"""CTRL-V song of the day: one new variation from the song engines.
 
-Each date gives one new instrumental song in one of the six module-era styles.
-The style turns in a fixed order (rave, sky, pulse, funk, modem, neon), so each
-day has a different sound family. The date is the seed: the same date always
-gives the same song.
+Each date gives one new instrumental song. On six days of the week the style
+turns in a fixed order (rave, sky, pulse, funk, modem, neon) from the module-era
+engines. Every Sunday (from 2026-12-24 on) the song is the new eight-bit style
+from WTF_MACHINE. The date is the seed: the same date always gives the same
+song.
 
 What changes per date:
   - key: every chord, bass note, arp, lead and bang chord moves to another
@@ -11,12 +12,13 @@ What changes per date:
   - tempo: the BPM moves inside the tempo window of the style;
   - lead melody: new phrases (A, B, hook) are written from the chord tones and
     the minor scale of the day, with a seeded rhythm;
-  - bass riff (pulse, funk, modem) and the 16th-note arp contour: seeded variants.
+  - bass riff (pulse, funk, modem, eight-bit) and the 16th-note arp contour:
+    seeded variants.
 
-What stays from the engine (module6): the form (intro / ... / bang), the drum
-patterns, the voices and the master chain (module6.finish). No copied melodies,
-no vocals. Six checks guard every song (length, clips, true peak, loudness,
-stereo, MIDI read-back); a song that fails a check is not published.
+What stays from the engine (module6 or wtf): the form (intro / ... / bang),
+the drum patterns, the voices and the master chain (module6.finish). No copied
+melodies, no vocals. Six checks guard every song (length, clips, true peak,
+loudness, stereo, MIDI read-back); a song that fails a check is not published.
 """
 from __future__ import annotations
 
@@ -27,10 +29,14 @@ import numpy as np
 import soundfile as sf
 
 from . import module6 as m6
+from . import wtf as _wtf
 from .dsp import SR
 from .midi_export import write_midi
 
 STYLES = ["rave", "sky", "pulse", "funk", "modem", "neon"]
+BIT_STYLE = "wtf"                                   # eight-bit style from WTF_MACHINE
+BIT_WEEKDAY = 6                                     # Sunday (Monday = 0)
+BIT_FROM = _date(2026, 12, 24)                      # first day of the weekly eight-bit rule
 PC = ["C", "C#", "D", "D#", "E", "F", "F#", "G", "G#", "A", "A#", "B"]
 MINOR = (0, 2, 3, 5, 7, 8, 10)
 
@@ -62,6 +68,10 @@ STYLE = {
                  chords="NEON_CH", pc=7, root=43, bpm=(78, 90),
                  melodies=[("NEON_A", 4, 4, 67, 79, 0.5, 0.40, 2.5),
                            ("NEON_HOOK", 16, 4, 67, 79, 0.5, 0.46, 2.5)]),
+    # New eight-bit style from WTF_MACHINE. Hooks are grown in plan().
+    "wtf": dict(name="WTF_MACHINE", desc="Rough 8-bit NES-style banger", badge="bit", label="8-BIT",
+                chords="WTF_CH", pc=9, root=33, bpm=(140, 158),
+                melodies=[]),
 }
 
 ARP_BANK = [
@@ -105,6 +115,8 @@ def _prog(style):
                 + ["Fmaj7", "C", "Dm7", "Bbmaj7"] * 2 + ["Dm7", "Bbmaj7", "Gm7", "A7"] * 2
                 + ["Gm7", "Gm7", "Bbmaj7", "Bbmaj7", "Gm7", "Gm7", "A7", "A7"]
                 + ["Fmaj7", "C", "Dm7", "Bbmaj7"] * 2 + ["Dm7", "Bbmaj7", "Dm7", "Dm7"])
+    if style == "wtf":
+        return _wtf._prog()
     return (["Gm", "Gm", "Eb", "D7"] + ["Gm", "Bb", "F", "Eb"] * 2 + ["Cm", "Cm", "D7", "D7"]
             + ["Eb", "Bb", "F", "Gm"] * 2 + ["Cm", "Cm", "Eb", "Eb", "Cm", "Cm", "F", "D7"]
             + ["Eb", "Bb", "F", "Gm"] * 2 + ["Gm", "Eb", "Gm", "Gm", "Gm", "Gm", "Gm", "Gm"])
@@ -219,6 +231,17 @@ def _vary_modem_bass(rng):
     return [(s, 0 if s in (0, 8, 12) else int(rng.choice(pick)), dl) for s, _, dl in base]
 
 
+def _vary_bit_bass(rng, base):
+    """Screech-bass steps: keep (step, screech), vary the weak-step offsets."""
+    pick = [0, 0, 7, 12, 12]
+    return [(s, 0 if s in (0, 4, 8, 12) else int(rng.choice(pick)), sc) for s, _, sc in base]
+
+
+def _spec(style):
+    """Master chain spec of a style (module6 engines plus the eight-bit one)."""
+    return _wtf.SPECS["wtf"] if style == "wtf" else m6.SPECS[style]
+
+
 # ---------------------------------------------------------------- plan + render
 
 def plan(date=None):
@@ -227,29 +250,47 @@ def plan(date=None):
         date = _date.today()
     elif isinstance(date, str):
         date = _date.fromisoformat(date)
-    idx = date.toordinal() % len(STYLES)
-    style = STYLES[idx]
+    if date >= BIT_FROM and date.weekday() == BIT_WEEKDAY:
+        style = BIT_STYLE
+    else:
+        style = STYLES[date.toordinal() % len(STYLES)]
     st = STYLE[style]
+    idx = STYLES.index(style) if style in STYLES else len(STYLES)
     rng = np.random.default_rng(int(date.strftime("%Y%m%d")) * 16 + idx)
     shifts = [s for s in range(-6, 7) if s != 0 and 31 <= st["root"] + s <= 48]
     shift = int(rng.choice(shifts))
     key_name = f"{PC[(st['pc'] + shift) % 12]} minor"
     lo, hi = st["bpm"]
     bpm = int(rng.integers(lo, hi + 1))
-    chords = _transpose(getattr(m6, st["chords"]), shift)
+    mod = _wtf if style == BIT_STYLE else m6
+    chords = _transpose(getattr(mod, st["chords"]), shift)
     prog = _prog(style)
     phrases = {}
-    for name, start_bar, nb, mlo, mhi, grid, dens, mdur in st["melodies"]:
-        phrases[name] = _gen_phrase(rng, nb, chords, prog, start_bar,
-                                    (st["pc"] + shift) % 12, mlo, mhi, grid, dens, mdur)
-    glob = {"ARP16": ARP_BANK[int(rng.choice(len(ARP_BANK), p=ARP_P))]}
-    if style == "pulse":
-        glob["PULSE_BASS"] = _vary_pulse_bass(rng)
-    elif style == "funk":
-        glob["FUNK_BASS"] = _vary_funk_bass(rng)
-    elif style == "modem":
-        glob["MODEM_BASS"] = _vary_modem_bass(rng)
-    spec = m6.SPECS[style]
+    if style == BIT_STYLE:
+        # Two 8-bar hooks: A = the rough drop hook (bars 4-11), B = the bright
+        # uplift hook (bars 12-19). Each hook is two seeded 4-bar phrases.
+        tonic = (st["pc"] + shift) % 12
+        a1 = _gen_phrase(rng, 4, chords, prog, 4, tonic, 69, 83, 0.25, 0.56, 1.5)
+        a2 = _gen_phrase(rng, 4, chords, prog, 8, tonic, 69, 83, 0.25, 0.56, 1.5)
+        b1 = _gen_phrase(rng, 4, chords, prog, 12, tonic, 76, 90, 0.5, 0.52, 2.0)
+        b2 = _gen_phrase(rng, 4, chords, prog, 16, tonic, 76, 90, 0.5, 0.52, 2.0)
+        phrases["WTF_HOOK_A"] = a1 + [(round(b + 16.0, 4), d, n) for b, d, n in a2]
+        phrases["WTF_HOOK_B"] = b1 + [(round(b + 16.0, 4), d, n) for b, d, n in b2]
+        glob = {"WTF_ARP": ARP_BANK[int(rng.choice(len(ARP_BANK), p=ARP_P))]}
+        for nm in ("SB_A", "SB_B", "SB_C"):
+            glob[nm] = _vary_bit_bass(rng, getattr(_wtf, nm))
+    else:
+        for name, start_bar, nb, mlo, mhi, grid, dens, mdur in st["melodies"]:
+            phrases[name] = _gen_phrase(rng, nb, chords, prog, start_bar,
+                                        (st["pc"] + shift) % 12, mlo, mhi, grid, dens, mdur)
+        glob = {"ARP16": ARP_BANK[int(rng.choice(len(ARP_BANK), p=ARP_P))]}
+        if style == "pulse":
+            glob["PULSE_BASS"] = _vary_pulse_bass(rng)
+        elif style == "funk":
+            glob["FUNK_BASS"] = _vary_funk_bass(rng)
+        elif style == "modem":
+            glob["MODEM_BASS"] = _vary_modem_bass(rng)
+    spec = _spec(style)
     rms_db = round(spec.get("rms_db", -13.4) + float(rng.uniform(-0.25, 0.25)), 2)
     ymd = date.strftime("%Y%m%d")
     iso = date.isoformat()
@@ -266,13 +307,15 @@ def plan(date=None):
 def build_daily(cfg, out_dir="songs", verbose=True):
     """Render one day's song into WAV + MIDI. Returns a small result dict."""
     style = cfg["style"]
-    spec = m6.SPECS[style]
+    spec = _spec(style)
     bpm = cfg["bpm"]
+    mod = _wtf if style == BIT_STYLE else m6
+    spec_fn = _wtf.build_wtf if style == BIT_STYLE else spec["fn"]
     saved = {}
 
     def put(name, val):
-        saved[name] = getattr(m6, name)
-        setattr(m6, name, val)
+        saved[name] = getattr(mod, name)
+        setattr(mod, name, val)
 
     RealMix = m6.Mix
 
@@ -281,16 +324,18 @@ def build_daily(cfg, out_dir="songs", verbose=True):
             super().__init__(bars, bpm)
 
     put("Mix", TempoMix)
+    if style == BIT_STYLE:
+        put("BPM", bpm)
     put(STYLE[style]["chords"], cfg["chords"])
     for name, phrase in cfg["phrases"].items():
         put(name, phrase)
     for name, val in cfg["globals"].items():
         put(name, val)
     try:
-        m = spec["fn"](spec)
+        m = spec_fn(spec)
     finally:
         for k in reversed(list(saved)):
-            setattr(m6, k, saved[k])
+            setattr(mod, k, saved[k])
     mix, stems, stats = m6.finish(m, spec["gains"], spec["duck"], spec["send"],
                                   rms_db=cfg["rms_db"], ceiling_db=spec.get("ceiling_db", -1.5),
                                   tp_db=spec.get("tp_db", -0.85), fade_out_s=spec["fade_out_s"],

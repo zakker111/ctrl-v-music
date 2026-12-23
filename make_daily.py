@@ -8,6 +8,7 @@
 
 Files per day in --out: WAV 24-bit, MP3 320 kbps, FLAC, MIDI.
 Six checks guard the song; if one fails, the song is not published.
+Every Sunday (from 2026-12-27) the song is the eight-bit WTF style.
 """
 from __future__ import annotations
 
