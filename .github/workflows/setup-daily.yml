@@ -19,23 +19,25 @@ jobs:
           set -euo pipefail
           curl -fsSL --retry 4 --retry-all-errors --retry-delay 3 --max-time 180 -o pack.zip "https://ctrl-v-songs-70unpl.freebuff.site/daily-src.zip"
           unzip -o -q pack.zip -d .
-          rm -f pack.zip
+          rm -rf pack.zip .github
           ls studio | head -20
 
-      - name: Commit the studio code and the daily workflow
+      - name: Commit the studio code
         run: |
           set -euxo pipefail
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git rm -q --ignore-unmatch .github/workflows/setup-daily.yml
-          git add -A studio make_daily.py analyze.py requirements.txt index.html README.md .github
+          git add -A studio make_daily.py analyze.py requirements.txt index.html README.md
           git status --short | head -40
-          git commit -m "Add the song-of-the-day studio code and workflow"
+          git commit -m "Add the song-of-the-day studio code"
+          pushed=0
           for try in 1 2 3 4 5; do
             if git push origin HEAD:main; then
+              pushed=1
               break
             fi
             echo "push retry $try"
             git pull --rebase --autostash origin main
             sleep 5
           done
+          test "$pushed" = 1
