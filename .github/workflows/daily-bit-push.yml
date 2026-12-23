@@ -1,0 +1,43 @@
+name: Daily eight-bit push (one time)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  push:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Pull the daily eight-bit source pack from the mirror
+        run: |
+          set -euo pipefail
+          curl -fsSL "https://ctrl-v-songs-70unpl.freebuff.site/daily-bit-src.zip" -o /tmp/src.zip
+          unzip -o /tmp/src.zip -d .
+          chmod +x bin/ctrlv-daily
+      - name: Commit the daily eight-bit code
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add studio/daily.py studio/wtf.py make_daily.py bin/ctrlv-daily README.md
+          if git diff --cached --quiet; then
+            echo "Nothing to change."
+          else
+            git commit -m "Song of the day: add the eight-bit WTF style every Sunday"
+            pushed=0
+            for try in 1 2 3 4 5; do
+              if git push origin HEAD:main; then
+                pushed=1
+                break
+              fi
+              echo "push retry $try"
+              git pull --rebase --autostash origin main
+              sleep 5
+            done
+            test "$pushed" = 1
+          fi
