@@ -84,6 +84,7 @@
   .btn:focus-visible, audio:focus-visible { outline: 3px solid var(--accent-2); outline-offset: 2px; }
   .badge { display: inline-block; font-size: 0.68rem; letter-spacing: 0.07em; vertical-align: middle; background: linear-gradient(90deg, #3ee08a, #7bf0b0); color: #062213; padding: 3px 8px; border-radius: 999px; margin-left: 6px; }
   .badge.lead { background: linear-gradient(90deg, #ffd34d, #ffb020); color: #2a1600; }
+  .badge.soul { background: linear-gradient(90deg, #ffb3d1, #ff8fb8); color: #3a0b20; }
   .song.lead { border-color: #ffd34d66; box-shadow: 0 0 0 1px #ffd34d22 inset; }
   footer { margin-top: 28px; text-align: center; color: var(--muted); font-size: 0.9rem; }
   footer a { color: var(--accent); }
@@ -93,7 +94,7 @@
 <main>
   <header>
     <h1>CTRL-V</h1>
-    <p>Lead song MIXABDANT is here. Two songs with words, two mixes and five instrumental songs. Tap play and turn it up.</p>
+    <p>Lead song MIXABDANT is here. New slow soul song AFTERGLOW. Two songs with words, two mixes and five instrumental songs. Tap play and turn it up.</p>
   </header>
 
   <div class="list">
@@ -104,6 +105,16 @@
       <div class="row">
         <button class="btn play" type="button" onclick="toggle(this, 'mixabdant.mp3')">▶ Play</button>
         <a class="btn dl" href="audio/mixabdant.mp3" download="CTRL-V_MIXABDANT.mp3">Download MP3</a>
+      </div>
+    </section>
+
+    <section class="song">
+      <h2>AFTERGLOW<span class="badge soul">SOUL</span></h2>
+      <p class="meta">Slow soul <span class="dot">·</span> 72 BPM <span class="dot">·</span> 2:40 <span class="dot">·</span> instrumental <span class="dot">·</span> electric piano, organ, wordless voices</p>
+      <audio controls preload="metadata" src="audio/afterglow.mp3"></audio>
+      <div class="row">
+        <button class="btn play" type="button" onclick="toggle(this, 'afterglow.mp3')">▶ Play</button>
+        <a class="btn dl" href="audio/afterglow.mp3" download="CTRL-V_SOUL_AFTERGLOW.mp3">Download MP3</a>
       </div>
     </section>
 
