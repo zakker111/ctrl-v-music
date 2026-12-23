@@ -1,0 +1,35 @@
+name: Fetch song audio into the repo
+
+on:
+  push:
+    branches: [main]
+    paths-ignore:
+      - 'audio/**'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Download the five MP3 masters (instrumental)
+        run: |
+          mkdir -p audio
+          BASE="https://ctrl-v-songs-70unpl.freebuff.site/audio"
+          for n in paste-the-future pixel-heart fedora-reivi viimeinen-sieni sto-litsa; do
+            if [ ! -s "audio/$n.mp3" ]; then
+              curl -fsSL --retry 4 --retry-delay 3 -o "audio/$n.mp3" "$BASE/$n.mp3"
+            fi
+          done
+          ls -l audio
+          if [ -n "$(git status --porcelain audio)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add audio
+            git commit -m "Add the five CTRL-V song MP3s (instrumental masters)"
+            git push
+          fi
