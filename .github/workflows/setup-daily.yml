@@ -11,6 +11,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - name: Download the studio code pack
         run: |
@@ -22,17 +24,18 @@ jobs:
 
       - name: Commit the studio code and the daily workflow
         run: |
-          set -euo pipefail
-          git rm -q .github/workflows/fetch-audio.yml .github/workflows/fetch-site.yml .github/workflows/setup-daily.yml
+          set -euxo pipefail
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git rm -q --ignore-unmatch .github/workflows/setup-daily.yml
           git add -A studio make_daily.py analyze.py requirements.txt index.html README.md .github
+          git status --short | head -40
           git commit -m "Add the song-of-the-day studio code and workflow"
           for try in 1 2 3 4 5; do
-            git pull --rebase --autostash origin main
             if git push origin HEAD:main; then
               break
             fi
             echo "push retry $try"
+            git pull --rebase --autostash origin main
             sleep 5
           done
