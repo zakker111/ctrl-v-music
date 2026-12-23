@@ -99,7 +99,7 @@
   .badge.bass { background: linear-gradient(90deg, #a78bfa, #6d28d9); color: #f4efff; }
   .song.hero { border-color: #ffb02055; }
   .badge.bit { background: linear-gradient(90deg, #d4ff4d, #7ee800); color: #102000; }
-  .song.wtf { border-color: #d4ff4d66; box-shadow: 0 0 0 1px #d4ff4d22 inset; }
+  .song.wtf, .song.banger { border-color: #d4ff4d66; box-shadow: 0 0 0 1px #d4ff4d22 inset; }
   .badge + .badge { margin-left: 4px; }
   .section-title { margin: 22px 4px 10px; font-size: 0.78rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); font-weight: 700; }
   .section-title:first-of-type { margin-top: 6px; }
@@ -113,8 +113,41 @@
 <main>
   <header>
     <h1>CTRL-V</h1>
-    <p>NEW: WTF_MACHINE — rough 8-bit NES-style banger with a heartbeat beat, a screaming screech bass, big ups and downs and an uplifting hook. Also new: the hero set — JUNGLE FURY (drum &amp; bass), IRON ENGINE (industrial metal-techno), TITAN'S GATE (epic trailer) and BASS REACTOR (dubstep). Lead song MIXABDANT is here. Six more songs in six styles and tempos: RAVE WING, SKY MODULE, PULSE RUNNER, FUNK BYTE, MIDNIGHT MODEM, NEON STATIC. Also: slow soul AFTERGLOW and Phobia II game-synth versions of SEPPO THE GREAT and HISTORY OF THE BEAT. And a new song every day (song of the day). Tap play and turn it up.</p>
+    <p>NEW: three 16-bit bangers — PRESS PLAY (arcade rush, four-on-the-floor chip kick, coin blips), STAY UP (all-night bounce, broken beat, rolling 16th bass) and STAY DRUNK (limping wobble groove, slurred bass and lead). Heavy bass, odd beats. Also: WTF_MACHINE — rough 8-bit NES-style banger with a heartbeat beat, a screaming screech bass, big ups and downs and an uplifting hook. The hero set — JUNGLE FURY (drum &amp; bass), IRON ENGINE (industrial metal-techno), TITAN'S GATE (epic trailer) and BASS REACTOR (dubstep). Lead song MIXABDANT is here. Six more songs in six styles and tempos: RAVE WING, SKY MODULE, PULSE RUNNER, FUNK BYTE, MIDNIGHT MODEM, NEON STATIC. Also: slow soul AFTERGLOW and Phobia II game-synth versions of SEPPO THE GREAT and HISTORY OF THE BEAT. And a new song every day (song of the day). Tap play and turn it up.</p>
   </header>
+
+  <h2 class="section-title">16-bit bangers — 3 new songs</h2>
+  <div class="list" id="bangers">
+    <section class="song banger">
+      <h2>PRESS PLAY<span class="badge bit">16-BIT</span><span class="badge">NEW</span></h2>
+      <p class="meta">16-bit arcade banger <span class="dot">·</span> 176 BPM <span class="dot">·</span> A minor <span class="dot">·</span> 1:11 <span class="dot">·</span> instrumental <span class="dot">·</span> four-on-the-floor chip kick, 16th gallop arcade bass, big sub, coin blips, silly loop hook</p>
+      <audio controls preload="metadata" src="audio/press-play.mp3"></audio>
+      <div class="row">
+        <button class="btn play" type="button" onclick="toggle(this, 'press-play.mp3')">▶ Play</button>
+        <a class="btn dl" href="audio/press-play.mp3" download="CTRL-V_PRESS_PLAY.mp3">Download MP3</a>
+      </div>
+    </section>
+
+    <section class="song banger">
+      <h2>STAY UP<span class="badge bit">16-BIT</span><span class="badge">NEW</span></h2>
+      <p class="meta">16-bit all-night bounce <span class="dot">·</span> 168 BPM <span class="dot">·</span> E minor <span class="dot">·</span> 1:14 <span class="dot">·</span> instrumental <span class="dot">·</span> broken bounce beat, rolling 16th chip bass, big sub, rim clicks, rising hook</p>
+      <audio controls preload="metadata" src="audio/stay-up.mp3"></audio>
+      <div class="row">
+        <button class="btn play" type="button" onclick="toggle(this, 'stay-up.mp3')">▶ Play</button>
+        <a class="btn dl" href="audio/stay-up.mp3" download="CTRL-V_STAY_UP.mp3">Download MP3</a>
+      </div>
+    </section>
+
+    <section class="song banger">
+      <h2>STAY DRUNK<span class="badge bit">16-BIT</span><span class="badge">NEW</span></h2>
+      <p class="meta">16-bit limping wobble groove <span class="dot">·</span> 160 BPM <span class="dot">·</span> D minor <span class="dot">·</span> 1:18 <span class="dot">·</span> instrumental <span class="dot">·</span> limping kick, swung hats, slurred wobble bass, sliding lead, boing hits</p>
+      <audio controls preload="metadata" src="audio/stay-drunk.mp3"></audio>
+      <div class="row">
+        <button class="btn play" type="button" onclick="toggle(this, 'stay-drunk.mp3')">▶ Play</button>
+        <a class="btn dl" href="audio/stay-drunk.mp3" download="CTRL-V_STAY_DRUNK.mp3">Download MP3</a>
+      </div>
+    </section>
+  </div>
 
   <h2 class="section-title">Newest song</h2>
   <div class="list" id="newest">

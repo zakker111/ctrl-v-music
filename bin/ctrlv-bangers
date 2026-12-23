@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+# CTRL-V 16-bit bangers: PRESS PLAY, STAY UP, STAY DRUNK.
+#   ./bin/ctrlv-bangers [--only press|stay|drunk] [--out DIR] [--no-encode]
+cd "$(dirname "$0")/.." && exec ./.venv/bin/python make_bangers.py "$@"
