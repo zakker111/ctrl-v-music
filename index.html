@@ -92,7 +92,11 @@
   .badge.funk { background: linear-gradient(90deg, #ffe066, #f4b400); color: #2b1d00; }
   .badge.chill { background: linear-gradient(90deg, #9be8d0, #4fbfa0); color: #042a20; }
   .badge.night { background: linear-gradient(90deg, #e0a3ff, #b05cf0); color: #1c0630; }
+  .badge.daily { background: linear-gradient(90deg, #ffffff, #c9d4ee); color: #10182b; }
   .badge + .badge { margin-left: 4px; }
+  .section-title { margin: 22px 4px 10px; font-size: 0.78rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); font-weight: 700; }
+  .section-title:first-of-type { margin-top: 6px; }
+  .song.daily { border-color: #c9d4ee55; }
   .song.lead { border-color: #ffd34d66; box-shadow: 0 0 0 1px #ffd34d22 inset; }
   footer { margin-top: 28px; text-align: center; color: var(--muted); font-size: 0.9rem; }
   footer a { color: var(--accent); }
@@ -102,9 +106,24 @@
 <main>
   <header>
     <h1>CTRL-V</h1>
-    <p>Lead song MIXABDANT is here. Six new songs in six styles and tempos: RAVE WING, SKY MODULE, PULSE RUNNER, FUNK BYTE, MIDNIGHT MODEM, NEON STATIC. Also: slow soul AFTERGLOW and Phobia II game-synth versions of SEPPO THE GREAT and HISTORY OF THE BEAT. Tap play and turn it up.</p>
+    <p>Lead song MIXABDANT is here. Six new songs in six styles and tempos: RAVE WING, SKY MODULE, PULSE RUNNER, FUNK BYTE, MIDNIGHT MODEM, NEON STATIC. Also: slow soul AFTERGLOW and Phobia II game-synth versions of SEPPO THE GREAT and HISTORY OF THE BEAT. And a new song every day (song of the day). Tap play and turn it up.</p>
   </header>
 
+  <h2 class="section-title">Song of the day</h2>
+  <div class="list" id="daily">
+    <!-- DAILY-CARDS -->
+    <section class="song daily" data-date="2026-12-23">
+      <h2>NEON STATIC<span class="badge night">NIGHT</span><span class="badge daily">DAILY</span></h2>
+      <p class="meta">Song of the day <span class="dot">·</span> Wed 23 Dec 2026 <span class="dot">·</span> Slow dark synthwave <span class="dot">·</span> 89 BPM <span class="dot">·</span> F# minor <span class="dot">·</span> 2:09 <span class="dot">·</span> instrumental</p>
+      <audio controls preload="metadata" src="audio/daily-neon-20261223.mp3"></audio>
+      <div class="row">
+        <button class="btn play" type="button" onclick="toggle(this, 'daily-neon-20261223.mp3')">▶ Play</button>
+        <a class="btn dl" href="audio/daily-neon-20261223.mp3" download="CTRL-V_DAILY_NEON_STATIC_20261223.mp3">Download MP3</a>
+      </div>
+    </section>
+  </div>
+
+  <h2 class="section-title">All songs</h2>
   <div class="list">
     <section class="song lead">
       <h2>MIXABDANT<span class="badge lead">LEAD</span></h2>
@@ -287,7 +306,7 @@
     </section>
   </div>
 
-  <footer>CTRL-V · MP3 320 kbps · loops best on headphones or a speaker.</footer>
+  <footer>CTRL-V · MP3 320 kbps · one new song every day · loops best on headphones or a speaker.</footer>
 </main>
 <script>
   var players = document.querySelectorAll("audio");
