@@ -4,6 +4,28 @@ Songs by CTRL-V with a simple mobile-friendly player page.
 
 Live page: https://zakker111.github.io/ctrl-v-music/
 
+## New: MODULE ERA — six new songs in six styles and tempos
+
+Six new original instrumentals, inspired by fast old-school game tracker modules (the Wings game music of Toni Puronvarsi, "PUKE_W02" / "PUKE_W03") and by all our earlier songs. No copied melodies, no vocals. Fast ones first, slow ones last:
+
+| Song | Style | Key | BPM | Length | Master (MP3) | Listen |
+|---|---|---|---|---|---|---|
+| RAVE WING | Happy-hardcore rave | A minor | 184 | 1:34 (93.91 s) | −10.9 LUFS, TP −0.9 dBFS | [rave-wing.mp3](audio/rave-wing.mp3) |
+| SKY MODULE | Fast tracker module | E minor | 176 | 2:00 (120.00 s) | −10.9 LUFS, TP −0.5 dBFS | [sky-module.mp3](audio/sky-module.mp3) |
+| PULSE RUNNER | Techno + tracker | F minor | 148 | 2:10 (129.73 s) | −11.0 LUFS, TP −0.5 dBFS | [pulse-runner.mp3](audio/pulse-runner.mp3) |
+| FUNK BYTE | Tracker funk / pop | A minor | 122 | 2:06 (125.90 s) | −11.0 LUFS, TP −0.7 dBFS | [funk-byte.mp3](audio/funk-byte.mp3) |
+| MIDNIGHT MODEM | Slow lo-fi chill | D minor | 92 | 2:05 (125.22 s) | −11.0 LUFS, TP −0.6 dBFS | [midnight-modem.mp3](audio/midnight-modem.mp3) |
+| NEON STATIC | Slow dark synthwave | G minor | 84 | 2:17 (137.14 s) | −11.1 LUFS, TP −0.4 dBFS | [neon-static.mp3](audio/neon-static.mp3) |
+
+- **RAVE WING** — 72 bars: intro, A, hook, break, hook, A, hook, outro. Hoover stabs, offbeat pump bass, rave claps, chord plucks, chip pulse lead.
+- **SKY MODULE** — 88 bars: intro, A1, B1, hook 1, break, A2, B2, hook 2, hook 3, outro. FM kick, chip snare, 16th FM bass, chip arps, tracker lead.
+- **PULSE RUNNER** — 80 bars: intro, build, drop 1, break, groove, drop 2, build 2, drop 3. Four-on-floor kick, rolling 16th bass, dark choir pad, FM lead, bang at the end.
+- **FUNK BYTE** — 64 bars: intro, A1, hook 1, A2, B, hook 2, break, hook 3, outro. Slap bass, EP chords, FM brass stabs, cowbell, chip hat and arp.
+- **MIDNIGHT MODEM** — 48 bars: intro, A1, hook 1, A2, B, hook 2, outro. Electric piano, brush snare, rim, shaker, tambourine, warm pad, light choir.
+- **NEON STATIC** — 48 bars: intro, A1, pre, hook 1, B, hook 2, outro. Gated snare, pulsing 8th saw bass, wide pad, dark choir, FM lead, FM brass at the bang.
+
+All six: 0 clipped samples, stereo correlation 0.90–0.96, clean fade endings, files `CTRL-V_*.wav / .mp3 / .flac / .mid` in `songs/`, render with `bin/ctrlv-module6`.
+
 ## New: PHOBIA II reworks (old-school game synth, with words)
 
 Two of our songs with words are reworked in the dark old-school game synth style of the "Phobia II" (Wah-Software, 1998) menu theme. The old versions stay on the page. Same words and same bar slots, new music.
@@ -94,4 +116,4 @@ Both use a natural (human-like) voice, pitch 1.0, with no ring modulation or bit
 **STO LITSA POWER MIX**: hotter master of the pop track, built from the old stems. Rebuilt kick (deep thump + click), new power bass (sub sine + driven saw growl, pumped hard by the kick), new groove layers (swung shaker, tambourine, rim, flam claps), verse sits back and chorus hits full. −10.0 LUFS, true peak −0.5 dBFS (old: −11.4 LUFS). Compared with the old master: overall RMS +2.2 dB, sub bass +3.5 dB, bass 80–250 Hz +1.3 dB, highs +1.2 dB, chorus 2.3 dB louder than verse.
 
 - `index.html` — the player page (dark, mobile friendly, no external scripts).
-- `audio/` — the twelve MP3 masters (320 kbps, 44.1 kHz stereo).
+- `audio/` — the eighteen MP3 masters (320 kbps, 44.1 kHz stereo).
