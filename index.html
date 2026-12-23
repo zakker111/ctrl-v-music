@@ -86,6 +86,13 @@
   .badge.lead { background: linear-gradient(90deg, #ffd34d, #ffb020); color: #2a1600; }
   .badge.soul { background: linear-gradient(90deg, #ffb3d1, #ff8fb8); color: #3a0b20; }
   .badge.phobia { background: linear-gradient(90deg, #c4b5fd, #8b5cf6); color: #170a33; }
+  .badge.rave { background: linear-gradient(90deg, #ffb347, #ff7a1a); color: #2b1200; }
+  .badge.module { background: linear-gradient(90deg, #7fe7ff, #35b6e8); color: #04212e; }
+  .badge.techno { background: linear-gradient(90deg, #8fb4ff, #4f6dff); color: #06103a; }
+  .badge.funk { background: linear-gradient(90deg, #ffe066, #f4b400); color: #2b1d00; }
+  .badge.chill { background: linear-gradient(90deg, #9be8d0, #4fbfa0); color: #042a20; }
+  .badge.night { background: linear-gradient(90deg, #e0a3ff, #b05cf0); color: #1c0630; }
+  .badge + .badge { margin-left: 4px; }
   .song.lead { border-color: #ffd34d66; box-shadow: 0 0 0 1px #ffd34d22 inset; }
   footer { margin-top: 28px; text-align: center; color: var(--muted); font-size: 0.9rem; }
   footer a { color: var(--accent); }
@@ -95,7 +102,7 @@
 <main>
   <header>
     <h1>CTRL-V</h1>
-    <p>Lead song MIXABDANT is here. New slow soul song AFTERGLOW. New Phobia II game-synth versions of SEPPO THE GREAT and HISTORY OF THE BEAT. Tap play and turn it up.</p>
+    <p>Lead song MIXABDANT is here. Six new songs in six styles and tempos: RAVE WING, SKY MODULE, PULSE RUNNER, FUNK BYTE, MIDNIGHT MODEM, NEON STATIC. Also: slow soul AFTERGLOW and Phobia II game-synth versions of SEPPO THE GREAT and HISTORY OF THE BEAT. Tap play and turn it up.</p>
   </header>
 
   <div class="list">
@@ -116,6 +123,66 @@
       <div class="row">
         <button class="btn play" type="button" onclick="toggle(this, 'afterglow.mp3')">▶ Play</button>
         <a class="btn dl" href="audio/afterglow.mp3" download="CTRL-V_SOUL_AFTERGLOW.mp3">Download MP3</a>
+      </div>
+    </section>
+
+    <section class="song">
+      <h2>RAVE WING<span class="badge rave">RAVE</span><span class="badge">NEW</span></h2>
+      <p class="meta">Happy-hardcore rave · 184 BPM · 1:34 · instrumental · hoover stabs, offbeat pump bass, chip lead</p>
+      <audio controls preload="metadata" src="audio/rave-wing.mp3"></audio>
+      <div class="row">
+        <button class="btn play" type="button" onclick="toggle(this, 'rave-wing.mp3')">▶ Play</button>
+        <a class="btn dl" href="audio/rave-wing.mp3" download="CTRL-V_RAVE_WING.mp3">Download MP3</a>
+      </div>
+    </section>
+
+    <section class="song">
+      <h2>SKY MODULE<span class="badge module">MODULE</span><span class="badge">NEW</span></h2>
+      <p class="meta">Fast tracker module · 176 BPM · 2:00 · instrumental · 16th FM bass, chip arps, tracker lead</p>
+      <audio controls preload="metadata" src="audio/sky-module.mp3"></audio>
+      <div class="row">
+        <button class="btn play" type="button" onclick="toggle(this, 'sky-module.mp3')">▶ Play</button>
+        <a class="btn dl" href="audio/sky-module.mp3" download="CTRL-V_SKY_MODULE.mp3">Download MP3</a>
+      </div>
+    </section>
+
+    <section class="song">
+      <h2>PULSE RUNNER<span class="badge techno">TECHNO</span><span class="badge">NEW</span></h2>
+      <p class="meta">Techno + tracker · 148 BPM · 2:10 · instrumental · four-on-floor kick, rolling bass, dark pad, FM lead</p>
+      <audio controls preload="metadata" src="audio/pulse-runner.mp3"></audio>
+      <div class="row">
+        <button class="btn play" type="button" onclick="toggle(this, 'pulse-runner.mp3')">▶ Play</button>
+        <a class="btn dl" href="audio/pulse-runner.mp3" download="CTRL-V_PULSE_RUNNER.mp3">Download MP3</a>
+      </div>
+    </section>
+
+    <section class="song">
+      <h2>FUNK BYTE<span class="badge funk">FUNK</span><span class="badge">NEW</span></h2>
+      <p class="meta">Tracker funk / pop · 122 BPM · 2:06 · instrumental · slap bass, FM brass, EP chords, cowbell</p>
+      <audio controls preload="metadata" src="audio/funk-byte.mp3"></audio>
+      <div class="row">
+        <button class="btn play" type="button" onclick="toggle(this, 'funk-byte.mp3')">▶ Play</button>
+        <a class="btn dl" href="audio/funk-byte.mp3" download="CTRL-V_FUNK_BYTE.mp3">Download MP3</a>
+      </div>
+    </section>
+
+    <section class="song">
+      <h2>MIDNIGHT MODEM<span class="badge chill">CHILL</span><span class="badge">NEW</span></h2>
+      <p class="meta">Slow lo-fi chill · 92 BPM · 2:05 · instrumental · electric piano, brush snare, soft hats, warm pad</p>
+      <audio controls preload="metadata" src="audio/midnight-modem.mp3"></audio>
+      <div class="row">
+        <button class="btn play" type="button" onclick="toggle(this, 'midnight-modem.mp3')">▶ Play</button>
+        <a class="btn dl" href="audio/midnight-modem.mp3" download="CTRL-V_MIDNIGHT_MODEM.mp3">Download MP3</a>
+      </div>
+    </section>
+
+    <section class="song">
+      <h2>NEON STATIC<span class="badge night">NIGHT</span><span class="badge">NEW</span></h2>
+      <p class="meta">Slow dark synthwave · 84 BPM · 2:17 · instrumental · gated snare, pulsing saw bass, wide pad, dark choir</p>
+      <audio controls preload="metadata" src="audio/neon-static.mp3"></audio>
+      <div class="row">
+        <button class="btn play" type="button" onclick="toggle(this, 'neon-static.mp3')">▶ Play</button>
+        <a class="btn dl" href="audio/neon-static.mp3" download="CTRL-V_NEON_STATIC.mp3">Download MP3</a>
       </div>
     </section>
 
