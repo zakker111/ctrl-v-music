@@ -4,7 +4,20 @@ Songs by CTRL-V with a simple mobile-friendly player page.
 
 Live page: https://zakker111.github.io/ctrl-v-music/
 
-## New: MODULE ERA — six new songs in six styles and tempos
+## Song of the day — one new song every day
+
+The page has a **Song of the day** section at the top. A scheduled GitHub Actions workflow (`.github/workflows/daily-song.yml`, every day at 06:00 UTC, plus manual runs) renders one new instrumental song and commits its card and MP3 to `index.html` and `audio/`. Each song lands in the list with its date, e.g. `audio/daily-<style>-<YYYYMMDD>.mp3`.
+
+Rules of the daily song (same as the six module-era songs): original melody, instrumental, one of the six styles (rave, tracker module, techno, tracker funk, lo-fi chill, dark synthwave), own key and tempo, form with a bang ending, same voices and master chain, no copied melodies, no vocals. The date is the seed: the same date always gives the same song. Per date the key, the tempo (inside the style window), the lead melodies, the lead rhythm, the bass riff (pulse, funk, modem) and the 16th arp contour change. Form, drum patterns, voices and the master stay from the style engine.
+
+Six checks guard every song: length >= 60 s, 0 clipped samples, MP3 true peak <= -0.3 dBFS, loudness -12.5 .. -10.0 LUFS, stereo correlation >= 0.5, MIDI notes >= 100. A song that fails a check is not published.
+
+- Code: `studio/daily.py` (variation engine on `studio/module6.py`), `make_daily.py`, `bin/ctrlv-daily`.
+- Local run: `bin/ctrlv-daily --date 2026-12-24 --publish` (WAV 24-bit, MP3 320 kbps, FLAC, MIDI into `songs/`; card and MP3 into `site/`).
+- Workflow run: `python make_daily.py --out build --site-dir . --publish`.
+- Re-run a date: same date, same song; the card is replaced, not doubled.
+
+## MODULE ERA — six new songs in six styles and tempos
 
 Six new original instrumentals, inspired by fast old-school game tracker modules (the Wings game music of Toni Puronvarsi, "PUKE_W02" / "PUKE_W03") and by all our earlier songs. No copied melodies, no vocals. Fast ones first, slow ones last:
 
