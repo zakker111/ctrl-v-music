@@ -82,6 +82,7 @@
   .btn.play:active { transform: scale(0.985); }
   .btn.dl { background: #171c2b; }
   .btn:focus-visible, audio:focus-visible { outline: 3px solid var(--accent-2); outline-offset: 2px; }
+  .badge { display: inline-block; font-size: 0.68rem; letter-spacing: 0.07em; vertical-align: middle; background: linear-gradient(90deg, #3ee08a, #7bf0b0); color: #062213; padding: 3px 8px; border-radius: 999px; margin-left: 6px; }
   footer { margin-top: 28px; text-align: center; color: var(--muted); font-size: 0.9rem; }
   footer a { color: var(--accent); }
 </style>
@@ -90,13 +91,33 @@
 <main>
   <header>
     <h1>CTRL-V</h1>
-    <p>Five songs. All instrumental. Tap play and turn it up.</p>
+    <p>Two new songs with words, plus five instrumental songs. Tap play and turn it up.</p>
   </header>
 
   <div class="list">
     <section class="song">
+      <h2>SEPPO THE GREAT<span class="badge">NEW</span></h2>
+      <p class="meta">Pop remix <span class="dot">·</span> 124 BPM <span class="dot">·</span> 1:33 <span class="dot">·</span> with words</p>
+      <audio controls preload="metadata" src="audio/seppo-the-great.mp3"></audio>
+      <div class="row">
+        <button class="btn play" type="button" onclick="toggle(this, 'seppo-the-great.mp3')">▶ Play</button>
+        <a class="btn dl" href="audio/seppo-the-great.mp3" download="CTRL-V_SEPPO_THE_GREAT.mp3">Download MP3</a>
+      </div>
+    </section>
+
+    <section class="song">
+      <h2>HISTORY OF THE BEAT<span class="badge">NEW</span></h2>
+      <p class="meta">FM rock remix <span class="dot">·</span> 140 BPM <span class="dot">·</span> 1:26 <span class="dot">·</span> with words</p>
+      <audio controls preload="metadata" src="audio/history-of-the-beat.mp3"></audio>
+      <div class="row">
+        <button class="btn play" type="button" onclick="toggle(this, 'history-of-the-beat.mp3')">▶ Play</button>
+        <a class="btn dl" href="audio/history-of-the-beat.mp3" download="CTRL-V_HISTORY_OF_THE_BEAT.mp3">Download MP3</a>
+      </div>
+    </section>
+
+    <section class="song">
       <h2>PASTE THE FUTURE</h2>
-      <p class="meta">Techno <span class="dot">·</span> 128 BPM <span class="dot">·</span> 2:30</p>
+      <p class="meta">Techno <span class="dot">·</span> 128 BPM <span class="dot">·</span> 2:30 <span class="dot">·</span> instrumental</p>
       <audio controls preload="metadata" src="audio/paste-the-future.mp3"></audio>
       <div class="row">
         <button class="btn play" type="button" onclick="toggle(this, 'paste-the-future.mp3')">▶ Play</button>
@@ -106,7 +127,7 @@
 
     <section class="song">
       <h2>PIXEL HEART</h2>
-      <p class="meta">16-bit game style <span class="dot">·</span> 144 BPM <span class="dot">·</span> 2:30</p>
+      <p class="meta">16-bit game style <span class="dot">·</span> 144 BPM <span class="dot">·</span> 2:30 <span class="dot">·</span> instrumental</p>
       <audio controls preload="metadata" src="audio/pixel-heart.mp3"></audio>
       <div class="row">
         <button class="btn play" type="button" onclick="toggle(this, 'pixel-heart.mp3')">▶ Play</button>
@@ -116,7 +137,7 @@
 
     <section class="song">
       <h2>FEDORA REIVI</h2>
-      <p class="meta">DOS FM style <span class="dot">·</span> 140 BPM <span class="dot">·</span> 1:26</p>
+      <p class="meta">DOS FM style <span class="dot">·</span> 140 BPM <span class="dot">·</span> 1:26 <span class="dot">·</span> instrumental</p>
       <audio controls preload="metadata" src="audio/fedora-reivi.mp3"></audio>
       <div class="row">
         <button class="btn play" type="button" onclick="toggle(this, 'fedora-reivi.mp3')">▶ Play</button>
@@ -126,7 +147,7 @@
 
     <section class="song">
       <h2>VIIMEINEN SIENI</h2>
-      <p class="meta">DOS FM style <span class="dot">·</span> 150 BPM <span class="dot">·</span> 1:26</p>
+      <p class="meta">DOS FM style <span class="dot">·</span> 150 BPM <span class="dot">·</span> 1:26 <span class="dot">·</span> instrumental</p>
       <audio controls preload="metadata" src="audio/viimeinen-sieni.mp3"></audio>
       <div class="row">
         <button class="btn play" type="button" onclick="toggle(this, 'viimeinen-sieni.mp3')">▶ Play</button>
@@ -136,7 +157,7 @@
 
     <section class="song">
       <h2>100ЛИЦЯ (STO LITSA)</h2>
-      <p class="meta">Dance pop <span class="dot">·</span> 124 BPM <span class="dot">·</span> 1:33</p>
+      <p class="meta">Dance pop <span class="dot">·</span> 124 BPM <span class="dot">·</span> 1:33 <span class="dot">·</span> instrumental</p>
       <audio controls preload="metadata" src="audio/sto-litsa.mp3"></audio>
       <div class="row">
         <button class="btn play" type="button" onclick="toggle(this, 'sto-litsa.mp3')">▶ Play</button>
