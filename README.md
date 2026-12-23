@@ -4,6 +4,25 @@ Songs by CTRL-V with a simple mobile-friendly player page.
 
 Live page: https://zakker111.github.io/ctrl-v-music/
 
+## Lead song: MIXABDANT (instrumental)
+
+[MIXABDANT — 2:08](audio/mixabdant.mp3) — the lead song: PIXEL HEART + PASTE THE FUTURE in one track at 150 BPM (C major / A minor). A new re-render, not a splice: PIXEL HEART melodies (chip lead, arps, bells, coin) over the PASTE THE FUTURE techno engine (909 kick, rolling 16th bass, offbeat stabs, techno lead). 80 bars, 128.0 s, −10.9 LUFS, true peak −0.8 dBFS (MP3). Ends in BANG, BANG, BANG, BOOOOM.
+
+| Time | Part |
+|---|---|
+| 0:00 | intro: kick, 16th chip arp, hats, riser |
+| 0:06 | A1: PIXEL HEART verse melody |
+| 0:19 | hook 1 (drop): PIXEL HEART chorus melody |
+| 0:32 | A2: verse melody with octave layer |
+| 0:44 | B1: bridge melody with bells |
+| 0:57 | break: pad, arp, 4-bar riser, snare roll |
+| 1:04 | leadA (drop): PASTE THE FUTURE techno lead |
+| 1:16 | hook 2 (drop): chorus melody |
+| 1:29 | leadB (drop): techno lead + bells |
+| 1:42 | build: rising chip arp, riser, snare roll |
+| 1:48 | hook 3 (final drop): chorus melody, everything on |
+| 2:01 | ending: groove, then BANG, BANG, BANG, BOOOOM at 2:04.8, 2:05.6, 2:06.0, 2:06.4 |
+
 ## New: songs with words
 
 | Song | Base beat | Style | Length | Audio |
@@ -29,7 +48,7 @@ Both use a natural (human-like) voice, pitch 1.0, with no ring modulation or bit
 | 0:41 | FEDORA REIVI riff | 24–27 | riff |
 | 0:48 | FEDORA REIVI hook 2 | 36–43 | drop 1 again |
 | 1:02 | FEDORA REIVI outro 44–46 | 44–46 | bridge: groove + snare roll |
-| 1:07 | VIIMEINEN SIENI verse 1 | 4–11 | key E minor to D minor, 140 to 150 BPM |
+| 1:07 | VIIMEINEN SIENI verse 1 | 4–11 | key E minor → D minor, 140 → 150 BPM |
 | 1:20 | VIIMEINEN SIENI chorus 1 | 12–19 | drop 2 |
 | 1:32 | VIIMEINEN SIENI riff | 20–23 | riff |
 | 1:39 | VIIMEINEN SIENI bridge | 32–35 | lift |
@@ -49,4 +68,4 @@ Both use a natural (human-like) voice, pitch 1.0, with no ring modulation or bit
 **STO LITSA POWER MIX**: hotter master of the pop track, built from the old stems. Rebuilt kick (deep thump + click), new power bass (sub sine + driven saw growl, pumped hard by the kick), new groove layers (swung shaker, tambourine, rim, flam claps), verse sits back and chorus hits full. −10.0 LUFS, true peak −0.5 dBFS (old: −11.4 LUFS). Compared with the old master: overall RMS +2.2 dB, sub bass +3.5 dB, bass 80–250 Hz +1.3 dB, highs +1.2 dB, chorus 2.3 dB louder than verse.
 
 - `index.html` — the player page (dark, mobile friendly, no external scripts).
-- `audio/` — the eight MP3 masters (320 kbps, 44.1 kHz stereo).
+- `audio/` — the nine MP3 masters (320 kbps, 44.1 kHz stereo).
