@@ -1,4 +1,4 @@
-name: Fetch song audio into the repo
+name: Fetch the site page and song audio into the repo
 
 on:
   push:
@@ -16,20 +16,21 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Download the five MP3 masters (instrumental)
+      - name: Download index.html and any missing MP3 masters
         run: |
           mkdir -p audio
-          BASE="https://ctrl-v-songs-70unpl.freebuff.site/audio"
-          for n in paste-the-future pixel-heart fedora-reivi viimeinen-sieni sto-litsa; do
+          BASE="https://ctrl-v-songs-70unpl.freebuff.site"
+          curl -fsSL --retry 4 --retry-delay 3 -o index.html "$BASE/index.html"
+          for n in paste-the-future pixel-heart fedora-reivi viimeinen-sieni sto-litsa seppo-the-great history-of-the-beat; do
             if [ ! -s "audio/$n.mp3" ]; then
-              curl -fsSL --retry 4 --retry-delay 3 -o "audio/$n.mp3" "$BASE/$n.mp3"
+              curl -fsSL --retry 4 --retry-delay 3 -o "audio/$n.mp3" "$BASE/audio/$n.mp3"
             fi
           done
-          ls -l audio
-          if [ -n "$(git status --porcelain audio)" ]; then
+          ls -l index.html audio
+          if [ -n "$(git status --porcelain index.html audio)" ]; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add audio
-            git commit -m "Add the five CTRL-V song MP3s (instrumental masters)"
+            git add index.html audio
+            git commit -m "Update the site page and song MP3s"
             git push
           fi
