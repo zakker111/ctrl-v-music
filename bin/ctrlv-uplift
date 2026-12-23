@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+# CTRL-V UPLIFT: SUNSHINE SPRITE and PIXEL PARADE (two happy major-key 16-bit bangers).
+#   ./bin/ctrlv-uplift [--only sun|par] [--out DIR] [--no-encode]
+cd "$(dirname "$0")/.." && exec ./.venv/bin/python make_uplift.py "$@"

@@ -21,6 +21,21 @@ Six checks guard every song: length >= 60 s, 0 clipped samples, MP3 true peak <=
 - Workflow run: `python make_daily.py --out build --site-dir . --publish`.
 - Re-run a date: same date, same song; the card is replaced, not doubled.
 
+## UPLIFT — two happy 16-bit bangers in major keys
+
+Two fast, happy 16-bit chip instrumentals with heavy bass and new major-key chord loops (no other CTRL-V song uses these chords or keys). No vocals.
+
+| Song | Style | Key | Chords | BPM | Length | Listen |
+|------|-------|-----|--------|-----|--------|--------|
+| SUNSHINE SPRITE | 16-bit sunny arcade bounce | A major | A - E - F#m - D | 172 | 1:13 | [audio/sunshine-sprite.mp3](audio/sunshine-sprite.mp3) |
+| PIXEL PARADE | 16-bit happy parade march | B major | B - G#m - E - F# | 164 | 1:16 | [audio/pixel-parade.mp3](audio/pixel-parade.mp3) |
+
+- Bass: SUNSHINE SPRITE `bounce_bass` (stacked pulses + octave pop + sub, 16th-note bouncy riff, big sub under it), PIXEL PARADE `march_bass` (2-op FM body + square + deep sine sub, stomp-march riff, big sub under it).
+- Beats: SUNSHINE SPRITE four-on-the-floor happy bounce (extra kick on 14, open hats, coin blips, sparkle bells on every beat in the hooks). PIXEL PARADE stomp-march (kick on every beat, rim clicks, clap + snare on 2 and 4, march snare pickup, sparkle bells).
+- Form for both: intro 4 | drop1 8 | hook 8 | drop2 8 | break 4 | hook2 8 | drop3 8 | outro 4 (bang at bar 48). Hooks are written in the major scale (rewrite of the bangers hook writer with a major scale, max 2 steps per note).
+- Measured: SUNSHINE SPRITE 72.56 s (1:13), 1554 MIDI notes, -12.2 LUFS, MP3 true peak -0.9 dBFS, 0 clips, stereo correlation 0.985, low end 20-250 Hz -0.75 dB rel, highest MIDI note 85. PIXEL PARADE 76.10 s (1:16), 1583 MIDI notes, -11.9 LUFS, MP3 true peak -0.9 dBFS, 0 clips, stereo correlation 0.990, low end -0.70 dB rel, highest MIDI note 87.
+- Code: `studio/uplift.py`, `make_uplift.py`, `bin/ctrlv-uplift`. Files: `songs/CTRL-V_SUNSHINE_SPRITE.wav / .mp3 / .flac / .mid`, `songs/CTRL-V_PIXEL_PARADE.wav / .mp3 / .flac / .mid`. Checks: 7/7 pass for each (length >= 60 s and within 3 s of plan, 0 clips, true peak, loudness, stereo correlation, MIDI notes, big bass >= -2.5 dB rel).
+
 ## SCRATCH DISK — fast 8-bit DOS scratch (1:50, high ending)
 
 A fast, rough, lo-fi DOS 8-bit instrumental with a very scratchy bass. It climbs up at the end to a very high part. No vocals. G minor, 188 BPM, 86 bars, 1:50.
