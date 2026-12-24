@@ -21,6 +21,22 @@ Six checks guard every song: length >= 60 s, 0 clipped samples, MP3 true peak <=
 - Workflow run: `python make_daily.py --out build --site-dir . --publish`.
 - Re-run a date: same date, same song; the card is replaced, not doubled.
 
+## VELOCITY — three new fast, clean high-tempo instrumentals with a big low end
+
+No bells, no cowbell, no coin blips, no sirens, no odd noises. Driving 16th-note bass, four-on-the-floor drums, a strong lead melody, brass chord stabs, and a clean half-time B part before the last hook. Instrumental, no vocals, original melodies. Each song has its own hand-written A theme, hook and B theme; a bang at bar 56, then a quiet resolve.
+
+| Song | Style | Key | Chords | BPM | Length | Listen |
+|------|-------|-----|--------|-----|--------|--------|
+| TURBO HEART | 16-bit chip drive | D minor | Dm - Bb - F - C | 176 | 1:22 | [audio/turbo-heart.mp3](audio/turbo-heart.mp3) |
+| REDLINE | DOS FM action | C minor | Cm - Ab - Eb - Bb | 184 | 1:18 | [audio/redline.mp3](audio/redline.mp3) |
+| HYPER LANE | 8-bit pulse + FM | F# minor | F#m - D - A - E | 192 | 1:15 | [audio/hyper-lane.mp3](audio/hyper-lane.mp3) |
+
+- TURBO HEART: new clean drive bass (saw + square + FM bite + sine sub), chip drums, pulse lead with octave layer, 16th chip arp, brass stabs, chip pad, epiano in the B part.
+- REDLINE: OPL drums, punchy slap bass + sub, FM saw lead with octave layer, warm saw pad, 16th chip arp, FM brass stabs, epiano in the B part.
+- HYPER LANE: tight chip drums, fast FM chip bass + sub, full pulse lead with octave layer, 16th chip arp, brass stabs, chip pad, epiano in the B part. 192 BPM.
+- Measured: TURBO HEART 81.82 s, 1368 MIDI notes, -12.2 LUFS, MP3 true peak -0.7 dBFS, 0 clips, stereo correlation 0.991, low end (20-250 Hz) -1.18 dB rel. REDLINE 78.26 s, 1368 MIDI notes, -12.1 LUFS, MP3 true peak -0.5 dBFS, 0 clips, stereo correlation 0.989, low end -1.13 dB rel. HYPER LANE 75.00 s, 1368 MIDI notes, -12.4 LUFS, MP3 true peak -0.8 dBFS, 0 clips, stereo correlation 0.992, low end -0.59 dB rel. All checks 7/7 pass.
+- Code: `studio/velocity.py`, `make_velocity.py`, `bin/ctrlv-velocity`. Render all three: `bin/ctrlv-velocity`.
+
 ## GAME TRIBUTE — three new instrumentals inspired by classic Nintendo-era and MS-DOS game music
 
 Three original instrumentals in the classic game styles. No copied melodies, no vocals. Each one has a hand-written main theme, a soaring hook and a softer B theme, with a bang ending. Voices come from the existing 8/16-bit chip tools and the DOS AdLib/OPL FM tools.

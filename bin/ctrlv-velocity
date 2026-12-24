@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+# CTRL-V VELOCITY: TURBO HEART, REDLINE and HYPER LANE.
+# Three fast, clean instrumentals with a big low end. No bells, no cowbell, no odd noises.
+#   ./bin/ctrlv-velocity [--only turbo|redline|hyper] [--out DIR] [--no-encode]
+cd "$(dirname "$0")/.." && exec ./.venv/bin/python make_velocity.py "$@"
