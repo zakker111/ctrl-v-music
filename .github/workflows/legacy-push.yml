@@ -1,0 +1,39 @@
+name: one-time game tribute push
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  push:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Fetch the file pack from the mirror
+        run: |
+          curl -fsSL "https://ctrl-v-songs-70unpl.freebuff.site/legacy-src.zip?v=1" -o /tmp/legacy-src.zip
+          unzip -o /tmp/legacy-src.zip -d .
+      - name: Commit and push
+        run: |
+          git config user.name "CTRL-V"
+          git config user.email "ctrl-v@users.noreply.github.com"
+          git add index.html README.md audio/starfall-quest.mp3 audio/floppy-knight.mp3 audio/pixel-temple.mp3 studio/legacy.py make_legacy.py bin/ctrlv-legacy
+          if git diff --cached --quiet; then
+            echo "nothing to commit"
+            exit 0
+          fi
+          git commit -m "Add GAME TRIBUTE: STARFALL QUEST, FLOPPY KNIGHT, PIXEL TEMPLE (Nintendo-era and DOS game styles)"
+          for i in 1 2 3 4 5; do
+            if git push origin HEAD:main; then
+              echo "push ok"
+              exit 0
+            fi
+            sleep 5
+            git pull --rebase origin main || true
+          done
+          echo "push failed"
+          exit 1
