@@ -21,6 +21,20 @@ Six checks guard every song: length >= 60 s, 0 clipped samples, MP3 true peak <=
 - Workflow run: `python make_daily.py --out build --site-dir . --publish`.
 - Re-run a date: same date, same song; the card is replaced, not doubled.
 
+## GAME TRIBUTE — three new instrumentals inspired by classic Nintendo-era and MS-DOS game music
+
+Three original instrumentals in the classic game styles. No copied melodies, no vocals. Each one has a hand-written main theme, a soaring hook and a softer B theme, with a bang ending. Voices come from the existing 8/16-bit chip tools and the DOS AdLib/OPL FM tools.
+
+| Song | Style | Key | Chords | BPM | Length | Listen |
+|------|-------|-----|--------|-----|--------|--------|
+| STARFALL QUEST | 16-bit adventure theme (Nintendo-era RPG feel + DOS FM brass) | F major | F - Am - Bb - C | 136 | 1:46 | [audio/starfall-quest.mp3](audio/starfall-quest.mp3) |
+| FLOPPY KNIGHT | DOS AdLib FM action (OPL drums, slap bass, FM lead, chip doubles) | B minor | Bm - G - Em - F# | 150 | 1:36 | [audio/floppy-knight.mp3](audio/floppy-knight.mp3) |
+| PIXEL TEMPLE | 8-bit pulse + DOS FM adventure (pulse lead, FM brass, epiano) | E major | E - A - B - C#m | 168 | 1:26 | [audio/pixel-temple.mp3](audio/pixel-temple.mp3) |
+
+- Form for all three: intro 4 | A1 8 | A2 8 | hook 8 | B 8 | hook2 8 | break 4 | final 8 | outro 4 (bang at bar 56).
+- Measured: STARFALL QUEST 105.88 s (1:46), 1282 MIDI notes, -12.0 LUFS, MP3 true peak -0.8 dBFS, 0 clips, stereo correlation 0.993, low end 20-250 Hz -0.74 dB rel, final section RMS -12.2 dBFS (loudest), highest MIDI note 84. FLOPPY KNIGHT 96.00 s (1:36), 1290 MIDI notes, -11.8 LUFS, MP3 true peak -1.0 dBFS, 0 clips, stereo correlation 0.988, low end -1.12 dB rel, final -12.2 dBFS, highest MIDI note 86. PIXEL TEMPLE 85.71 s (1:26), 1314 MIDI notes, -12.0 LUFS, MP3 true peak -0.9 dBFS, 0 clips, stereo correlation 0.992, low end -0.62 dB rel, final -12.3 dBFS, highest MIDI note 90.
+- Code: `studio/legacy.py`, `make_legacy.py`, `bin/ctrlv-legacy`. Files: `songs/CTRL-V_STARFALL_QUEST.wav / .mp3 / .flac / .mid`, `songs/CTRL-V_FLOPPY_KNIGHT.wav / .mp3 / .flac / .mid`, `songs/CTRL-V_PIXEL_TEMPLE.wav / .mp3 / .flac / .mid`. Checks: 7/7 pass for each (length, 0 clips, true peak, loudness, stereo correlation, MIDI notes, big bass >= -2.5 dB rel).
+
 ## UPLIFT — three happy hardcore 16-bit bangers in major keys (version 2: faster, harder)
 
 Three fast, happy, hardcore 16-bit chip instrumentals with heavy bass and new major-key chord loops (no other CTRL-V song uses these chords or keys). No vocals. Version 2 is faster, longer and harder: 60 bars, a new "final" part, hardcore stabs, growl menace riffs, sirens and handclaps. COMET RUSH is the newest song: G major, 186 BPM, 1:17.

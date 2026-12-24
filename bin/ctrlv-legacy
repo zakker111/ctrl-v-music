@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+# CTRL-V GAME TRIBUTE: STARFALL QUEST, FLOPPY KNIGHT and PIXEL TEMPLE.
+# Inspired by classic Nintendo-era game music and MS-DOS game music, all original.
+#   ./bin/ctrlv-legacy [--only star|floppy|temple] [--out DIR] [--no-encode]
+cd "$(dirname "$0")/.." && exec ./.venv/bin/python make_legacy.py "$@"
