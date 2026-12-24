@@ -21,22 +21,23 @@ Six checks guard every song: length >= 60 s, 0 clipped samples, MP3 true peak <=
 - Workflow run: `python make_daily.py --out build --site-dir . --publish`.
 - Re-run a date: same date, same song; the card is replaced, not doubled.
 
-## UPLIFT — two happy hardcore 16-bit bangers in major keys (version 2: faster, harder)
+## UPLIFT — three happy hardcore 16-bit bangers in major keys (version 2: faster, harder)
 
-Two fast, happy, hardcore 16-bit chip instrumentals with heavy bass and new major-key chord loops (no other CTRL-V song uses these chords or keys). No vocals. Version 2 is faster, longer and harder: 60 bars, a new "final" part, hardcore stabs, growl menace riffs, sirens and handclaps.
+Three fast, happy, hardcore 16-bit chip instrumentals with heavy bass and new major-key chord loops (no other CTRL-V song uses these chords or keys). No vocals. Version 2 is faster, longer and harder: 60 bars, a new "final" part, hardcore stabs, growl menace riffs, sirens and handclaps. COMET RUSH is the newest song: G major, 186 BPM, 1:17.
 
 | Song | Style | Key | Chords | BPM | Length | Listen |
 |------|-------|-----|--------|-----|--------|--------|
+| COMET RUSH | 16-bit fast space-chase hardcore | G major | G - C - Em - D | 186 | 1:17 | [audio/comet-rush.mp3](audio/comet-rush.mp3) |
 | SUNSHINE SPRITE | 16-bit sunny hardcore bounce | A major | A - E - F#m - D | 184 | 1:18 | [audio/sunshine-sprite.mp3](audio/sunshine-sprite.mp3) |
 | PIXEL PARADE | 16-bit happy march hardcore anthem | B major | B - G#m - E - F# | 178 | 1:21 | [audio/pixel-parade.mp3](audio/pixel-parade.mp3) |
 
-- Bass: SUNSHINE SPRITE `bounce_bass` (stacked pulses + octave pop + sub, 16th-note bouncy riff, big sub under it), PIXEL PARADE `march_bass` (2-op FM body + square + deep sine sub, stomp-march riff, big sub under it). In the final part the bass gets an octave layer.
+- Bass: COMET RUSH `comet_bass` (pulse stack + FM spark + sub, scoops up to pitch into every note, 16th-note skip riff, big sub under it), SUNSHINE SPRITE `bounce_bass` (stacked pulses + octave pop + sub, 16th-note bouncy riff, big sub under it), PIXEL PARADE `march_bass` (2-op FM body + square + deep sine sub, stomp-march riff, big sub under it). In the final part the bass gets an octave layer.
 - Hardcore drums: four-on-the-floor chip kick (longer, harder), snare + clap on 2 and 4, offbeat open hats, 16th hats, ghost snares, tom fills, extra crash + impact, offbeat handclap layer in hooks and final. PIXEL PARADE adds rim clicks and march snare pickups.
 - Menace: growl bass riff (`menace_bass`, ring-modulated pulses + sub + noise on the flat-2 and tritone) in intro bars 2-3 and in the break, plus `siren` sweeps (2-bar siren in the intro, riser + siren into the bang).
 - Hardcore stabs: `power_stab` (detuned saw + pulse chord stab) on the offbeats in hooks and final, every 8th in the final.
 - Form for both: intro 4 | drop1 8 | hook 8 | drop2 8 | break 4 | hook2 8 | drop3 8 | final 8 | outro 4 (bang at bar 56). Final = hard drums, +12 lead layer, high arp double, offbeat stabs, snare roll + riser into the bang. Hooks are written in the major scale (max 2 steps per note) and doubled with bells.
-- Measured: SUNSHINE SPRITE 78.26 s (1:18), 1923 MIDI notes, -11.8 LUFS, MP3 true peak -0.7 dBFS, 0 clips, stereo correlation 0.984, low end 20-250 Hz -0.84 dB rel, final section RMS -12.5 dBFS (loudest), highest MIDI note 85. PIXEL PARADE 80.90 s (1:21), 1956 MIDI notes, -11.6 LUFS, MP3 true peak -0.7 dBFS, 0 clips, stereo correlation 0.987, low end -0.82 dB rel, final section RMS -12.5 dBFS (loudest), highest MIDI note 87.
-- Code: `studio/uplift.py`, `make_uplift.py`, `bin/ctrlv-uplift`. Files: `songs/CTRL-V_SUNSHINE_SPRITE.wav / .mp3 / .flac / .mid`, `songs/CTRL-V_PIXEL_PARADE.wav / .mp3 / .flac / .mid`. Checks: 7/7 pass for each (length >= 60 s and within 3 s of plan, 0 clips, true peak, loudness, stereo correlation, MIDI notes, big bass >= -2.5 dB rel).
+- Measured: COMET RUSH 77.42 s (1:17), 1950 MIDI notes, -11.8 LUFS, MP3 true peak -0.7 dBFS, 0 clips, stereo correlation 0.986, low end 20-250 Hz -0.94 dB rel, final section RMS -12.4 dBFS (loudest), highest MIDI note 83. SUNSHINE SPRITE 78.26 s (1:18), 1923 MIDI notes, -11.8 LUFS, MP3 true peak -0.7 dBFS, 0 clips, stereo correlation 0.984, low end 20-250 Hz -0.84 dB rel, final section RMS -12.5 dBFS (loudest), highest MIDI note 85. PIXEL PARADE 80.90 s (1:21), 1956 MIDI notes, -11.6 LUFS, MP3 true peak -0.7 dBFS, 0 clips, stereo correlation 0.987, low end -0.82 dB rel, final section RMS -12.5 dBFS (loudest), highest MIDI note 87.
+- Code: `studio/uplift.py`, `make_uplift.py`, `bin/ctrlv-uplift`. Files: `songs/CTRL-V_COMET_RUSH.wav / .mp3 / .flac / .mid`, `songs/CTRL-V_SUNSHINE_SPRITE.wav / .mp3 / .flac / .mid`, `songs/CTRL-V_PIXEL_PARADE.wav / .mp3 / .flac / .mid`. Checks: 7/7 pass for each (length >= 60 s and within 3 s of plan, 0 clips, true peak, loudness, stereo correlation, MIDI notes, big bass >= -2.5 dB rel).
 
 ## SCRATCH DISK — fast 8-bit DOS scratch (1:50, high ending)
 

@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
-"""Render CTRL-V UPLIFT: SUNSHINE SPRITE and PIXEL PARADE.
+"""Render CTRL-V UPLIFT: SUNSHINE SPRITE, PIXEL PARADE and COMET RUSH.
 
-Two fast, happy, hardcore 16-bit chip bangers in major keys with new chord loops.
+Three fast, happy, hardcore 16-bit chip bangers in major keys with new chord loops.
 Instrumental, heavy bass, short bouncy hooks, hard final part, dark menace growl.
 Writes WAV 24-bit + MP3 320 + FLAC + MIDI into songs/ and runs the checks.
 A failed check gives exit code 1.
 
-  ./bin/ctrlv-uplift                # both songs
-  ./bin/ctrlv-uplift --only sun     # sun | par
+  ./bin/ctrlv-uplift                # all songs
+  ./bin/ctrlv-uplift --only comet   # sun | par | comet
 """
 from __future__ import annotations
 
