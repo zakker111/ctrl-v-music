@@ -120,6 +120,14 @@ def finish(m, gains, duck, send, rms_db=-12.3, ceiling_db=-2.2, tp_db=-0.7,
             tp = float(np.max(np.abs(resample_poly(mix, 4, 1, axis=0))))
         if tp <= limtp * 1.01:
             break
+    # The oversampled limiter can leave new intersample peaks after the last
+    # downsample (nonlinear limiting above Nyquist). Trim the gain once more so
+    # the written file really stays under the true-peak target.
+    up = resample_poly(mix, 4, 1, axis=0)
+    tp = float(np.max(np.abs(up)))
+    if tp > limtp:
+        mix = mix * (limtp / tp)
+        tp = float(np.max(np.abs(resample_poly(mix, 4, 1, axis=0))))
     mix = np.ascontiguousarray(mix)
     stats = {"bpm": m.bpm, "bars": m.bars, "duration_s": len(mix) / SR,
              "peak": float(np.max(np.abs(mix))), "true_peak": tp,

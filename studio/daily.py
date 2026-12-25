@@ -336,9 +336,12 @@ def build_daily(cfg, out_dir="songs", verbose=True):
     finally:
         for k in reversed(list(saved)):
             setattr(mod, k, saved[k])
+    # Leave 0.5 dB extra true-peak room: the MP3 encode (320k) can add up to
+    # about +0.5 dB of intersample peak, and the daily check runs on the MP3.
+    tp_db = spec.get("tp_db", -0.85) - 0.5
     mix, stems, stats = m6.finish(m, spec["gains"], spec["duck"], spec["send"],
                                   rms_db=cfg["rms_db"], ceiling_db=spec.get("ceiling_db", -1.5),
-                                  tp_db=spec.get("tp_db", -0.85), fade_out_s=spec["fade_out_s"],
+                                  tp_db=tp_db, fade_out_s=spec["fade_out_s"],
                                   ir_kw=spec.get("ir_kw"), verbose=verbose, label=cfg["title"])
     out_dir = Path(out_dir)
     out_dir.mkdir(parents=True, exist_ok=True)
