@@ -64,12 +64,12 @@ def scratch_bass(midi, dur, drive=3.4, scratch=0.7, bite=2500.0, hold=4, seed=71
     sub = np.sin(2 * np.pi * f * t)
     flutter = 0.55 + 0.45 * np.abs(np.sin(2 * np.pi * 61.0 * t))
     nz = dsp.noise(n, seed)
-    scrape = dsp.bp(nz, bite, bite * 2.8, 2) * (0.30 + 0.95 * np.abs(sq)) * flutter
+    scrape = dsp.bp(nz, bite, bite * 2.8, 2) * (0.16 + 0.50 * np.abs(sq)) * flutter
     env = dsp.adsr(n, a=0.002, d=0.05, s=0.74, r=min(0.025, dur * 0.3))
-    raw = (0.46 * sq * flutter + 0.55 * sub + (0.55 + 0.9 * scratch) * scrape) * env
+    raw = (0.46 * sq * flutter + 0.60 * sub + (0.22 + 0.40 * scratch) * scrape) * env
     y = np.tanh(drive * raw) / np.tanh(drive)
-    snarl = dsp.bp(y, bite, bite * 3.2, 2) * (0.25 + 1.0 * scratch)
-    x = dsp.lp(y, 6800.0, 2) + 1.3 * snarl
+    snarl = dsp.bp(y, bite, bite * 3.2, 2) * (0.10 + 0.42 * scratch)
+    x = dsp.lp(y, 6800.0, 2) + 0.55 * snarl
     x = dsp.hp(x, 28.0, 2)
     h = max(1, int(hold))
     crushed = np.repeat(x[::h], h)[:n]
@@ -95,7 +95,7 @@ def scratch_lead(midi, dur, duty=0.25, bend=0.0, slide=0.022, octave_layer=0.0, 
     return dsp.normalize(dsp.fade_edges(y, 3.0), 0.9)
 
 
-def high_chirp(dur=0.9, f0=900.0, f1=7200.0):
+def high_chirp(dur=0.9, f0=900.0, f1=4800.0):
     """Fast rising high sweep (pulse + octave sine) for the high ending."""
     n = int(dur * SR)
     t = np.arange(n) / SR
@@ -150,7 +150,8 @@ def build_scratch(spec=None):
     def tp_at(bar):
         sec, kbar, _slen = at[bar]
         if sec == "high":
-            return 24 if kbar >= 16 else 12
+            # Fixed: stay one octave up; the old +24 two-octave ending sounded off.
+            return 12
         if sec == "climb" and kbar >= 4:
             return 12
         return 0
@@ -178,9 +179,10 @@ def build_scratch(spec=None):
             m.add("fx", tb, CHIRP, 0.50)
             m.add("bass", tb, note(cache, ("endb",), lambda: scratch_bass(55, 1.5, drive=3.6, scratch=0.95)), 0.60)
             m.add("stab", tb, note(cache, ("endch",), lambda: chip.chord_note([n + 24 for n in c0["pad"]], 2.0, duty=0.25)), 0.40)
-            m.add("lead", tb, note(cache, ("endl",), lambda: scratch_lead(108, 1.8, duty=0.25, octave_layer=0.4)), 0.52)
+            m.add("lead", tb, note(cache, ("endl",), lambda: scratch_lead(100, 1.8, duty=0.25, octave_layer=0.4)), 0.52)
+            m.midi(bar * 4, 1.0, 100, 100, 4)
             m.add("lead", tb, note(cache, ("endl2",), lambda: scratch_lead(96, 1.8, duty=0.5)), 0.32)
-            m.add("bells", tb, note(cache, ("endbell",), lambda: chip.bell_note(108, 1.5, ratio=3.5, index=2.2, decay=0.45)), 0.32)
+            m.add("bells", tb, note(cache, ("endbell",), lambda: chip.bell_note(100, 1.5, ratio=3.5, index=2.2, decay=0.45)), 0.32)
             m.add("bells", tb + 2 * step, note(cache, ("endbell2",), lambda: chip.bell_note(103, 1.2, ratio=3.5, index=2.2, decay=0.40)), 0.28)
             continue
         if sec == "end":
@@ -190,7 +192,7 @@ def build_scratch(spec=None):
             m.kick(tb + 8 * step, DUB, g * 0.72)
             y = note(cache, ("outch", ch), lambda c=c: chip.chord_note([n + 12 for n in c["pad"]], m.bar, duty=0.25))
             m.add("pad", tb, y, max(0.14, 0.34 - 0.04 * (kbar - 1)))
-            top = c["arp"][3] + 24
+            top = c["arp"][3] + 12
             for bt, off in ((0.0, 0), (1.5, -5), (2.5, 0), (3.0, -7)):
                 nn = top + off
                 yb = note(cache, ("outbell", nn), lambda q=nn: chip.bell_note(q, 1.1, ratio=3.5, index=2.2, decay=0.42))
@@ -358,7 +360,7 @@ def build_scratch(spec=None):
     play(hook_b, 48, 0.54, layer=0.42)          # climb: 2nd half goes +12
     play(hook_b, 56, 0.72, layer=0.48, bell=0.60)   # high: +12
     play(hook_a, 64, 0.74, layer=0.48, bell=0.60)   # high: +12
-    play(hook_b, 72, 0.78, layer=0.52, bell=0.58)   # high: +24 (very high)
+    play(hook_b, 72, 0.78, layer=0.52, bell=0.58)   # high: stays +12 (fixed ending)
 
     # break: first half of hook B as soft bells
     for b, d, nn in hook_b:
@@ -382,10 +384,10 @@ def build_scratch(spec=None):
 
 SPECS = {
     "scratch": dict(stem="CTRL-V_SCRATCH_DISK", title="SCRATCH DISK", fn=build_scratch,
-                    gains=dict(kick=0.98, snare=2.0, hats=2.0, bass=2.58, arp=1.9, stab=1.3, pad=1.0, lead=1.0, bells=1.0, fx=0.95),
+                    gains=dict(kick=0.98, snare=1.05, hats=1.0, bass=1.65, arp=1.15, stab=1.3, pad=1.0, lead=1.0, bells=1.0, fx=0.95),
                     duck=dict(bass=0.22, arp=0.12, pad=0.12, stab=0.12, lead=0.05, bells=0.08),
                     send=dict(snare=0.10, arp=0.10, stab=0.10, pad=0.20, lead=0.16, bells=0.26, fx=0.12),
-                    rms_db=-15.5, fade_out_s=2.4, tp_db=-0.85),
+                    rms_db=-14.8, fade_out_s=2.4, tp_db=-0.85),
 }
 
 
