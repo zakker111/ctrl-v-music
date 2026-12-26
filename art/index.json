@@ -1,6 +1,6 @@
 {
  "format": "slave-art-gallery-1",
- "updated": "2026-12-26T23:02:39",
+ "updated": "2026-12-26T23:06:50",
  "arts": [
   {
    "title": "NIGHT SAUNA",
@@ -111,7 +111,15 @@
    "face": "happy",
    "drinking": 2,
    "caption": "SUNDAY FUNDAY",
-   "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/sunny-day-sauna-20261226-172539-0777.png"
+   "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/sunny-day-sauna-20261226-172539-0777.png",
+   "scene_key": "day_lake",
+   "cast": [
+    "husky",
+    "owl",
+    "puppies"
+   ],
+   "funny": "THE DOCK IS A BAR NOW",
+   "recipe": "scene2:day_lake"
   },
   {
    "title": "NIGHT SAUNA",
@@ -132,7 +140,14 @@
    "face": "smug",
    "drinking": 1,
    "caption": "SLOW NIGHT",
-   "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/night-sauna-20261226-172554-0101.png"
+   "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/night-sauna-20261226-172554-0101.png",
+   "scene_key": "night_sauna",
+   "cast": [
+    "husky",
+    "puppies"
+   ],
+   "funny": "HOT STEAM, COLD BEER",
+   "recipe": "scene2:night_sauna"
   },
   {
    "title": "DRUNK PACK PARTY",
@@ -180,8 +195,16 @@
    "mood": "cat",
    "face": "laugh",
    "drinking": 2,
-   "caption": "MEOW-HEM",
-   "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/cat-astrophe-20261226-172555-0404.png"
+   "caption": "NINE LIVES, ZERO PLANS",
+   "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/cat-astrophe-20261226-172555-0404.png",
+   "scene_key": "cat_roof",
+   "cast": [
+    "husky",
+    "puppies",
+    "cat"
+   ],
+   "funny": "NINE LIVES, ZERO PLANS",
+   "recipe": "scene2:cat_roof"
   },
   {
    "title": "LAST CALL",
@@ -201,8 +224,15 @@
    "mood": "sleep",
    "face": "sleepy",
    "drinking": 1,
-   "caption": "GOOD NIGHT",
-   "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/last-call-20261226-172555-0505.png"
+   "caption": "LAST CALL, FIRST REGRET",
+   "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/last-call-20261226-172555-0505.png",
+   "scene_key": "last_call_bar",
+   "cast": [
+    "husky",
+    "puppies"
+   ],
+   "funny": "LAST CALL, FIRST REGRET",
+   "recipe": "scene2:last_call_bar"
   },
   {
    "title": "KEEP 5 BEST",
@@ -346,34 +376,6 @@
    "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/sea-shanty-chip.png"
   },
   {
-   "title": "LATIN CHIP",
-   "prompt": "cover art for LATIN CHIP, latin style, day sauna by the lake, cat and dog pack, happy, funny: \"SUNNY SIDE UP\"",
-   "date": "2026-12-26",
-   "created": "2026-12-26T23:02:38",
-   "seed": 26015,
-   "description": "Night Sauna Radio-style pixel cover art for Latin Chip: cat on the roof scene; with little dog pack, grey cat; wasted drinking mood; a big moon with a face; funny line \"SUNNY SIDE UP\".",
-   "kind": "cover",
-   "source": "master",
-   "auto": false,
-   "file": "latin-chip.png",
-   "width": 512,
-   "height": 512,
-   "style": "sauna",
-   "scene": "cat on the roof",
-   "scene_key": "cat_roof",
-   "cast": [
-    "puppies",
-    "cat"
-   ],
-   "funny": "SUNNY SIDE UP",
-   "recipe": "scene2:cat_roof",
-   "mood": "love",
-   "face": "wink",
-   "drinking": 3,
-   "caption": "LATIN CHIP",
-   "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/latin-chip.png"
-  },
-  {
    "title": "REGGAE CHIP",
    "prompt": "cover art for REGGAE CHIP, reggae style, campfire in the pines, cat, owl and dog pack, tipsy, funny: \"SMOKE GETS IN YOUR EYES\"",
    "date": "2026-12-26",
@@ -483,6 +485,34 @@
    "drinking": 1,
    "caption": "PASSED OUT",
    "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/passed-out.png"
+  },
+  {
+   "title": "LATIN CHIP",
+   "prompt": "cover art for LATIN CHIP, latin style, day sauna by the lake, husky and owl, happy, funny: \"SUNNY SIDE UP\"",
+   "date": "2026-12-26",
+   "created": "2026-12-26T23:06:50",
+   "seed": 26015,
+   "description": "Night Sauna Radio-style pixel cover art for Latin Chip: day sauna by the lake scene; with white husky, brown owl; calm drinking mood; a big sun with a face; funny line \"SUNNY SIDE UP\".",
+   "kind": "cover",
+   "source": "master",
+   "auto": false,
+   "file": "latin-chip.png",
+   "width": 512,
+   "height": 512,
+   "style": "sauna",
+   "scene": "day sauna by the lake",
+   "scene_key": "day_lake",
+   "cast": [
+    "husky",
+    "owl"
+   ],
+   "funny": "SUNNY SIDE UP",
+   "recipe": "scene2:day_lake",
+   "mood": "sad",
+   "face": "sad",
+   "drinking": 1,
+   "caption": "LATIN CHIP",
+   "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/latin-chip.png"
   }
  ]
 }

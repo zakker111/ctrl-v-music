@@ -1,7 +1,7 @@
 {
  "format": "slave-art-anim-1",
  "version": 2,
- "updated": "2026-12-26T23:05:09+02:00",
+ "updated": "2026-12-26T23:02:38+02:00",
  "loop_s": 8.0,
  "fps": 15,
  "frames": 120,
@@ -920,42 +920,43 @@
    },
    "bytes": 1813902
   },
-  "latin-chip": {
-   "slug": "latin-chip",
-   "title": "LATIN CHIP",
+  "reggae-chip": {
+   "slug": "reggae-chip",
+   "title": "REGGAE CHIP",
    "kind": "cover",
    "style": "sauna",
-   "scene": "cat on the roof",
-   "scene_key": "cat_roof",
-   "face": "wink",
+   "scene": "campfire",
+   "scene_key": "campfire",
+   "face": "laugh",
    "cast": [
+    "owl",
     "puppies",
     "cat"
    ],
-   "funny": "SUNNY SIDE UP",
-   "source": "latin-chip.png",
+   "funny": "SMOKE GETS IN YOUR EYES",
+   "source": "reggae-chip.png",
    "source_width": 512,
-   "source_sha16": "6e9f21ec6aa792e7",
-   "source_size": 14969,
+   "source_sha16": "19e419502ca68046",
+   "source_size": 16296,
    "engine": 2,
    "recipe": 2,
-   "recipe_name": "scene2:cat_roof",
+   "recipe_name": "scene2:campfire",
    "loop_s": 8.0,
    "fps": 15,
    "frames": 120,
-   "made_at": "2026-12-26T23:05:09+02:00",
+   "made_at": "2026-12-26T23:02:38+02:00",
    "seamless": true,
    "frame0_equals_end": true,
-   "seam_to_step_ratio": 0.171,
+   "seam_to_step_ratio": 0.191,
    "seam": {
     "frames": 120,
     "frame0_equals_end": true,
-    "seam_diff": 0.4601,
-    "step_diff": 2.6947,
-    "seam_to_step_ratio": 0.171,
+    "seam_diff": 0.6126,
+    "step_diff": 3.2088,
+    "seam_to_step_ratio": 0.191,
     "seamless": true
    },
-   "text_count": 9,
+   "text_count": 10,
    "texts_loop": true,
    "sun_moon": "moon",
    "effects": [
@@ -971,45 +972,317 @@
     "sign text loop",
     "bubbles pop bob and fade in a loop",
     "funny line text loop",
-    "chimney smoke",
-    "lantern glow",
-    "cat and owl bob",
+    "campfire flames and sparks",
+    "fire smoke drift",
+    "fireflies",
     "sparkles",
-    "roof sway",
+    "soft sway",
     "scanline sweep",
     "vignette"
    ],
    "files": {
     "mp4_900": {
-     "name": "latin-chip-900.mp4",
-     "bytes": 408430,
+     "name": "reggae-chip-900.mp4",
+     "bytes": 438775,
      "mime": "video/mp4",
      "width": 900,
      "height": 900
     },
     "mp4_512": {
-     "name": "latin-chip-512.mp4",
-     "bytes": 217910,
+     "name": "reggae-chip-512.mp4",
+     "bytes": 239239,
      "mime": "video/mp4",
      "width": 512,
      "height": 512
     },
     "webp_512": {
-     "name": "latin-chip-320.webp",
-     "bytes": 530310,
+     "name": "reggae-chip-320.webp",
+     "bytes": 568850,
      "mime": "image/webp",
      "width": 320,
      "height": 320
     },
     "gif": {
-     "name": "latin-chip.gif",
-     "bytes": 597806,
+     "name": "reggae-chip.gif",
+     "bytes": 581999,
      "mime": "image/gif",
      "width": 280,
      "height": 280
     }
    },
-   "bytes": 1754456
+   "bytes": 1828863
+  },
+  "nervous-pack": {
+   "slug": "nervous-pack",
+   "title": "NERVOUS PACK",
+   "kind": "cover",
+   "style": "sauna",
+   "scene": "bus stop in snow",
+   "scene_key": "bus_stop_snow",
+   "face": "sad",
+   "cast": [
+    "puppies"
+   ],
+   "funny": "SNOWED IN",
+   "source": "nervous-pack.png",
+   "source_width": 512,
+   "source_sha16": "40d1fff74e3b93e7",
+   "source_size": 11937,
+   "engine": 2,
+   "recipe": 2,
+   "recipe_name": "scene2:bus_stop_snow",
+   "loop_s": 8.0,
+   "fps": 15,
+   "frames": 120,
+   "made_at": "2026-12-26T23:02:38+02:00",
+   "seamless": true,
+   "frame0_equals_end": true,
+   "seam_to_step_ratio": 0.393,
+   "seam": {
+    "frames": 120,
+    "frame0_equals_end": true,
+    "seam_diff": 1.0598,
+    "step_diff": 2.6947,
+    "seam_to_step_ratio": 0.393,
+    "seamless": true
+   },
+   "text_count": 8,
+   "texts_loop": true,
+   "sun_moon": "sun",
+   "effects": [
+    "seamless loop",
+    "text pop, bob and fade loop",
+    "sun face blink",
+    "sun glow breathing",
+    "sun slow bob",
+    "sun rays turn",
+    "sun colour breathes",
+    "character bob and breathe",
+    "bottles and cans wobble",
+    "sign text loop",
+    "bubbles pop bob and fade in a loop",
+    "funny line text loop",
+    "falling snow",
+    "lamp glow breathing",
+    "sparkles",
+    "cold wind sway",
+    "scanline sweep",
+    "vignette"
+   ],
+   "files": {
+    "mp4_900": {
+     "name": "nervous-pack-900.mp4",
+     "bytes": 457671,
+     "mime": "video/mp4",
+     "width": 900,
+     "height": 900
+    },
+    "mp4_512": {
+     "name": "nervous-pack-512.mp4",
+     "bytes": 246820,
+     "mime": "video/mp4",
+     "width": 512,
+     "height": 512
+    },
+    "webp_512": {
+     "name": "nervous-pack-320.webp",
+     "bytes": 635950,
+     "mime": "image/webp",
+     "width": 320,
+     "height": 320
+    },
+    "gif": {
+     "name": "nervous-pack.gif",
+     "bytes": 536897,
+     "mime": "image/gif",
+     "width": 280,
+     "height": 280
+    }
+   },
+   "bytes": 1877338
+  },
+  "wasted": {
+   "slug": "wasted",
+   "title": "WASTED",
+   "kind": "cover",
+   "style": "sauna",
+   "scene": "last call at the bar",
+   "scene_key": "last_call_bar",
+   "face": "happy",
+   "cast": [
+    "owl",
+    "cat"
+   ],
+   "funny": "THE BAR NEVER CLOSES",
+   "source": "wasted.png",
+   "source_width": 512,
+   "source_sha16": "3937e81c4948a715",
+   "source_size": 10137,
+   "engine": 2,
+   "recipe": 2,
+   "recipe_name": "scene2:last_call_bar",
+   "loop_s": 8.0,
+   "fps": 15,
+   "frames": 120,
+   "made_at": "2026-12-26T23:02:38+02:00",
+   "seamless": true,
+   "frame0_equals_end": true,
+   "seam_to_step_ratio": 0.101,
+   "seam": {
+    "frames": 120,
+    "frame0_equals_end": true,
+    "seam_diff": 0.2276,
+    "step_diff": 2.2548,
+    "seam_to_step_ratio": 0.101,
+    "seamless": true
+   },
+   "text_count": 8,
+   "texts_loop": true,
+   "sun_moon": "moon",
+   "effects": [
+    "seamless loop",
+    "text pop, bob and fade loop",
+    "moon face blink",
+    "moon glow breathing",
+    "moon slow bob",
+    "moon craters drift",
+    "moon colour breathes",
+    "character bob and breathe",
+    "bottles and cans wobble",
+    "sign text loop",
+    "bubbles pop bob and fade in a loop",
+    "funny line text loop",
+    "sleepy breathing and rising Zzz",
+    "neon sign pulse",
+    "bar lamp flicker",
+    "sparkles",
+    "notes drift",
+    "tipsy sway",
+    "scanline sweep",
+    "vignette"
+   ],
+   "files": {
+    "mp4_900": {
+     "name": "wasted-900.mp4",
+     "bytes": 303941,
+     "mime": "video/mp4",
+     "width": 900,
+     "height": 900
+    },
+    "mp4_512": {
+     "name": "wasted-512.mp4",
+     "bytes": 183097,
+     "mime": "video/mp4",
+     "width": 512,
+     "height": 512
+    },
+    "webp_512": {
+     "name": "wasted-320.webp",
+     "bytes": 414470,
+     "mime": "image/webp",
+     "width": 320,
+     "height": 320
+    },
+    "gif": {
+     "name": "wasted.gif",
+     "bytes": 445239,
+     "mime": "image/gif",
+     "width": 280,
+     "height": 280
+    }
+   },
+   "bytes": 1346747
+  },
+  "passed-out": {
+   "slug": "passed-out",
+   "title": "PASSED OUT",
+   "kind": "cover",
+   "style": "sauna",
+   "scene": "last call at the bar",
+   "scene_key": "last_call_bar",
+   "face": "smug",
+   "cast": [
+    "puppies"
+   ],
+   "funny": "CLOSING TIME IS A RUMOUR",
+   "source": "passed-out.png",
+   "source_width": 512,
+   "source_sha16": "df2cb4d4fb032992",
+   "source_size": 8125,
+   "engine": 2,
+   "recipe": 2,
+   "recipe_name": "scene2:last_call_bar",
+   "loop_s": 8.0,
+   "fps": 15,
+   "frames": 120,
+   "made_at": "2026-12-26T23:02:38+02:00",
+   "seamless": true,
+   "frame0_equals_end": true,
+   "seam_to_step_ratio": 0.129,
+   "seam": {
+    "frames": 120,
+    "frame0_equals_end": true,
+    "seam_diff": 0.2351,
+    "step_diff": 1.8162,
+    "seam_to_step_ratio": 0.129,
+    "seamless": true
+   },
+   "text_count": 8,
+   "texts_loop": true,
+   "sun_moon": "moon",
+   "effects": [
+    "seamless loop",
+    "text pop, bob and fade loop",
+    "moon face blink",
+    "moon glow breathing",
+    "moon slow bob",
+    "moon craters drift",
+    "moon colour breathes",
+    "character bob and breathe",
+    "bottles and cans wobble",
+    "sign text loop",
+    "bubbles pop bob and fade in a loop",
+    "funny line text loop",
+    "sleepy breathing and rising Zzz",
+    "neon sign pulse",
+    "bar lamp flicker",
+    "sparkles",
+    "notes drift",
+    "tipsy sway",
+    "scanline sweep",
+    "vignette"
+   ],
+   "files": {
+    "mp4_900": {
+     "name": "passed-out-900.mp4",
+     "bytes": 273689,
+     "mime": "video/mp4",
+     "width": 900,
+     "height": 900
+    },
+    "mp4_512": {
+     "name": "passed-out-512.mp4",
+     "bytes": 152744,
+     "mime": "video/mp4",
+     "width": 512,
+     "height": 512
+    },
+    "webp_512": {
+     "name": "passed-out-320.webp",
+     "bytes": 351944,
+     "mime": "image/webp",
+     "width": 320,
+     "height": 320
+    },
+    "gif": {
+     "name": "passed-out.gif",
+     "bytes": 429894,
+     "mime": "image/gif",
+     "width": 280,
+     "height": 280
+    }
+   },
+   "bytes": 1208271
   }
  }
 }
