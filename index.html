@@ -110,11 +110,19 @@
 
 /* SLAVE-ART-GALLERY-CSS */
 .art-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 12px; margin: 10px 4px 22px; }
-.art-card { margin: 0; background: #121827; border: 1px solid #2d3650; border-radius: 14px; overflow: hidden; }
-.art-card img { display: block; width: 100%; height: auto; aspect-ratio: 1 / 1; image-rendering: pixelated; }
+.art-card { margin: 0; background: #121827; border: 1px solid #2d3650; border-radius: 14px; overflow: hidden; box-shadow: 0 2px 10px rgba(4, 8, 20, 0.35); transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease; }
+.art-card:hover { border-color: #4b5f8f; box-shadow: 0 8px 22px rgba(56, 189, 248, 0.16); transform: translateY(-2px) rotate(-0.35deg); }
+.art-media { position: relative; aspect-ratio: 1 / 1; overflow: hidden; background: #0b1020; }
+.art-card img, .art-media img.art-still { display: block; width: 100%; height: auto; aspect-ratio: 1 / 1; image-rendering: pixelated; }
+.art-media video.art-loop { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; image-rendering: pixelated; opacity: 0; transition: opacity 0.4s ease; pointer-events: none; background: #0b1020; }
+.art-media.is-live video.art-loop { opacity: 1; }
+.art-media.no-anim video.art-loop { display: none; }
 .art-card figcaption { padding: 8px 10px 10px; font-size: 0.78rem; color: #c7d2e8; line-height: 1.35; }
 .art-card b { display: block; color: #ffffff; font-size: 0.86rem; letter-spacing: 0.04em; margin-bottom: 2px; }
 .art-card span { color: #9aa6bd; }
+.art-card em.art-loop-tag { display: inline-block; margin-top: 4px; padding: 1px 6px; border-radius: 999px; font-style: normal; font-size: 0.66rem; letter-spacing: 0.08em; text-transform: uppercase; color: #9fe3ff; background: rgba(56, 189, 248, 0.12); border: 1px solid rgba(56, 189, 248, 0.25); }
+@media (prefers-reduced-motion: reduce) { .art-card { transition: none; } .art-card:hover { transform: none; } }
+/* SLAVE-ART-GALLERY-CSS-END */
 </style>
 </head>
 <body>
@@ -369,55 +377,143 @@
   <!-- SLAVE-ART-GALLERY-START -->
   <h2 class="section-title">Slave art — Night Sauna Radio</h2>
   <div class="art-grid" id="slave-art">
-    <figure class="art-card">
-      <img src="art/reggae-chip.png" alt="REGGAE CHIP pixel art" loading="lazy" width="900" height="900">
-      <figcaption><b>REGGAE CHIP</b><span>cover · 2026-12-26 · Night Sauna Radio-style pixel cover art for Reggae Chip: night sauna cabin with glowing window, pine forest, boombox and log pile; a big glowing moon with a face; the white husky, the brown owl and little brown puppies; tipsy drinking mo...</span></figcaption>
+    <figure class="art-card art-card-anim">
+      <div class="art-media">
+        <img class="art-still" src="art/reggae-chip.png" alt="REGGAE CHIP pixel art" loading="lazy" width="900" height="900">
+        <video class="art-loop" muted loop playsinline preload="none" poster="art/reggae-chip.png" width="900" height="900" aria-hidden="true" tabindex="-1" data-src-900="art/anim/reggae-chip-900.mp4" data-src-512="art/anim/reggae-chip-512.mp4"></video>
+      </div>
+      <figcaption><b>REGGAE CHIP</b><span>cover · 2026-12-26 · Night Sauna Radio-style pixel cover art for Reggae Chip: night sauna cabin with glowing window, pine forest, boombox and log pile; a big glowing moon with a face; the white husky, the brown owl and little brown puppies; tipsy drinking mo...</span><em class="art-loop-tag">animated loop 6s</em></figcaption>
     </figure>
-    <figure class="art-card">
-      <img src="art/latin-chip.png" alt="LATIN CHIP pixel art" loading="lazy" width="900" height="900">
-      <figcaption><b>LATIN CHIP</b><span>cover · 2026-12-26 · Night Sauna Radio-style pixel cover art for Latin Chip: night sauna cabin with glowing window, pine forest, boombox and log pile; a big glowing moon with a face; the white husky, the brown owl and little brown puppies; tipsy drinking moo...</span></figcaption>
+    <figure class="art-card art-card-anim">
+      <div class="art-media">
+        <img class="art-still" src="art/latin-chip.png" alt="LATIN CHIP pixel art" loading="lazy" width="900" height="900">
+        <video class="art-loop" muted loop playsinline preload="none" poster="art/latin-chip.png" width="900" height="900" aria-hidden="true" tabindex="-1" data-src-900="art/anim/latin-chip-900.mp4" data-src-512="art/anim/latin-chip-512.mp4"></video>
+      </div>
+      <figcaption><b>LATIN CHIP</b><span>cover · 2026-12-26 · Night Sauna Radio-style pixel cover art for Latin Chip: night sauna cabin with glowing window, pine forest, boombox and log pile; a big glowing moon with a face; the white husky, the brown owl and little brown puppies; tipsy drinking moo...</span><em class="art-loop-tag">animated loop 6s</em></figcaption>
     </figure>
-    <figure class="art-card">
-      <img src="art/sea-shanty-chip.png" alt="SEA SHANTY CHIP pixel art" loading="lazy" width="900" height="900">
-      <figcaption><b>SEA SHANTY CHIP</b><span>cover · 2026-12-26 · Night Sauna Radio-style pixel cover art for Sea Shanty Chip: night sauna cabin with glowing window, pine forest, boombox and log pile; a big glowing moon with a face; the white husky, the brown owl and little brown puppies; tipsy drinkin...</span></figcaption>
+    <figure class="art-card art-card-anim">
+      <div class="art-media">
+        <img class="art-still" src="art/sea-shanty-chip.png" alt="SEA SHANTY CHIP pixel art" loading="lazy" width="900" height="900">
+        <video class="art-loop" muted loop playsinline preload="none" poster="art/sea-shanty-chip.png" width="900" height="900" aria-hidden="true" tabindex="-1" data-src-900="art/anim/sea-shanty-chip-900.mp4" data-src-512="art/anim/sea-shanty-chip-512.mp4"></video>
+      </div>
+      <figcaption><b>SEA SHANTY CHIP</b><span>cover · 2026-12-26 · Night Sauna Radio-style pixel cover art for Sea Shanty Chip: night sauna cabin with glowing window, pine forest, boombox and log pile; a big glowing moon with a face; the white husky, the brown owl and little brown puppies; tipsy drinkin...</span><em class="art-loop-tag">animated loop 6s</em></figcaption>
     </figure>
-    <figure class="art-card">
-      <img src="art/metal-chip.png" alt="METAL CHIP pixel art" loading="lazy" width="900" height="900">
-      <figcaption><b>METAL CHIP</b><span>cover · 2026-12-26 · Night Sauna Radio-style pixel cover art for Metal Chip: night sauna cabin with glowing window, pine forest, boombox and log pile; a big glowing moon with a face; the white husky, the brown owl and little brown puppies; calm drinking mood...</span></figcaption>
+    <figure class="art-card art-card-anim">
+      <div class="art-media">
+        <img class="art-still" src="art/metal-chip.png" alt="METAL CHIP pixel art" loading="lazy" width="900" height="900">
+        <video class="art-loop" muted loop playsinline preload="none" poster="art/metal-chip.png" width="900" height="900" aria-hidden="true" tabindex="-1" data-src-900="art/anim/metal-chip-900.mp4" data-src-512="art/anim/metal-chip-512.mp4"></video>
+      </div>
+      <figcaption><b>METAL CHIP</b><span>cover · 2026-12-26 · Night Sauna Radio-style pixel cover art for Metal Chip: night sauna cabin with glowing window, pine forest, boombox and log pile; a big glowing moon with a face; the white husky, the brown owl and little brown puppies; calm drinking mood...</span><em class="art-loop-tag">animated loop 6s</em></figcaption>
     </figure>
-    <figure class="art-card">
-      <img src="art/funk-chip.png" alt="FUNK CHIP pixel art" loading="lazy" width="900" height="900">
-      <figcaption><b>FUNK CHIP</b><span>cover · 2026-12-26 · Night Sauna Radio-style pixel cover art for Funk Chip: night sauna cabin with glowing window, pine forest, boombox and log pile; a big glowing moon with a face; the white husky, the brown owl and little brown puppies; tipsy drinking mood...</span></figcaption>
+    <figure class="art-card art-card-anim">
+      <div class="art-media">
+        <img class="art-still" src="art/funk-chip.png" alt="FUNK CHIP pixel art" loading="lazy" width="900" height="900">
+        <video class="art-loop" muted loop playsinline preload="none" poster="art/funk-chip.png" width="900" height="900" aria-hidden="true" tabindex="-1" data-src-900="art/anim/funk-chip-900.mp4" data-src-512="art/anim/funk-chip-512.mp4"></video>
+      </div>
+      <figcaption><b>FUNK CHIP</b><span>cover · 2026-12-26 · Night Sauna Radio-style pixel cover art for Funk Chip: night sauna cabin with glowing window, pine forest, boombox and log pile; a big glowing moon with a face; the white husky, the brown owl and little brown puppies; tipsy drinking mood...</span><em class="art-loop-tag">animated loop 6s</em></figcaption>
     </figure>
-    <figure class="art-card">
-      <img src="art/keep-5-best-20261226-173042-3646.png" alt="KEEP 5 BEST pixel art" loading="lazy" width="512" height="512">
-      <figcaption><b>KEEP 5 BEST</b><span>art · 2026-12-26 · Night Sauna Radio-style pixel art for Keep 5 Best: night sauna cabin with glowing window, pine forest, boombox and log pile; a big glowing moon with a face; the white husky, the brown owl and little brown puppies; tipsy drinking mood wit...</span></figcaption>
+    <figure class="art-card art-card-anim">
+      <div class="art-media">
+        <img class="art-still" src="art/keep-5-best-20261226-173042-3646.png" alt="KEEP 5 BEST pixel art" loading="lazy" width="512" height="512">
+        <video class="art-loop" muted loop playsinline preload="none" poster="art/keep-5-best-20261226-173042-3646.png" width="512" height="512" aria-hidden="true" tabindex="-1" data-src-900="art/anim/keep-5-best-20261226-173042-3646-900.mp4" data-src-512="art/anim/keep-5-best-20261226-173042-3646-512.mp4"></video>
+      </div>
+      <figcaption><b>KEEP 5 BEST</b><span>art · 2026-12-26 · Night Sauna Radio-style pixel art for Keep 5 Best: night sauna cabin with glowing window, pine forest, boombox and log pile; a big glowing moon with a face; the white husky, the brown owl and little brown puppies; tipsy drinking mood wit...</span><em class="art-loop-tag">animated loop 6s</em></figcaption>
     </figure>
-    <figure class="art-card">
-      <img src="art/western-chip.png" alt="WESTERN CHIP pixel art" loading="lazy" width="900" height="900">
-      <figcaption><b>WESTERN CHIP</b><span>cover · 2026-12-26 · Night Sauna Radio-style pixel cover art for Western Chip: night sauna cabin with glowing window, pine forest, boombox and log pile; a big glowing moon with a face; the white husky, the brown owl and little brown puppies; tipsy drinking m...</span></figcaption>
+    <figure class="art-card art-card-anim">
+      <div class="art-media">
+        <img class="art-still" src="art/western-chip.png" alt="WESTERN CHIP pixel art" loading="lazy" width="900" height="900">
+        <video class="art-loop" muted loop playsinline preload="none" poster="art/western-chip.png" width="900" height="900" aria-hidden="true" tabindex="-1" data-src-900="art/anim/western-chip-900.mp4" data-src-512="art/anim/western-chip-512.mp4"></video>
+      </div>
+      <figcaption><b>WESTERN CHIP</b><span>cover · 2026-12-26 · Night Sauna Radio-style pixel cover art for Western Chip: night sauna cabin with glowing window, pine forest, boombox and log pile; a big glowing moon with a face; the white husky, the brown owl and little brown puppies; tipsy drinking m...</span><em class="art-loop-tag">animated loop 6s</em></figcaption>
     </figure>
-    <figure class="art-card">
-      <img src="art/last-call-20261226-172555-0505.png" alt="LAST CALL pixel art" loading="lazy" width="900" height="900">
-      <figcaption><b>LAST CALL</b><span>art · 2026-12-26 · Night Sauna Radio-style pixel art for Last Call: night last call cabin with glowing window, pine forest, boombox and log pile; a big glowing moon with a face; the white husky, the brown owl and little brown puppies; calm drinking mood wi...</span></figcaption>
+    <figure class="art-card art-card-anim">
+      <div class="art-media">
+        <img class="art-still" src="art/last-call-20261226-172555-0505.png" alt="LAST CALL pixel art" loading="lazy" width="900" height="900">
+        <video class="art-loop" muted loop playsinline preload="none" poster="art/last-call-20261226-172555-0505.png" width="900" height="900" aria-hidden="true" tabindex="-1" data-src-900="art/anim/last-call-20261226-172555-0505-900.mp4" data-src-512="art/anim/last-call-20261226-172555-0505-512.mp4"></video>
+      </div>
+      <figcaption><b>LAST CALL</b><span>art · 2026-12-26 · Night Sauna Radio-style pixel art for Last Call: night last call cabin with glowing window, pine forest, boombox and log pile; a big glowing moon with a face; the white husky, the brown owl and little brown puppies; calm drinking mood wi...</span><em class="art-loop-tag">animated loop 6s</em></figcaption>
     </figure>
-    <figure class="art-card">
-      <img src="art/cat-astrophe-20261226-172555-0404.png" alt="CAT-ASTROPHE pixel art" loading="lazy" width="900" height="900">
-      <figcaption><b>CAT-ASTROPHE</b><span>art · 2026-12-26 · Night Sauna Radio-style pixel art for Cat-Astrophe: a grey striped cat crashing on the cabin roof with MEOW! sparks; night cat cabin with glowing window, pine forest, boombox and log pile; a big glowing moon with a face; the white husky,...</span></figcaption>
+    <figure class="art-card art-card-anim">
+      <div class="art-media">
+        <img class="art-still" src="art/cat-astrophe-20261226-172555-0404.png" alt="CAT-ASTROPHE pixel art" loading="lazy" width="900" height="900">
+        <video class="art-loop" muted loop playsinline preload="none" poster="art/cat-astrophe-20261226-172555-0404.png" width="900" height="900" aria-hidden="true" tabindex="-1" data-src-900="art/anim/cat-astrophe-20261226-172555-0404-900.mp4" data-src-512="art/anim/cat-astrophe-20261226-172555-0404-512.mp4"></video>
+      </div>
+      <figcaption><b>CAT-ASTROPHE</b><span>art · 2026-12-26 · Night Sauna Radio-style pixel art for Cat-Astrophe: a grey striped cat crashing on the cabin roof with MEOW! sparks; night cat cabin with glowing window, pine forest, boombox and log pile; a big glowing moon with a face; the white husky,...</span><em class="art-loop-tag">animated loop 6s</em></figcaption>
     </figure>
-    <figure class="art-card">
-      <img src="art/drunk-pack-party-20261226-172554-0303.png" alt="DRUNK PACK PARTY pixel art" loading="lazy" width="900" height="900">
-      <figcaption><b>DRUNK PACK PARTY</b><span>art · 2026-12-26 · Night Sauna Radio-style pixel art for Drunk Pack Party: night sauna cabin with glowing window, pine forest, boombox and log pile; a big glowing moon with a face; the white husky, the brown owl and little brown puppies; wasted drinking mo...</span></figcaption>
+    <figure class="art-card art-card-anim">
+      <div class="art-media">
+        <img class="art-still" src="art/drunk-pack-party-20261226-172554-0303.png" alt="DRUNK PACK PARTY pixel art" loading="lazy" width="900" height="900">
+        <video class="art-loop" muted loop playsinline preload="none" poster="art/drunk-pack-party-20261226-172554-0303.png" width="900" height="900" aria-hidden="true" tabindex="-1" data-src-900="art/anim/drunk-pack-party-20261226-172554-0303-900.mp4" data-src-512="art/anim/drunk-pack-party-20261226-172554-0303-512.mp4"></video>
+      </div>
+      <figcaption><b>DRUNK PACK PARTY</b><span>art · 2026-12-26 · Night Sauna Radio-style pixel art for Drunk Pack Party: night sauna cabin with glowing window, pine forest, boombox and log pile; a big glowing moon with a face; the white husky, the brown owl and little brown puppies; wasted drinking mo...</span><em class="art-loop-tag">animated loop 6s</em></figcaption>
     </figure>
-    <figure class="art-card">
-      <img src="art/night-sauna-20261226-172554-0101.png" alt="NIGHT SAUNA pixel art" loading="lazy" width="900" height="900">
-      <figcaption><b>NIGHT SAUNA</b><span>art · 2026-12-26 · Night Sauna Radio-style pixel art for Night Sauna: night sauna cabin with glowing window, pine forest, boombox and log pile; a big glowing moon with a face; the white husky, the brown owl and little brown puppies; calm drinking mood with...</span></figcaption>
+    <figure class="art-card art-card-anim">
+      <div class="art-media">
+        <img class="art-still" src="art/night-sauna-20261226-172554-0101.png" alt="NIGHT SAUNA pixel art" loading="lazy" width="900" height="900">
+        <video class="art-loop" muted loop playsinline preload="none" poster="art/night-sauna-20261226-172554-0101.png" width="900" height="900" aria-hidden="true" tabindex="-1" data-src-900="art/anim/night-sauna-20261226-172554-0101-900.mp4" data-src-512="art/anim/night-sauna-20261226-172554-0101-512.mp4"></video>
+      </div>
+      <figcaption><b>NIGHT SAUNA</b><span>art · 2026-12-26 · Night Sauna Radio-style pixel art for Night Sauna: night sauna cabin with glowing window, pine forest, boombox and log pile; a big glowing moon with a face; the white husky, the brown owl and little brown puppies; calm drinking mood with...</span><em class="art-loop-tag">animated loop 6s</em></figcaption>
     </figure>
-    <figure class="art-card">
-      <img src="art/sunny-day-sauna-20261226-172539-0777.png" alt="SUNNY DAY SAUNA pixel art" loading="lazy" width="512" height="512">
-      <figcaption><b>SUNNY DAY SAUNA</b><span>art · 2026-12-26 · Day Sauna Radio-style pixel art for Sunny Day Sauna: day sauna cabin with glowing window, pine forest, boombox and log pile; a big sun with a face; the white husky, the brown owl and little brown puppies; tipsy drinking mood with bottles...</span></figcaption>
+    <figure class="art-card art-card-anim">
+      <div class="art-media">
+        <img class="art-still" src="art/sunny-day-sauna-20261226-172539-0777.png" alt="SUNNY DAY SAUNA pixel art" loading="lazy" width="512" height="512">
+        <video class="art-loop" muted loop playsinline preload="none" poster="art/sunny-day-sauna-20261226-172539-0777.png" width="512" height="512" aria-hidden="true" tabindex="-1" data-src-900="art/anim/sunny-day-sauna-20261226-172539-0777-900.mp4" data-src-512="art/anim/sunny-day-sauna-20261226-172539-0777-512.mp4"></video>
+      </div>
+      <figcaption><b>SUNNY DAY SAUNA</b><span>art · 2026-12-26 · Day Sauna Radio-style pixel art for Sunny Day Sauna: day sauna cabin with glowing window, pine forest, boombox and log pile; a big sun with a face; the white husky, the brown owl and little brown puppies; tipsy drinking mood with bottles...</span><em class="art-loop-tag">animated loop 6s</em></figcaption>
     </figure>
   </div>
+  <script>
+  /* SLAVE-ART-GALLERY-JS */
+  (function () {
+    var box = document.getElementById('slave-art');
+    if (!box) return;
+    var vids = Array.prototype.slice.call(box.querySelectorAll('video.art-loop'));
+    if (!vids.length) return;
+    function still(wrap) {
+      if (!wrap) return;
+      wrap.classList.add('no-anim');
+      wrap.classList.remove('is-live');
+      var v = wrap.querySelector('video.art-loop');
+      if (v) { try { v.pause(); v.removeAttribute('src'); while (v.firstChild) v.removeChild(v.firstChild); v.load(); } catch (e) {} }
+    }
+    function wantsStill() {
+      try {
+        if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return true;
+        var c = navigator.connection || navigator.mozConnection || navigator.webkitConnection || {};
+        if (c.saveData) return true;
+        if (/(^|-)2g$/.test(String(c.effectiveType || ''))) return true;
+      } catch (e) {}
+      return false;
+    }
+    if (wantsStill()) { vids.forEach(function (v) { still(v.closest('.art-media')); }); return; }
+    vids.forEach(function (v) {
+      var wrap = v.closest('.art-media');
+      function load() {
+        if (v.getAttribute('data-loaded') === '1') return;
+        v.setAttribute('data-loaded', '1');
+        var small = (window.innerWidth || 1024) < 720;
+        v.src = (small ? v.getAttribute('data-src-512') : v.getAttribute('data-src-900')) || v.getAttribute('data-src-900');
+        v.addEventListener('loadeddata', function () {
+          if (wrap) wrap.classList.add('is-live');
+          var p = v.play(); if (p && p.catch) p.catch(function () {});
+        });
+        v.addEventListener('error', function () { still(wrap); });
+        try { v.load(); } catch (e) {}
+      }
+      function wake() {
+        if (v.getAttribute('data-loaded') === '1') { var p = v.play(); if (p && p.catch) p.catch(function () {}); } else { load(); }
+      }
+      function rest() { if (v.getAttribute('data-loaded') === '1') { try { v.pause(); } catch (e) {} } }
+      if ('IntersectionObserver' in window) {
+        var io = new IntersectionObserver(function (entries) {
+          entries.forEach(function (en) { if (en.isIntersecting) wake(); else rest(); });
+        }, { rootMargin: '160px 0px' });
+        io.observe(v);
+      } else { load(); }
+      document.addEventListener('visibilitychange', function () { if (document.hidden) rest(); else wake(); });
+    });
+  })();
+  </script>
   <!-- SLAVE-ART-GALLERY-END -->
 
     <h2 class="section-title">Slave songs — new retro songs</h2>

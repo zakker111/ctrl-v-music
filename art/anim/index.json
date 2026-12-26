@@ -1,0 +1,816 @@
+{
+ "format": "slave-art-anim-1",
+ "version": 1,
+ "updated": "2026-12-26T19:51:23+02:00",
+ "loop_s": 6.0,
+ "fps": 12,
+ "frames": 72,
+ "items": {
+  "sunny-day-sauna-20261226-172539-0777": {
+   "slug": "sunny-day-sauna-20261226-172539-0777",
+   "title": "SUNNY DAY SAUNA",
+   "kind": "art",
+   "style": "sauna",
+   "scene": "day sauna",
+   "face": "happy",
+   "source": "sunny-day-sauna-20261226-172539-0777.png",
+   "source_width": 512,
+   "source_sha16": "96be75126201fb22",
+   "source_size": 24802,
+   "recipe": 1,
+   "loop_s": 6.0,
+   "fps": 12,
+   "frames": 72,
+   "made_at": "2026-12-26T19:51:17+02:00",
+   "effects": [
+    "sun face blink",
+    "sun glow breathing",
+    "chimney smoke",
+    "window lamp flicker",
+    "sparkles",
+    "fireflies",
+    "notes drift",
+    "bubbles bob and pop",
+    "dog pack hiccup bubble",
+    "husky breathing",
+    "husky ear twitch",
+    "husky tail wag",
+    "dog pack bobbing",
+    "bottles and cans wobble",
+    "pub sway and hiccup",
+    "scanline sweep"
+   ],
+   "files": {
+    "mp4_900": {
+     "name": "sunny-day-sauna-20261226-172539-0777-900.mp4",
+     "bytes": 540949,
+     "mime": "video/mp4",
+     "width": 900,
+     "height": 900
+    },
+    "mp4_512": {
+     "name": "sunny-day-sauna-20261226-172539-0777-512.mp4",
+     "bytes": 178951,
+     "mime": "video/mp4",
+     "width": 512,
+     "height": 512
+    },
+    "webp_512": {
+     "name": "sunny-day-sauna-20261226-172539-0777-320.webp",
+     "bytes": 517230,
+     "mime": "image/webp",
+     "width": 320,
+     "height": 320
+    },
+    "gif": {
+     "name": "sunny-day-sauna-20261226-172539-0777.gif",
+     "bytes": 462343,
+     "mime": "image/gif",
+     "width": 280,
+     "height": 280
+    }
+   },
+   "bytes": 1699473
+  },
+  "night-sauna-20261226-172554-0101": {
+   "slug": "night-sauna-20261226-172554-0101",
+   "title": "NIGHT SAUNA",
+   "kind": "art",
+   "style": "sauna",
+   "scene": "night sauna",
+   "face": "smug",
+   "source": "night-sauna-20261226-172554-0101.png",
+   "source_width": 900,
+   "source_sha16": "979a492484e7b90b",
+   "source_size": 31833,
+   "recipe": 1,
+   "loop_s": 6.0,
+   "fps": 12,
+   "frames": 72,
+   "made_at": "2026-12-26T19:49:48+02:00",
+   "effects": [
+    "moon face blink",
+    "moon glow breathing",
+    "chimney smoke",
+    "window lamp flicker",
+    "twinkling stars",
+    "shooting star",
+    "sparkles",
+    "fireflies",
+    "notes drift",
+    "bubbles bob and pop",
+    "dog pack hiccup bubble",
+    "husky breathing",
+    "husky ear twitch",
+    "husky tail wag",
+    "dog pack bobbing",
+    "bottles and cans wobble",
+    "pub sway and hiccup",
+    "scanline sweep"
+   ],
+   "files": {
+    "mp4_900": {
+     "name": "night-sauna-20261226-172554-0101-900.mp4",
+     "bytes": 394828,
+     "mime": "video/mp4",
+     "width": 900,
+     "height": 900
+    },
+    "mp4_512": {
+     "name": "night-sauna-20261226-172554-0101-512.mp4",
+     "bytes": 230443,
+     "mime": "video/mp4",
+     "width": 512,
+     "height": 512
+    },
+    "webp_512": {
+     "name": "night-sauna-20261226-172554-0101-320.webp",
+     "bytes": 479200,
+     "mime": "image/webp",
+     "width": 320,
+     "height": 320
+    },
+    "gif": {
+     "name": "night-sauna-20261226-172554-0101.gif",
+     "bytes": 518767,
+     "mime": "image/gif",
+     "width": 280,
+     "height": 280
+    }
+   },
+   "bytes": 1623238
+  },
+  "drunk-pack-party-20261226-172554-0303": {
+   "slug": "drunk-pack-party-20261226-172554-0303",
+   "title": "DRUNK PACK PARTY",
+   "kind": "art",
+   "style": "sauna",
+   "scene": "night sauna",
+   "face": "laugh",
+   "source": "drunk-pack-party-20261226-172554-0303.png",
+   "source_width": 900,
+   "source_sha16": "2550b7cccc1d1fb9",
+   "source_size": 36352,
+   "recipe": 1,
+   "loop_s": 6.0,
+   "fps": 12,
+   "frames": 72,
+   "made_at": "2026-12-26T19:49:53+02:00",
+   "effects": [
+    "moon glow breathing",
+    "chimney smoke",
+    "window lamp flicker",
+    "twinkling stars",
+    "shooting star",
+    "sparkles",
+    "fireflies",
+    "notes drift",
+    "bubbles bob and pop",
+    "dog pack hiccup bubble",
+    "husky breathing",
+    "husky ear twitch",
+    "husky tail wag",
+    "dog pack bobbing",
+    "bottles and cans wobble",
+    "pub sway and hiccup",
+    "scanline sweep"
+   ],
+   "files": {
+    "mp4_900": {
+     "name": "drunk-pack-party-20261226-172554-0303-900.mp4",
+     "bytes": 446669,
+     "mime": "video/mp4",
+     "width": 900,
+     "height": 900
+    },
+    "mp4_512": {
+     "name": "drunk-pack-party-20261226-172554-0303-512.mp4",
+     "bytes": 270676,
+     "mime": "video/mp4",
+     "width": 512,
+     "height": 512
+    },
+    "webp_512": {
+     "name": "drunk-pack-party-20261226-172554-0303-320.webp",
+     "bytes": 558908,
+     "mime": "image/webp",
+     "width": 320,
+     "height": 320
+    },
+    "gif": {
+     "name": "drunk-pack-party-20261226-172554-0303.gif",
+     "bytes": 540245,
+     "mime": "image/gif",
+     "width": 280,
+     "height": 280
+    }
+   },
+   "bytes": 1816498
+  },
+  "cat-astrophe-20261226-172555-0404": {
+   "slug": "cat-astrophe-20261226-172555-0404",
+   "title": "CAT-ASTROPHE",
+   "kind": "art",
+   "style": "sauna",
+   "scene": "night cat",
+   "face": "laugh",
+   "source": "cat-astrophe-20261226-172555-0404.png",
+   "source_width": 900,
+   "source_sha16": "e1a956bc206abfb8",
+   "source_size": 36474,
+   "recipe": 1,
+   "loop_s": 6.0,
+   "fps": 12,
+   "frames": 72,
+   "made_at": "2026-12-26T19:50:00+02:00",
+   "effects": [
+    "moon glow breathing",
+    "chimney smoke",
+    "window lamp flicker",
+    "twinkling stars",
+    "shooting star",
+    "sparkles",
+    "fireflies",
+    "notes drift",
+    "bubbles bob and pop",
+    "cat tail flick and fire sparks",
+    "husky breathing",
+    "husky ear twitch",
+    "husky tail wag",
+    "dog pack bobbing",
+    "bottles and cans wobble",
+    "pub sway and hiccup",
+    "scanline sweep"
+   ],
+   "files": {
+    "mp4_900": {
+     "name": "cat-astrophe-20261226-172555-0404-900.mp4",
+     "bytes": 442727,
+     "mime": "video/mp4",
+     "width": 900,
+     "height": 900
+    },
+    "mp4_512": {
+     "name": "cat-astrophe-20261226-172555-0404-512.mp4",
+     "bytes": 274515,
+     "mime": "video/mp4",
+     "width": 512,
+     "height": 512
+    },
+    "webp_512": {
+     "name": "cat-astrophe-20261226-172555-0404-320.webp",
+     "bytes": 568418,
+     "mime": "image/webp",
+     "width": 320,
+     "height": 320
+    },
+    "gif": {
+     "name": "cat-astrophe-20261226-172555-0404.gif",
+     "bytes": 559717,
+     "mime": "image/gif",
+     "width": 280,
+     "height": 280
+    }
+   },
+   "bytes": 1845377
+  },
+  "last-call-20261226-172555-0505": {
+   "slug": "last-call-20261226-172555-0505",
+   "title": "LAST CALL",
+   "kind": "art",
+   "style": "sauna",
+   "scene": "night last call",
+   "face": "sleepy",
+   "source": "last-call-20261226-172555-0505.png",
+   "source_width": 900,
+   "source_sha16": "cd12e1946651f7ef",
+   "source_size": 30288,
+   "recipe": 1,
+   "loop_s": 6.0,
+   "fps": 12,
+   "frames": 72,
+   "made_at": "2026-12-26T19:50:07+02:00",
+   "effects": [
+    "moon glow breathing",
+    "chimney smoke",
+    "window lamp flicker",
+    "twinkling stars",
+    "shooting star",
+    "sparkles",
+    "fireflies",
+    "notes drift",
+    "sleepy breathing and rising Zzz",
+    "bottles and cans wobble",
+    "pub sway and hiccup",
+    "scanline sweep"
+   ],
+   "files": {
+    "mp4_900": {
+     "name": "last-call-20261226-172555-0505-900.mp4",
+     "bytes": 390190,
+     "mime": "video/mp4",
+     "width": 900,
+     "height": 900
+    },
+    "mp4_512": {
+     "name": "last-call-20261226-172555-0505-512.mp4",
+     "bytes": 229601,
+     "mime": "video/mp4",
+     "width": 512,
+     "height": 512
+    },
+    "webp_512": {
+     "name": "last-call-20261226-172555-0505-320.webp",
+     "bytes": 448118,
+     "mime": "image/webp",
+     "width": 320,
+     "height": 320
+    },
+    "gif": {
+     "name": "last-call-20261226-172555-0505.gif",
+     "bytes": 485329,
+     "mime": "image/gif",
+     "width": 280,
+     "height": 280
+    }
+   },
+   "bytes": 1553238
+  },
+  "western-chip": {
+   "slug": "western-chip",
+   "title": "WESTERN CHIP",
+   "kind": "cover",
+   "style": "sauna",
+   "scene": "night sauna",
+   "face": "smug",
+   "source": "western-chip.png",
+   "source_width": 900,
+   "source_sha16": "bd55ede3e3598d9c",
+   "source_size": 34451,
+   "recipe": 1,
+   "loop_s": 6.0,
+   "fps": 12,
+   "frames": 72,
+   "made_at": "2026-12-26T19:50:14+02:00",
+   "effects": [
+    "moon face blink",
+    "moon glow breathing",
+    "chimney smoke",
+    "window lamp flicker",
+    "twinkling stars",
+    "shooting star",
+    "sparkles",
+    "fireflies",
+    "notes drift",
+    "bubbles bob and pop",
+    "dog pack hiccup bubble",
+    "husky breathing",
+    "husky ear twitch",
+    "husky tail wag",
+    "dog pack bobbing",
+    "bottles and cans wobble",
+    "pub sway and hiccup",
+    "scanline sweep"
+   ],
+   "files": {
+    "mp4_900": {
+     "name": "western-chip-900.mp4",
+     "bytes": 414537,
+     "mime": "video/mp4",
+     "width": 900,
+     "height": 900
+    },
+    "mp4_512": {
+     "name": "western-chip-512.mp4",
+     "bytes": 249329,
+     "mime": "video/mp4",
+     "width": 512,
+     "height": 512
+    },
+    "webp_512": {
+     "name": "western-chip-320.webp",
+     "bytes": 515424,
+     "mime": "image/webp",
+     "width": 320,
+     "height": 320
+    },
+    "gif": {
+     "name": "western-chip.gif",
+     "bytes": 534983,
+     "mime": "image/gif",
+     "width": 280,
+     "height": 280
+    }
+   },
+   "bytes": 1714273
+  },
+  "keep-5-best-20261226-173042-3646": {
+   "slug": "keep-5-best-20261226-173042-3646",
+   "title": "KEEP 5 BEST",
+   "kind": "art",
+   "style": "sauna",
+   "scene": "night sauna",
+   "face": "happy",
+   "source": "keep-5-best-20261226-173042-3646.png",
+   "source_width": 512,
+   "source_sha16": "3b9d1faafbdb26dd",
+   "source_size": 23433,
+   "recipe": 1,
+   "loop_s": 6.0,
+   "fps": 12,
+   "frames": 72,
+   "made_at": "2026-12-26T19:51:23+02:00",
+   "effects": [
+    "moon face blink",
+    "moon glow breathing",
+    "chimney smoke",
+    "window lamp flicker",
+    "twinkling stars",
+    "shooting star",
+    "sparkles",
+    "fireflies",
+    "notes drift",
+    "bubbles bob and pop",
+    "dog pack hiccup bubble",
+    "husky breathing",
+    "husky ear twitch",
+    "husky tail wag",
+    "dog pack bobbing",
+    "bottles and cans wobble",
+    "pub sway and hiccup",
+    "scanline sweep"
+   ],
+   "files": {
+    "mp4_900": {
+     "name": "keep-5-best-20261226-173042-3646-900.mp4",
+     "bytes": 453551,
+     "mime": "video/mp4",
+     "width": 900,
+     "height": 900
+    },
+    "mp4_512": {
+     "name": "keep-5-best-20261226-173042-3646-512.mp4",
+     "bytes": 154063,
+     "mime": "video/mp4",
+     "width": 512,
+     "height": 512
+    },
+    "webp_512": {
+     "name": "keep-5-best-20261226-173042-3646-320.webp",
+     "bytes": 465300,
+     "mime": "image/webp",
+     "width": 320,
+     "height": 320
+    },
+    "gif": {
+     "name": "keep-5-best-20261226-173042-3646.gif",
+     "bytes": 523184,
+     "mime": "image/gif",
+     "width": 280,
+     "height": 280
+    }
+   },
+   "bytes": 1596098
+  },
+  "funk-chip": {
+   "slug": "funk-chip",
+   "title": "FUNK CHIP",
+   "kind": "cover",
+   "style": "sauna",
+   "scene": "night sauna",
+   "face": "happy",
+   "source": "funk-chip.png",
+   "source_width": 900,
+   "source_sha16": "c968a4f1455ec6af",
+   "source_size": 32474,
+   "recipe": 1,
+   "loop_s": 6.0,
+   "fps": 12,
+   "frames": 72,
+   "made_at": "2026-12-26T19:50:20+02:00",
+   "effects": [
+    "moon face blink",
+    "moon glow breathing",
+    "chimney smoke",
+    "window lamp flicker",
+    "twinkling stars",
+    "shooting star",
+    "sparkles",
+    "fireflies",
+    "notes drift",
+    "bubbles bob and pop",
+    "dog pack hiccup bubble",
+    "husky breathing",
+    "husky ear twitch",
+    "husky tail wag",
+    "dog pack bobbing",
+    "bottles and cans wobble",
+    "pub sway and hiccup",
+    "scanline sweep"
+   ],
+   "files": {
+    "mp4_900": {
+     "name": "funk-chip-900.mp4",
+     "bytes": 398914,
+     "mime": "video/mp4",
+     "width": 900,
+     "height": 900
+    },
+    "mp4_512": {
+     "name": "funk-chip-512.mp4",
+     "bytes": 234614,
+     "mime": "video/mp4",
+     "width": 512,
+     "height": 512
+    },
+    "webp_512": {
+     "name": "funk-chip-320.webp",
+     "bytes": 486156,
+     "mime": "image/webp",
+     "width": 320,
+     "height": 320
+    },
+    "gif": {
+     "name": "funk-chip.gif",
+     "bytes": 521604,
+     "mime": "image/gif",
+     "width": 280,
+     "height": 280
+    }
+   },
+   "bytes": 1641288
+  },
+  "metal-chip": {
+   "slug": "metal-chip",
+   "title": "METAL CHIP",
+   "kind": "cover",
+   "style": "sauna",
+   "scene": "night sauna",
+   "face": "happy",
+   "source": "metal-chip.png",
+   "source_width": 900,
+   "source_sha16": "c6f76a5a16059980",
+   "source_size": 30541,
+   "recipe": 1,
+   "loop_s": 6.0,
+   "fps": 12,
+   "frames": 72,
+   "made_at": "2026-12-26T19:50:26+02:00",
+   "effects": [
+    "moon face blink",
+    "moon glow breathing",
+    "chimney smoke",
+    "window lamp flicker",
+    "twinkling stars",
+    "shooting star",
+    "sparkles",
+    "fireflies",
+    "notes drift",
+    "bubbles bob and pop",
+    "dog pack hiccup bubble",
+    "husky breathing",
+    "husky ear twitch",
+    "husky tail wag",
+    "dog pack bobbing",
+    "bottles and cans wobble",
+    "pub sway and hiccup",
+    "scanline sweep"
+   ],
+   "files": {
+    "mp4_900": {
+     "name": "metal-chip-900.mp4",
+     "bytes": 389817,
+     "mime": "video/mp4",
+     "width": 900,
+     "height": 900
+    },
+    "mp4_512": {
+     "name": "metal-chip-512.mp4",
+     "bytes": 222255,
+     "mime": "video/mp4",
+     "width": 512,
+     "height": 512
+    },
+    "webp_512": {
+     "name": "metal-chip-320.webp",
+     "bytes": 467882,
+     "mime": "image/webp",
+     "width": 320,
+     "height": 320
+    },
+    "gif": {
+     "name": "metal-chip.gif",
+     "bytes": 519218,
+     "mime": "image/gif",
+     "width": 280,
+     "height": 280
+    }
+   },
+   "bytes": 1599172
+  },
+  "sea-shanty-chip": {
+   "slug": "sea-shanty-chip",
+   "title": "SEA SHANTY CHIP",
+   "kind": "cover",
+   "style": "sauna",
+   "scene": "night sauna",
+   "face": "grin",
+   "source": "sea-shanty-chip.png",
+   "source_width": 900,
+   "source_sha16": "cf72109614b7a3c8",
+   "source_size": 33003,
+   "recipe": 1,
+   "loop_s": 6.0,
+   "fps": 12,
+   "frames": 72,
+   "made_at": "2026-12-26T19:50:31+02:00",
+   "effects": [
+    "moon face blink",
+    "moon glow breathing",
+    "chimney smoke",
+    "window lamp flicker",
+    "twinkling stars",
+    "shooting star",
+    "sparkles",
+    "fireflies",
+    "notes drift",
+    "bubbles bob and pop",
+    "dog pack hiccup bubble",
+    "husky breathing",
+    "husky ear twitch",
+    "husky tail wag",
+    "dog pack bobbing",
+    "bottles and cans wobble",
+    "pub sway and hiccup",
+    "scanline sweep"
+   ],
+   "files": {
+    "mp4_900": {
+     "name": "sea-shanty-chip-900.mp4",
+     "bytes": 407880,
+     "mime": "video/mp4",
+     "width": 900,
+     "height": 900
+    },
+    "mp4_512": {
+     "name": "sea-shanty-chip-512.mp4",
+     "bytes": 245016,
+     "mime": "video/mp4",
+     "width": 512,
+     "height": 512
+    },
+    "webp_512": {
+     "name": "sea-shanty-chip-320.webp",
+     "bytes": 509842,
+     "mime": "image/webp",
+     "width": 320,
+     "height": 320
+    },
+    "gif": {
+     "name": "sea-shanty-chip.gif",
+     "bytes": 522805,
+     "mime": "image/gif",
+     "width": 280,
+     "height": 280
+    }
+   },
+   "bytes": 1685543
+  },
+  "latin-chip": {
+   "slug": "latin-chip",
+   "title": "LATIN CHIP",
+   "kind": "cover",
+   "style": "sauna",
+   "scene": "night sauna",
+   "face": "happy",
+   "source": "latin-chip.png",
+   "source_width": 900,
+   "source_sha16": "2ad8c4981d92ed44",
+   "source_size": 32896,
+   "recipe": 1,
+   "loop_s": 6.0,
+   "fps": 12,
+   "frames": 72,
+   "made_at": "2026-12-26T19:50:37+02:00",
+   "effects": [
+    "moon face blink",
+    "moon glow breathing",
+    "chimney smoke",
+    "window lamp flicker",
+    "twinkling stars",
+    "shooting star",
+    "sparkles",
+    "fireflies",
+    "notes drift",
+    "bubbles bob and pop",
+    "dog pack hiccup bubble",
+    "husky breathing",
+    "husky ear twitch",
+    "husky tail wag",
+    "dog pack bobbing",
+    "bottles and cans wobble",
+    "pub sway and hiccup",
+    "scanline sweep"
+   ],
+   "files": {
+    "mp4_900": {
+     "name": "latin-chip-900.mp4",
+     "bytes": 413811,
+     "mime": "video/mp4",
+     "width": 900,
+     "height": 900
+    },
+    "mp4_512": {
+     "name": "latin-chip-512.mp4",
+     "bytes": 240539,
+     "mime": "video/mp4",
+     "width": 512,
+     "height": 512
+    },
+    "webp_512": {
+     "name": "latin-chip-320.webp",
+     "bytes": 503592,
+     "mime": "image/webp",
+     "width": 320,
+     "height": 320
+    },
+    "gif": {
+     "name": "latin-chip.gif",
+     "bytes": 522478,
+     "mime": "image/gif",
+     "width": 280,
+     "height": 280
+    }
+   },
+   "bytes": 1680420
+  },
+  "reggae-chip": {
+   "slug": "reggae-chip",
+   "title": "REGGAE CHIP",
+   "kind": "cover",
+   "style": "sauna",
+   "scene": "night sauna",
+   "face": "happy",
+   "source": "reggae-chip.png",
+   "source_width": 900,
+   "source_sha16": "62768a55dac4c1bf",
+   "source_size": 32870,
+   "recipe": 1,
+   "loop_s": 6.0,
+   "fps": 12,
+   "frames": 72,
+   "made_at": "2026-12-26T19:50:44+02:00",
+   "effects": [
+    "moon face blink",
+    "moon glow breathing",
+    "chimney smoke",
+    "window lamp flicker",
+    "twinkling stars",
+    "shooting star",
+    "sparkles",
+    "fireflies",
+    "notes drift",
+    "bubbles bob and pop",
+    "dog pack hiccup bubble",
+    "husky breathing",
+    "husky ear twitch",
+    "husky tail wag",
+    "dog pack bobbing",
+    "bottles and cans wobble",
+    "pub sway and hiccup",
+    "scanline sweep"
+   ],
+   "files": {
+    "mp4_900": {
+     "name": "reggae-chip-900.mp4",
+     "bytes": 404889,
+     "mime": "video/mp4",
+     "width": 900,
+     "height": 900
+    },
+    "mp4_512": {
+     "name": "reggae-chip-512.mp4",
+     "bytes": 239574,
+     "mime": "video/mp4",
+     "width": 512,
+     "height": 512
+    },
+    "webp_512": {
+     "name": "reggae-chip-320.webp",
+     "bytes": 497558,
+     "mime": "image/webp",
+     "width": 320,
+     "height": 320
+    },
+    "gif": {
+     "name": "reggae-chip.gif",
+     "bytes": 516942,
+     "mime": "image/gif",
+     "width": 280,
+     "height": 280
+    }
+   },
+   "bytes": 1658963
+  }
+ }
+}
