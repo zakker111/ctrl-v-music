@@ -1,7 +1,7 @@
 {
  "format": "slave-art-anim-1",
  "version": 2,
- "updated": "2026-12-26T23:07:10+02:00",
+ "updated": "2026-12-26T23:07:34+02:00",
  "loop_s": 8.0,
  "fps": 15,
  "frames": 120,
@@ -1218,7 +1218,7 @@
    "loop_s": 8.0,
    "fps": 15,
    "frames": 120,
-   "made_at": "2026-12-26T23:07:10+02:00",
+   "made_at": "2026-12-26T23:07:34+02:00",
    "seamless": true,
    "frame0_equals_end": true,
    "seam_to_step_ratio": 0.21,
