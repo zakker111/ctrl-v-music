@@ -1,6 +1,6 @@
 {
  "format": "slave-art-gallery-1",
- "updated": "2026-12-26T17:25:55",
+ "updated": "2026-12-26T17:30:45",
  "arts": [
   {
    "title": "NIGHT SAUNA",
@@ -217,6 +217,27 @@
    "drinking": 2,
    "caption": "WESTERN CHIP",
    "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/western-chip.png"
+  },
+  {
+   "title": "KEEP 5 BEST",
+   "prompt": "Keep the 5 best examples by western music, fairy tales, and western movies",
+   "date": "2026-12-26",
+   "created": "2026-12-26T17:30:42",
+   "seed": 2067453646,
+   "description": "Night Sauna Radio-style pixel art for Keep 5 Best: night sauna cabin with glowing window, pine forest, boombox and log pile; a big glowing moon with a face; the white husky, the brown owl and little brown puppies; tipsy drinking mood wit...",
+   "kind": "art",
+   "source": "idle-auto",
+   "auto": true,
+   "file": "keep-5-best-20261226-173042-3646.png",
+   "width": 512,
+   "height": 512,
+   "style": "sauna",
+   "scene": "night sauna",
+   "mood": "happy",
+   "face": "happy",
+   "drinking": 2,
+   "caption": "CHEERS TO THAT",
+   "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/keep-5-best-20261226-173042-3646.png"
   }
  ]
 }
