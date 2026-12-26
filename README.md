@@ -21,6 +21,32 @@ Six checks guard every song: length >= 60 s, 0 clipped samples, MP3 true peak <=
 - Workflow run: `python make_daily.py --out build --site-dir . --publish`.
 - Re-run a date: same date, same song; the card is replaced, not doubled.
 
+## ALL IN — one big uplifting drum track with every beat and voice
+
+One long, happy drum track: 174 BPM, D major, 112 bars = 154.48 s (2:34). Instrumental, no vocals, original melodies. It walks through every CTRL-V beat family and then plays everything at once: 105 drum and synth voices in one song, 6591 MIDI notes, 10/10 checks pass.
+
+| Bars | Part | Beat / family | Listen |
+|------|------|---------------|--------|
+| 0-3 | intro | heartbeat kick (WTF_MACHINE) build | [audio/all-in.mp3](audio/all-in.mp3) |
+| 4-11 | hardcore | UPLIFT + VELOCITY: bounce/march bass, chip + OPL drums, power_stab | |
+| 12-19 | rave | STO LITSA + RAVE WING: dance kick, pump bass, supersaw pluck, cowbell offbeats | |
+| 20-27 | funk | FUNK BYTE + PRESS PLAY: broken kick, slap bass, epiano, brass, rim hits | |
+| 28-35 | hook 1 | main hook: chip + FM lead, drive/comet bass, bells | |
+| 36-43 | dnb | JUNGLE FURY + IRON ENGINE: breakbeat, reese bass, metal_power, taiko, anvil | |
+| 44-51 | tracker | PULSE RUNNER + PHOBIA II + SKY MODULE: OPL drums, fm_bass, fm_lead, roll_bass | |
+| 52-55 | dub | BASS REACTOR: half-time wobble bass, taiko, lazer | |
+| 56-63 | soul | AFTERGLOW + MIDNIGHT MODEM: soft kit, soul bass, epiano, organ, wordless choir | |
+| 64-71 | rough 8 | WTF + SCRATCH DISK + BANGERS: screech/scratch bass, heartbeat kick, drunk lead, boing, coin | |
+| 72-79 | hook 2 | main hook with octave + low leads, doubled arp | |
+| 80-83 | drum break | chip kit, OPL kit, pop kit, then all drums fill | |
+| 84-107 | final | ALL IN: all drum kits, the bass changes every 4 bars (all 22 bass voices), all leads, pads, choirs, stabs, arps | |
+| 108-111 | outro | all-kit bang at bar 108, quiet resolve, fade | |
+
+- Voices (105): 59 drums and percussion (chip, chip2, OPL, pop and soul kits, remix percussion, taiko, anvil, lazer, siren, riser, impact, boom, boing, coin, chirp), 22 basses, 11 leads (10 leads + chip bell), 6 pads, 5 stabs, 2 arps.
+- Measured: 154.48 s, 0 clips, -10.9 LUFS, MP3 true peak -0.4 dBFS, stereo correlation 0.978, low end 20-250 Hz -1.65 dB rel, sub -3.39 dB rel, final part loudest (-11.9 dBFS), soul part -14.3 dBFS, highest MIDI note 100.
+- Code: `studio/allstars.py`, `make_allstars.py`, `bin/ctrlv-allstars`. Files: `songs/CTRL-V_ALL_IN.wav / .mp3 / .flac / .mid`; site MP3 `audio/all-in.mp3`.
+- Checks (10): length, 0 clips, MP3 true peak, loudness, stereo correlation, MIDI notes >= 1500, big bass, final part loudest and soul part >= 1.5 dB quieter, all voices used (roster minimums, >= 80 voices), highest MIDI note >= 85.
+
 ## VELOCITY — three new fast, clean high-tempo instrumentals with a big low end
 
 No bells, no cowbell, no coin blips, no sirens, no odd noises. Driving 16th-note bass, four-on-the-floor drums, a strong lead melody, brass chord stabs, and a clean half-time B part before the last hook. Instrumental, no vocals, original melodies. Each song has its own hand-written A theme, hook and B theme; a bang at bar 56, then a quiet resolve.

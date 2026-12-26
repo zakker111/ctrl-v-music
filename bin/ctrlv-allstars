@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+# CTRL-V ALL IN: one big uplifting drum track with every beat and voice.
+cd "$(dirname "$0")/.." || exit 1
+exec ./.venv/bin/python make_allstars.py "$@"
