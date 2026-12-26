@@ -1,7 +1,7 @@
 {
  "format": "slave-art-anim-1",
  "version": 2,
- "updated": "2026-12-27T01:20:46+02:00",
+ "updated": "2026-12-27T01:22:21+02:00",
  "loop_s": 8.0,
  "fps": 15,
  "frames": 120,
@@ -1135,20 +1135,21 @@
    "source_size": 21403,
    "engine": 2,
    "recipe": 2,
+   "render_rev": 2,
    "recipe_name": "scene2:sauna_picnic",
    "loop_s": 8.0,
    "fps": 15,
    "frames": 120,
-   "made_at": "2026-12-27T01:20:46+02:00",
+   "made_at": "2026-12-27T01:22:21+02:00",
    "seamless": true,
    "frame0_equals_end": true,
-   "seam_to_step_ratio": 0.159,
+   "seam_to_step_ratio": 0.141,
    "seam": {
     "frames": 120,
     "frame0_equals_end": true,
-    "seam_diff": 0.4422,
-    "step_diff": 2.7727,
-    "seam_to_step_ratio": 0.159,
+    "seam_diff": 0.4055,
+    "step_diff": 2.8768,
+    "seam_to_step_ratio": 0.141,
     "seamless": true
    },
    "text_count": 9,
@@ -1167,42 +1168,45 @@
     "sign text loop",
     "bubbles pop bob and fade in a loop",
     "funny line text loop",
+    "day birds drift",
     "sparkles",
     "notes drift",
+    "fireflies",
+    "soft day sway",
     "scanline sweep",
     "vignette"
    ],
    "files": {
     "mp4_900": {
      "name": "picnic-rules-20261227-011856-9002-900.mp4",
-     "bytes": 517175,
+     "bytes": 508476,
      "mime": "video/mp4",
      "width": 900,
      "height": 900
     },
     "mp4_512": {
      "name": "picnic-rules-20261227-011856-9002-512.mp4",
-     "bytes": 276079,
+     "bytes": 279623,
      "mime": "video/mp4",
      "width": 512,
      "height": 512
     },
     "webp_512": {
      "name": "picnic-rules-20261227-011856-9002-320.webp",
-     "bytes": 640364,
+     "bytes": 693146,
      "mime": "image/webp",
      "width": 320,
      "height": 320
     },
     "gif": {
      "name": "picnic-rules-20261227-011856-9002.gif",
-     "bytes": 566069,
+     "bytes": 610239,
      "mime": "image/gif",
      "width": 280,
      "height": 280
     }
    },
-   "bytes": 1999687
+   "bytes": 2091484
   },
   "sled-fast-20261227-011856-9003": {
    "slug": "sled-fast-20261227-011856-9003",
@@ -1296,6 +1300,100 @@
     }
    },
    "bytes": 2225596
+  },
+  "tub-time-20261227-011857-9004": {
+   "slug": "tub-time-20261227-011857-9004",
+   "title": "TUB TIME",
+   "kind": "art",
+   "style": "sauna",
+   "scene": "steaming wooden hot tub at night",
+   "scene_key": "night_hot_tub",
+   "face": "laugh",
+   "cast": [
+    "husky",
+    "owl",
+    "puppies"
+   ],
+   "funny": "HOT TUB, COLD BEER",
+   "source": "tub-time-20261227-011857-9004.png",
+   "source_width": 900,
+   "source_sha16": "78fa1f620b43f1a6",
+   "source_size": 21630,
+   "engine": 2,
+   "recipe": 2,
+   "render_rev": 2,
+   "recipe_name": "scene2:night_hot_tub",
+   "loop_s": 8.0,
+   "fps": 15,
+   "frames": 120,
+   "made_at": "2026-12-27T01:20:55+02:00",
+   "seamless": true,
+   "frame0_equals_end": true,
+   "seam_to_step_ratio": 0.182,
+   "seam": {
+    "frames": 120,
+    "frame0_equals_end": true,
+    "seam_diff": 0.4854,
+    "step_diff": 2.6673,
+    "seam_to_step_ratio": 0.182,
+    "seamless": true
+   },
+   "text_count": 9,
+   "texts_loop": true,
+   "sun_moon": "moon",
+   "effects": [
+    "seamless loop",
+    "text pop, bob and fade loop",
+    "moon face blink",
+    "moon glow breathing",
+    "moon slow bob",
+    "moon craters drift",
+    "moon colour breathes",
+    "character bob and breathe",
+    "bottles and cans wobble",
+    "sign text loop",
+    "bubbles pop bob and fade in a loop",
+    "funny line text loop",
+    "hot tub steam",
+    "window lamp flicker",
+    "twinkling stars",
+    "shooting star",
+    "fireflies",
+    "sparkles",
+    "scanline sweep",
+    "vignette"
+   ],
+   "files": {
+    "mp4_900": {
+     "name": "tub-time-20261227-011857-9004-900.mp4",
+     "bytes": 424274,
+     "mime": "video/mp4",
+     "width": 900,
+     "height": 900
+    },
+    "mp4_512": {
+     "name": "tub-time-20261227-011857-9004-512.mp4",
+     "bytes": 238970,
+     "mime": "video/mp4",
+     "width": 512,
+     "height": 512
+    },
+    "webp_512": {
+     "name": "tub-time-20261227-011857-9004-320.webp",
+     "bytes": 625222,
+     "mime": "image/webp",
+     "width": 320,
+     "height": 320
+    },
+    "gif": {
+     "name": "tub-time-20261227-011857-9004.gif",
+     "bytes": 579363,
+     "mime": "image/gif",
+     "width": 280,
+     "height": 280
+    }
+   },
+   "bytes": 1867829
   }
  }
 }
