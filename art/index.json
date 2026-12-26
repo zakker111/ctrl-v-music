@@ -1,0 +1,81 @@
+{
+ "format": "slave-art-gallery-1",
+ "updated": "2026-12-26T15:13:54",
+ "arts": [
+  {
+   "title": "NIGHT SAUNA",
+   "prompt": "a night sauna",
+   "date": "2026-12-26",
+   "created": "2026-12-26T15:11:02",
+   "seed": 2040595289,
+   "description": "Pixel-art art for Night Sauna: a night sauna with a glowing cabin, embers and rising steam, warm ember mood.",
+   "kind": "art",
+   "source": "master",
+   "auto": false,
+   "file": "night-sauna-20261226-151102-5289.png",
+   "width": 512,
+   "height": 512,
+   "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/night-sauna-20261226-151102-5289.png"
+  },
+  {
+   "title": "WESTERN CHIP WESTERN",
+   "prompt": "cover art for western chip, western chip style, dusty mood, retro pixel art",
+   "date": "2026-12-26",
+   "created": "2026-12-26T15:12:16",
+   "seed": 1316870038,
+   "description": "Pixel-art art for Western Chip Western: a friendly pixel robot with glowing eyes, warm ember mood.",
+   "kind": "art",
+   "source": "self",
+   "auto": false,
+   "file": "western-chip-western-20261226-151216-0038.png",
+   "width": 512,
+   "height": 512,
+   "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/western-chip-western-20261226-151216-0038.png"
+  },
+  {
+   "title": "KEEP MIND RETRO",
+   "prompt": "Keep in mind: a retro pixel-art image of a boy in white playing a guitar",
+   "date": "2026-12-26",
+   "created": "2026-12-26T15:13:38",
+   "seed": 805895708,
+   "description": "Pixel-art art for Keep Mind Retro: a layered pixel landscape with stars and geometric shapes, candy pop mood in white.",
+   "kind": "art",
+   "source": "self",
+   "auto": false,
+   "file": "keep-mind-retro-20261226-151338-5708.png",
+   "width": 512,
+   "height": 512,
+   "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/keep-mind-retro-20261226-151338-5708.png"
+  },
+  {
+   "title": "DUSTY WESTERN CHIP",
+   "prompt": "dusty western chip night landscape with neon lights",
+   "date": "2026-12-26",
+   "created": "2026-12-26T15:13:44",
+   "seed": 209781286,
+   "description": "Pixel-art art for Dusty Western Chip: a friendly pixel robot with glowing eyes, warm ember mood.",
+   "kind": "art",
+   "source": "self",
+   "auto": false,
+   "file": "dusty-western-chip-20261226-151344-1286.png",
+   "width": 512,
+   "height": 512,
+   "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/dusty-western-chip-20261226-151344-1286.png"
+  },
+  {
+   "title": "WESTERN CHIP",
+   "prompt": "cover art for WESTERN CHIP, WESTERN CHIP style, dusty mood, Sunset on the Western Highway\" by John Lennon, a classic from the 1970s",
+   "date": "2026-12-26",
+   "created": "2026-12-26T15:13:53",
+   "seed": 1593961848,
+   "description": "Pixel-art cover for Western Chip: a friendly pixel robot with glowing eyes, warm ember mood.",
+   "kind": "cover",
+   "source": "auto",
+   "auto": true,
+   "file": "western-chip.png",
+   "width": 512,
+   "height": 512,
+   "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/western-chip.png"
+  }
+ ]
+}
