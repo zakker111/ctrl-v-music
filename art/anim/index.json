@@ -1,7 +1,7 @@
 {
  "format": "slave-art-anim-1",
  "version": 2,
- "updated": "2026-12-27T01:19:02+02:00",
+ "updated": "2026-12-27T01:20:46+02:00",
  "loop_s": 8.0,
  "fps": 15,
  "frames": 120,
@@ -25,20 +25,21 @@
    "source_size": 31833,
    "engine": 2,
    "recipe": 2,
+   "render_rev": 2,
    "recipe_name": "scene2:night_sauna",
    "loop_s": 8.0,
    "fps": 15,
    "frames": 120,
-   "made_at": "2026-12-26T23:02:38+02:00",
+   "made_at": "2026-12-27T01:19:18+02:00",
    "seamless": true,
    "frame0_equals_end": true,
-   "seam_to_step_ratio": 0.092,
+   "seam_to_step_ratio": 0.084,
    "seam": {
     "frames": 120,
     "frame0_equals_end": true,
-    "seam_diff": 0.3673,
-    "step_diff": 3.9982,
-    "seam_to_step_ratio": 0.092,
+    "seam_diff": 0.355,
+    "step_diff": 4.2134,
+    "seam_to_step_ratio": 0.084,
     "seamless": true
    },
    "text_count": 8,
@@ -71,34 +72,34 @@
    "files": {
     "mp4_900": {
      "name": "night-sauna-20261226-172554-0101-900.mp4",
-     "bytes": 465903,
+     "bytes": 466976,
      "mime": "video/mp4",
      "width": 900,
      "height": 900
     },
     "mp4_512": {
      "name": "night-sauna-20261226-172554-0101-512.mp4",
-     "bytes": 261059,
+     "bytes": 265965,
      "mime": "video/mp4",
      "width": 512,
      "height": 512
     },
     "webp_512": {
      "name": "night-sauna-20261226-172554-0101-320.webp",
-     "bytes": 714996,
+     "bytes": 717350,
      "mime": "image/webp",
      "width": 320,
      "height": 320
     },
     "gif": {
      "name": "night-sauna-20261226-172554-0101.gif",
-     "bytes": 717342,
+     "bytes": 726950,
      "mime": "image/gif",
      "width": 280,
      "height": 280
     }
    },
-   "bytes": 2159300
+   "bytes": 2177241
   },
   "drunk-pack-party-20261226-172554-0303": {
    "slug": "drunk-pack-party-20261226-172554-0303",
@@ -119,20 +120,21 @@
    "source_size": 21641,
    "engine": 2,
    "recipe": 2,
+   "render_rev": 2,
    "recipe_name": "scene2:snow_fight",
    "loop_s": 8.0,
    "fps": 15,
    "frames": 120,
-   "made_at": "2026-12-26T23:02:38+02:00",
+   "made_at": "2026-12-27T01:19:26+02:00",
    "seamless": true,
    "frame0_equals_end": true,
-   "seam_to_step_ratio": 0.231,
+   "seam_to_step_ratio": 0.726,
    "seam": {
     "frames": 120,
     "frame0_equals_end": true,
-    "seam_diff": 0.8518,
-    "step_diff": 3.6899,
-    "seam_to_step_ratio": 0.231,
+    "seam_diff": 1.4041,
+    "step_diff": 1.9336,
+    "seam_to_step_ratio": 0.726,
     "seamless": true
    },
    "text_count": 9,
@@ -162,34 +164,34 @@
    "files": {
     "mp4_900": {
      "name": "drunk-pack-party-20261226-172554-0303-900.mp4",
-     "bytes": 539909,
+     "bytes": 545914,
      "mime": "video/mp4",
      "width": 900,
      "height": 900
     },
     "mp4_512": {
      "name": "drunk-pack-party-20261226-172554-0303-512.mp4",
-     "bytes": 297279,
+     "bytes": 303266,
      "mime": "video/mp4",
      "width": 512,
      "height": 512
     },
     "webp_512": {
      "name": "drunk-pack-party-20261226-172554-0303-320.webp",
-     "bytes": 781622,
+     "bytes": 807032,
      "mime": "image/webp",
      "width": 320,
      "height": 320
     },
     "gif": {
      "name": "drunk-pack-party-20261226-172554-0303.gif",
-     "bytes": 705951,
+     "bytes": 706938,
      "mime": "image/gif",
      "width": 280,
      "height": 280
     }
    },
-   "bytes": 2324761
+   "bytes": 2363150
   },
   "cat-astrophe-20261226-172555-0404": {
    "slug": "cat-astrophe-20261226-172555-0404",
@@ -211,20 +213,21 @@
    "source_size": 36474,
    "engine": 2,
    "recipe": 2,
+   "render_rev": 2,
    "recipe_name": "scene2:cat_roof",
    "loop_s": 8.0,
    "fps": 15,
    "frames": 120,
-   "made_at": "2026-12-26T23:02:38+02:00",
+   "made_at": "2026-12-27T01:19:33+02:00",
    "seamless": true,
    "frame0_equals_end": true,
-   "seam_to_step_ratio": 0.118,
+   "seam_to_step_ratio": 0.11,
    "seam": {
     "frames": 120,
     "frame0_equals_end": true,
-    "seam_diff": 0.3128,
-    "step_diff": 2.6397,
-    "seam_to_step_ratio": 0.118,
+    "seam_diff": 0.3107,
+    "step_diff": 2.8374,
+    "seam_to_step_ratio": 0.11,
     "seamless": true
    },
    "text_count": 7,
@@ -254,34 +257,34 @@
    "files": {
     "mp4_900": {
      "name": "cat-astrophe-20261226-172555-0404-900.mp4",
-     "bytes": 428926,
+     "bytes": 433334,
      "mime": "video/mp4",
      "width": 900,
      "height": 900
     },
     "mp4_512": {
      "name": "cat-astrophe-20261226-172555-0404-512.mp4",
-     "bytes": 238822,
+     "bytes": 245098,
      "mime": "video/mp4",
      "width": 512,
      "height": 512
     },
     "webp_512": {
      "name": "cat-astrophe-20261226-172555-0404-320.webp",
-     "bytes": 591106,
+     "bytes": 600392,
      "mime": "image/webp",
      "width": 320,
      "height": 320
     },
     "gif": {
      "name": "cat-astrophe-20261226-172555-0404.gif",
-     "bytes": 645822,
+     "bytes": 640588,
      "mime": "image/gif",
      "width": 280,
      "height": 280
     }
    },
-   "bytes": 1904676
+   "bytes": 1919412
   },
   "keep-5-best-20261226-173042-3646": {
    "slug": "keep-5-best-20261226-173042-3646",
@@ -303,20 +306,21 @@
    "source_size": 19481,
    "engine": 2,
    "recipe": 2,
+   "render_rev": 2,
    "recipe_name": "scene2:aurora_sky",
    "loop_s": 8.0,
    "fps": 15,
    "frames": 120,
-   "made_at": "2026-12-26T23:02:38+02:00",
+   "made_at": "2026-12-27T01:19:40+02:00",
    "seamless": true,
    "frame0_equals_end": true,
-   "seam_to_step_ratio": 0.42,
+   "seam_to_step_ratio": 0.36,
    "seam": {
     "frames": 120,
     "frame0_equals_end": true,
-    "seam_diff": 1.4546,
-    "step_diff": 3.4667,
-    "seam_to_step_ratio": 0.42,
+    "seam_diff": 1.4083,
+    "step_diff": 3.915,
+    "seam_to_step_ratio": 0.36,
     "seamless": true
    },
    "text_count": 9,
@@ -346,34 +350,34 @@
    "files": {
     "mp4_900": {
      "name": "keep-5-best-20261226-173042-3646-900.mp4",
-     "bytes": 653437,
+     "bytes": 634591,
      "mime": "video/mp4",
      "width": 900,
      "height": 900
     },
     "mp4_512": {
      "name": "keep-5-best-20261226-173042-3646-512.mp4",
-     "bytes": 372655,
+     "bytes": 367083,
      "mime": "video/mp4",
      "width": 512,
      "height": 512
     },
     "webp_512": {
      "name": "keep-5-best-20261226-173042-3646-320.webp",
-     "bytes": 976440,
+     "bytes": 984882,
      "mime": "image/webp",
      "width": 320,
      "height": 320
     },
     "gif": {
      "name": "keep-5-best-20261226-173042-3646.gif",
-     "bytes": 714880,
+     "bytes": 725366,
      "mime": "image/gif",
      "width": 280,
      "height": 280
     }
    },
-   "bytes": 2717412
+   "bytes": 2711922
   },
   "funk-chip": {
    "slug": "funk-chip",
@@ -394,20 +398,21 @@
    "source_size": 10642,
    "engine": 2,
    "recipe": 2,
+   "render_rev": 2,
    "recipe_name": "scene2:sauna_inside",
    "loop_s": 8.0,
    "fps": 15,
    "frames": 120,
-   "made_at": "2026-12-26T23:02:38+02:00",
+   "made_at": "2026-12-27T01:19:47+02:00",
    "seamless": true,
    "frame0_equals_end": true,
-   "seam_to_step_ratio": 0.19,
+   "seam_to_step_ratio": 0.795,
    "seam": {
     "frames": 120,
     "frame0_equals_end": true,
-    "seam_diff": 0.4551,
-    "step_diff": 2.3957,
-    "seam_to_step_ratio": 0.19,
+    "seam_diff": 1.0302,
+    "step_diff": 1.2967,
+    "seam_to_step_ratio": 0.795,
     "seamless": true
    },
    "text_count": 9,
@@ -437,34 +442,34 @@
    "files": {
     "mp4_900": {
      "name": "funk-chip-900.mp4",
-     "bytes": 340220,
+     "bytes": 343141,
      "mime": "video/mp4",
      "width": 900,
      "height": 900
     },
     "mp4_512": {
      "name": "funk-chip-512.mp4",
-     "bytes": 197070,
+     "bytes": 200465,
      "mime": "video/mp4",
      "width": 512,
      "height": 512
     },
     "webp_512": {
      "name": "funk-chip-320.webp",
-     "bytes": 449498,
+     "bytes": 468058,
      "mime": "image/webp",
      "width": 320,
      "height": 320
     },
     "gif": {
      "name": "funk-chip.gif",
-     "bytes": 592348,
+     "bytes": 579980,
      "mime": "image/gif",
      "width": 280,
      "height": 280
     }
    },
-   "bytes": 1579136
+   "bytes": 1591644
   },
   "metal-chip": {
    "slug": "metal-chip",
@@ -485,20 +490,21 @@
    "source_size": 10533,
    "engine": 2,
    "recipe": 2,
+   "render_rev": 2,
    "recipe_name": "scene2:sauna_stove",
    "loop_s": 8.0,
    "fps": 15,
    "frames": 120,
-   "made_at": "2026-12-26T23:02:38+02:00",
+   "made_at": "2026-12-27T01:19:53+02:00",
    "seamless": true,
    "frame0_equals_end": true,
-   "seam_to_step_ratio": 0.339,
+   "seam_to_step_ratio": 0.244,
    "seam": {
     "frames": 120,
     "frame0_equals_end": true,
-    "seam_diff": 0.6117,
-    "step_diff": 1.8063,
-    "seam_to_step_ratio": 0.339,
+    "seam_diff": 0.5683,
+    "step_diff": 2.3243,
+    "seam_to_step_ratio": 0.244,
     "seamless": true
    },
    "text_count": 9,
@@ -527,34 +533,34 @@
    "files": {
     "mp4_900": {
      "name": "metal-chip-900.mp4",
-     "bytes": 337699,
+     "bytes": 335663,
      "mime": "video/mp4",
      "width": 900,
      "height": 900
     },
     "mp4_512": {
      "name": "metal-chip-512.mp4",
-     "bytes": 193406,
+     "bytes": 189700,
      "mime": "video/mp4",
      "width": 512,
      "height": 512
     },
     "webp_512": {
      "name": "metal-chip-320.webp",
-     "bytes": 476004,
+     "bytes": 469124,
      "mime": "image/webp",
      "width": 320,
      "height": 320
     },
     "gif": {
      "name": "metal-chip.gif",
-     "bytes": 546612,
+     "bytes": 572326,
      "mime": "image/gif",
      "width": 280,
      "height": 280
     }
    },
-   "bytes": 1553721
+   "bytes": 1566813
   },
   "sea-shanty-chip": {
    "slug": "sea-shanty-chip",
@@ -575,20 +581,21 @@
    "source_size": 13074,
    "engine": 2,
    "recipe": 2,
+   "render_rev": 2,
    "recipe_name": "scene2:ice_fishing",
    "loop_s": 8.0,
    "fps": 15,
    "frames": 120,
-   "made_at": "2026-12-26T23:02:38+02:00",
+   "made_at": "2026-12-27T01:19:59+02:00",
    "seamless": true,
    "frame0_equals_end": true,
-   "seam_to_step_ratio": 0.138,
+   "seam_to_step_ratio": 0.765,
    "seam": {
     "frames": 120,
     "frame0_equals_end": true,
-    "seam_diff": 0.3607,
-    "step_diff": 2.6063,
-    "seam_to_step_ratio": 0.138,
+    "seam_diff": 1.0235,
+    "step_diff": 1.3381,
+    "seam_to_step_ratio": 0.765,
     "seamless": true
    },
    "text_count": 9,
@@ -617,34 +624,34 @@
    "files": {
     "mp4_900": {
      "name": "sea-shanty-chip-900.mp4",
-     "bytes": 457352,
+     "bytes": 460166,
      "mime": "video/mp4",
      "width": 900,
      "height": 900
     },
     "mp4_512": {
      "name": "sea-shanty-chip-512.mp4",
-     "bytes": 244859,
+     "bytes": 245046,
      "mime": "video/mp4",
      "width": 512,
      "height": 512
     },
     "webp_512": {
      "name": "sea-shanty-chip-320.webp",
-     "bytes": 585066,
+     "bytes": 593300,
      "mime": "image/webp",
      "width": 320,
      "height": 320
     },
     "gif": {
      "name": "sea-shanty-chip.gif",
-     "bytes": 526625,
+     "bytes": 557899,
      "mime": "image/gif",
      "width": 280,
      "height": 280
     }
    },
-   "bytes": 1813902
+   "bytes": 1856411
   },
   "reggae-chip": {
    "slug": "reggae-chip",
@@ -666,20 +673,21 @@
    "source_size": 16296,
    "engine": 2,
    "recipe": 2,
+   "render_rev": 2,
    "recipe_name": "scene2:campfire",
    "loop_s": 8.0,
    "fps": 15,
    "frames": 120,
-   "made_at": "2026-12-26T23:02:38+02:00",
+   "made_at": "2026-12-27T01:20:06+02:00",
    "seamless": true,
    "frame0_equals_end": true,
-   "seam_to_step_ratio": 0.191,
+   "seam_to_step_ratio": 0.311,
    "seam": {
     "frames": 120,
     "frame0_equals_end": true,
-    "seam_diff": 0.6126,
-    "step_diff": 3.2088,
-    "seam_to_step_ratio": 0.191,
+    "seam_diff": 0.6442,
+    "step_diff": 2.0697,
+    "seam_to_step_ratio": 0.311,
     "seamless": true
    },
    "text_count": 10,
@@ -709,34 +717,34 @@
    "files": {
     "mp4_900": {
      "name": "reggae-chip-900.mp4",
-     "bytes": 438775,
+     "bytes": 433005,
      "mime": "video/mp4",
      "width": 900,
      "height": 900
     },
     "mp4_512": {
      "name": "reggae-chip-512.mp4",
-     "bytes": 239239,
+     "bytes": 245019,
      "mime": "video/mp4",
      "width": 512,
      "height": 512
     },
     "webp_512": {
      "name": "reggae-chip-320.webp",
-     "bytes": 568850,
+     "bytes": 573816,
      "mime": "image/webp",
      "width": 320,
      "height": 320
     },
     "gif": {
      "name": "reggae-chip.gif",
-     "bytes": 581999,
+     "bytes": 574177,
      "mime": "image/gif",
      "width": 280,
      "height": 280
     }
    },
-   "bytes": 1828863
+   "bytes": 1826017
   },
   "wasted": {
    "slug": "wasted",
@@ -757,20 +765,21 @@
    "source_size": 10137,
    "engine": 2,
    "recipe": 2,
+   "render_rev": 2,
    "recipe_name": "scene2:last_call_bar",
    "loop_s": 8.0,
    "fps": 15,
    "frames": 120,
-   "made_at": "2026-12-26T23:02:38+02:00",
+   "made_at": "2026-12-27T01:20:12+02:00",
    "seamless": true,
    "frame0_equals_end": true,
-   "seam_to_step_ratio": 0.101,
+   "seam_to_step_ratio": 0.568,
    "seam": {
     "frames": 120,
     "frame0_equals_end": true,
-    "seam_diff": 0.2276,
-    "step_diff": 2.2548,
-    "seam_to_step_ratio": 0.101,
+    "seam_diff": 0.7496,
+    "step_diff": 1.3209,
+    "seam_to_step_ratio": 0.568,
     "seamless": true
    },
    "text_count": 8,
@@ -801,34 +810,34 @@
    "files": {
     "mp4_900": {
      "name": "wasted-900.mp4",
-     "bytes": 303941,
+     "bytes": 315374,
      "mime": "video/mp4",
      "width": 900,
      "height": 900
     },
     "mp4_512": {
      "name": "wasted-512.mp4",
-     "bytes": 183097,
+     "bytes": 190073,
      "mime": "video/mp4",
      "width": 512,
      "height": 512
     },
     "webp_512": {
      "name": "wasted-320.webp",
-     "bytes": 414470,
+     "bytes": 446636,
      "mime": "image/webp",
      "width": 320,
      "height": 320
     },
     "gif": {
      "name": "wasted.gif",
-     "bytes": 445239,
+     "bytes": 468888,
      "mime": "image/gif",
      "width": 280,
      "height": 280
     }
    },
-   "bytes": 1346747
+   "bytes": 1420971
   },
   "latin-chip": {
    "slug": "latin-chip",
@@ -849,20 +858,21 @@
    "source_size": 13225,
    "engine": 2,
    "recipe": 2,
+   "render_rev": 2,
    "recipe_name": "scene2:day_lake",
    "loop_s": 8.0,
    "fps": 15,
    "frames": 120,
-   "made_at": "2026-12-26T23:07:34+02:00",
+   "made_at": "2026-12-27T01:20:18+02:00",
    "seamless": true,
    "frame0_equals_end": true,
-   "seam_to_step_ratio": 0.21,
+   "seam_to_step_ratio": 0.17,
    "seam": {
     "frames": 120,
     "frame0_equals_end": true,
-    "seam_diff": 0.3867,
-    "step_diff": 1.8447,
-    "seam_to_step_ratio": 0.21,
+    "seam_diff": 0.4041,
+    "step_diff": 2.3726,
+    "seam_to_step_ratio": 0.17,
     "seamless": true
    },
    "text_count": 9,
@@ -892,34 +902,34 @@
    "files": {
     "mp4_900": {
      "name": "latin-chip-900.mp4",
-     "bytes": 456003,
+     "bytes": 463728,
      "mime": "video/mp4",
      "width": 900,
      "height": 900
     },
     "mp4_512": {
      "name": "latin-chip-512.mp4",
-     "bytes": 234232,
+     "bytes": 239328,
      "mime": "video/mp4",
      "width": 512,
      "height": 512
     },
     "webp_512": {
      "name": "latin-chip-320.webp",
-     "bytes": 579922,
+     "bytes": 606744,
      "mime": "image/webp",
      "width": 320,
      "height": 320
     },
     "gif": {
      "name": "latin-chip.gif",
-     "bytes": 520571,
+     "bytes": 549553,
      "mime": "image/gif",
      "width": 280,
      "height": 280
     }
    },
-   "bytes": 1790728
+   "bytes": 1859353
   },
   "nervous-pack": {
    "slug": "nervous-pack",
@@ -939,20 +949,21 @@
    "source_size": 11867,
    "engine": 2,
    "recipe": 2,
+   "render_rev": 2,
    "recipe_name": "scene2:bus_stop_snow",
    "loop_s": 8.0,
    "fps": 15,
    "frames": 120,
-   "made_at": "2026-12-26T23:07:34+02:00",
+   "made_at": "2026-12-27T01:20:25+02:00",
    "seamless": true,
    "frame0_equals_end": true,
-   "seam_to_step_ratio": 0.406,
+   "seam_to_step_ratio": 0.666,
    "seam": {
     "frames": 120,
     "frame0_equals_end": true,
-    "seam_diff": 1.0607,
-    "step_diff": 2.6105,
-    "seam_to_step_ratio": 0.406,
+    "seam_diff": 1.1001,
+    "step_diff": 1.6521,
+    "seam_to_step_ratio": 0.666,
     "seamless": true
    },
    "text_count": 8,
@@ -981,34 +992,34 @@
    "files": {
     "mp4_900": {
      "name": "nervous-pack-900.mp4",
-     "bytes": 462738,
+     "bytes": 458645,
      "mime": "video/mp4",
      "width": 900,
      "height": 900
     },
     "mp4_512": {
      "name": "nervous-pack-512.mp4",
-     "bytes": 248355,
+     "bytes": 250764,
      "mime": "video/mp4",
      "width": 512,
      "height": 512
     },
     "webp_512": {
      "name": "nervous-pack-320.webp",
-     "bytes": 635682,
+     "bytes": 650178,
      "mime": "image/webp",
      "width": 320,
      "height": 320
     },
     "gif": {
      "name": "nervous-pack.gif",
-     "bytes": 531913,
+     "bytes": 559903,
      "mime": "image/gif",
      "width": 280,
      "height": 280
     }
    },
-   "bytes": 1878688
+   "bytes": 1919490
   },
   "moon-canoe-20261227-011856-9001": {
    "slug": "moon-canoe-20261227-011856-9001",
@@ -1030,20 +1041,21 @@
    "source_size": 20310,
    "engine": 2,
    "recipe": 2,
+   "render_rev": 2,
    "recipe_name": "scene2:moon_canoe",
    "loop_s": 8.0,
    "fps": 15,
    "frames": 120,
-   "made_at": "2026-12-27T01:19:02+02:00",
+   "made_at": "2026-12-27T01:20:32+02:00",
    "seamless": true,
    "frame0_equals_end": true,
-   "seam_to_step_ratio": 0.167,
+   "seam_to_step_ratio": 0.141,
    "seam": {
     "frames": 120,
     "frame0_equals_end": true,
-    "seam_diff": 0.3422,
-    "step_diff": 2.0496,
-    "seam_to_step_ratio": 0.167,
+    "seam_diff": 0.3013,
+    "step_diff": 2.1401,
+    "seam_to_step_ratio": 0.141,
     "seamless": true
    },
    "text_count": 8,
@@ -1062,6 +1074,10 @@
     "sign text loop",
     "bubbles pop bob and fade in a loop",
     "funny line text loop",
+    "lake ripples",
+    "dock and canoe bob",
+    "fireflies",
+    "shooting star",
     "sparkles",
     "notes drift",
     "scanline sweep",
@@ -1070,34 +1086,216 @@
    "files": {
     "mp4_900": {
      "name": "moon-canoe-20261227-011856-9001-900.mp4",
-     "bytes": 431573,
+     "bytes": 437301,
      "mime": "video/mp4",
      "width": 900,
      "height": 900
     },
     "mp4_512": {
      "name": "moon-canoe-20261227-011856-9001-512.mp4",
-     "bytes": 238026,
+     "bytes": 238831,
      "mime": "video/mp4",
      "width": 512,
      "height": 512
     },
     "webp_512": {
      "name": "moon-canoe-20261227-011856-9001-320.webp",
-     "bytes": 590546,
+     "bytes": 617280,
      "mime": "image/webp",
      "width": 320,
      "height": 320
     },
     "gif": {
      "name": "moon-canoe-20261227-011856-9001.gif",
-     "bytes": 532910,
+     "bytes": 553174,
      "mime": "image/gif",
      "width": 280,
      "height": 280
     }
    },
-   "bytes": 1793055
+   "bytes": 1846586
+  },
+  "picnic-rules-20261227-011856-9002": {
+   "slug": "picnic-rules-20261227-011856-9002",
+   "title": "PICNIC RULES",
+   "kind": "art",
+   "style": "sauna",
+   "scene": "sauna picnic blanket in the sun",
+   "scene_key": "sauna_picnic",
+   "face": "laugh",
+   "cast": [
+    "husky",
+    "owl",
+    "cat"
+   ],
+   "funny": "SAUSAGE FIRST, SAUNA LATER",
+   "source": "picnic-rules-20261227-011856-9002.png",
+   "source_width": 900,
+   "source_sha16": "45931fac14fa8010",
+   "source_size": 21403,
+   "engine": 2,
+   "recipe": 2,
+   "recipe_name": "scene2:sauna_picnic",
+   "loop_s": 8.0,
+   "fps": 15,
+   "frames": 120,
+   "made_at": "2026-12-27T01:20:46+02:00",
+   "seamless": true,
+   "frame0_equals_end": true,
+   "seam_to_step_ratio": 0.159,
+   "seam": {
+    "frames": 120,
+    "frame0_equals_end": true,
+    "seam_diff": 0.4422,
+    "step_diff": 2.7727,
+    "seam_to_step_ratio": 0.159,
+    "seamless": true
+   },
+   "text_count": 9,
+   "texts_loop": true,
+   "sun_moon": "sun",
+   "effects": [
+    "seamless loop",
+    "text pop, bob and fade loop",
+    "sun face blink",
+    "sun glow breathing",
+    "sun slow bob",
+    "sun rays turn",
+    "sun colour breathes",
+    "character bob and breathe",
+    "bottles and cans wobble",
+    "sign text loop",
+    "bubbles pop bob and fade in a loop",
+    "funny line text loop",
+    "sparkles",
+    "notes drift",
+    "scanline sweep",
+    "vignette"
+   ],
+   "files": {
+    "mp4_900": {
+     "name": "picnic-rules-20261227-011856-9002-900.mp4",
+     "bytes": 517175,
+     "mime": "video/mp4",
+     "width": 900,
+     "height": 900
+    },
+    "mp4_512": {
+     "name": "picnic-rules-20261227-011856-9002-512.mp4",
+     "bytes": 276079,
+     "mime": "video/mp4",
+     "width": 512,
+     "height": 512
+    },
+    "webp_512": {
+     "name": "picnic-rules-20261227-011856-9002-320.webp",
+     "bytes": 640364,
+     "mime": "image/webp",
+     "width": 320,
+     "height": 320
+    },
+    "gif": {
+     "name": "picnic-rules-20261227-011856-9002.gif",
+     "bytes": 566069,
+     "mime": "image/gif",
+     "width": 280,
+     "height": 280
+    }
+   },
+   "bytes": 1999687
+  },
+  "sled-fast-20261227-011856-9003": {
+   "slug": "sled-fast-20261227-011856-9003",
+   "title": "SLED FAST",
+   "kind": "art",
+   "style": "sauna",
+   "scene": "snow hill sled ride at dusk",
+   "scene_key": "snow_sled",
+   "face": "smug",
+   "cast": [
+    "husky",
+    "owl",
+    "puppies"
+   ],
+   "funny": "SLED FAST, FLY SLOW",
+   "source": "sled-fast-20261227-011856-9003.png",
+   "source_width": 900,
+   "source_sha16": "342cf52a75bb9874",
+   "source_size": 22417,
+   "engine": 2,
+   "recipe": 2,
+   "render_rev": 2,
+   "recipe_name": "scene2:snow_sled",
+   "loop_s": 8.0,
+   "fps": 15,
+   "frames": 120,
+   "made_at": "2026-12-27T01:20:46+02:00",
+   "seamless": true,
+   "frame0_equals_end": true,
+   "seam_to_step_ratio": 0.346,
+   "seam": {
+    "frames": 120,
+    "frame0_equals_end": true,
+    "seam_diff": 0.83,
+    "step_diff": 2.4004,
+    "seam_to_step_ratio": 0.346,
+    "seamless": true
+   },
+   "text_count": 7,
+   "texts_loop": true,
+   "sun_moon": "moon",
+   "effects": [
+    "seamless loop",
+    "text pop, bob and fade loop",
+    "moon face blink",
+    "moon glow breathing",
+    "moon slow bob",
+    "moon craters drift",
+    "moon colour breathes",
+    "character bob and breathe",
+    "bottles and cans wobble",
+    "sign text loop",
+    "bubbles pop bob and fade in a loop",
+    "funny line text loop",
+    "falling snow",
+    "snow sparkle",
+    "chimney smoke",
+    "sparkles",
+    "cold wind sway",
+    "scanline sweep",
+    "vignette"
+   ],
+   "files": {
+    "mp4_900": {
+     "name": "sled-fast-20261227-011856-9003-900.mp4",
+     "bytes": 510429,
+     "mime": "video/mp4",
+     "width": 900,
+     "height": 900
+    },
+    "mp4_512": {
+     "name": "sled-fast-20261227-011856-9003-512.mp4",
+     "bytes": 297558,
+     "mime": "video/mp4",
+     "width": 512,
+     "height": 512
+    },
+    "webp_512": {
+     "name": "sled-fast-20261227-011856-9003-320.webp",
+     "bytes": 783650,
+     "mime": "image/webp",
+     "width": 320,
+     "height": 320
+    },
+    "gif": {
+     "name": "sled-fast-20261227-011856-9003.gif",
+     "bytes": 633959,
+     "mime": "image/gif",
+     "width": 280,
+     "height": 280
+    }
+   },
+   "bytes": 2225596
   }
  }
 }
