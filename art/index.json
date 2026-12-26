@@ -1,6 +1,6 @@
 {
  "format": "slave-art-gallery-1",
- "updated": "2026-12-26T23:06:50",
+ "updated": "2026-12-26T23:06:58",
  "arts": [
   {
    "title": "NIGHT SAUNA",
@@ -405,33 +405,6 @@
    "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/reggae-chip.png"
   },
   {
-   "title": "NERVOUS PACK",
-   "prompt": "cover art for NERVOUS PACK, back cover, bus stop in snow, dog pack, nervous, funny: \"SNOWED IN, POURED OUT\"",
-   "date": "2026-12-26",
-   "created": "2026-12-26T23:02:39",
-   "seed": 26017,
-   "description": "Night Sauna Radio-style pixel cover art for Nervous Pack: bus stop in snow scene; with little dog pack; calm drinking mood; a big sun with a face; funny line \"SNOWED IN\".",
-   "kind": "cover",
-   "source": "master",
-   "auto": false,
-   "file": "nervous-pack.png",
-   "width": 512,
-   "height": 512,
-   "style": "sauna",
-   "scene": "bus stop in snow",
-   "scene_key": "bus_stop_snow",
-   "cast": [
-    "puppies"
-   ],
-   "funny": "SNOWED IN",
-   "recipe": "scene2:bus_stop_snow",
-   "mood": "sad",
-   "face": "sad",
-   "drinking": 1,
-   "caption": "NERVOUS PACK",
-   "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/nervous-pack.png"
-  },
-  {
    "title": "WASTED",
    "prompt": "cover art for WASTED, last call at the bar, cat and owl tipsy, funny: \"THE BAR NEVER CLOSES\"",
    "date": "2026-12-26",
@@ -513,6 +486,33 @@
    "drinking": 1,
    "caption": "LATIN CHIP",
    "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/latin-chip.png"
+  },
+  {
+   "title": "NERVOUS PACK",
+   "prompt": "cover art for NERVOUS PACK, back cover, bus stop in snow, dog pack, nervous, funny: \"SNOWED IN, POURED OUT\"",
+   "date": "2026-12-26",
+   "created": "2026-12-26T23:06:50",
+   "seed": 26017,
+   "description": "Night Sauna Radio-style pixel cover art for Nervous Pack: bus stop in snow scene; with little dog pack; calm drinking mood; a big sun with a face; funny line \"SNOWED IN, POURED OUT\".",
+   "kind": "cover",
+   "source": "master",
+   "auto": false,
+   "file": "nervous-pack.png",
+   "width": 512,
+   "height": 512,
+   "style": "sauna",
+   "scene": "bus stop in snow",
+   "scene_key": "bus_stop_snow",
+   "cast": [
+    "puppies"
+   ],
+   "funny": "SNOWED IN, POURED OUT",
+   "recipe": "scene2:bus_stop_snow",
+   "mood": "sad",
+   "face": "sad",
+   "drinking": 1,
+   "caption": "NERVOUS PACK",
+   "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/nervous-pack.png"
   }
  ]
 }
