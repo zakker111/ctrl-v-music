@@ -1,7 +1,7 @@
 {
  "format": "slave-art-anim-1",
  "version": 2,
- "updated": "2026-12-27T00:11:42+02:00",
+ "updated": "2026-12-27T01:19:02+02:00",
  "loop_s": 8.0,
  "fps": 15,
  "frames": 120,
@@ -1009,6 +1009,95 @@
     }
    },
    "bytes": 1878688
+  },
+  "moon-canoe-20261227-011856-9001": {
+   "slug": "moon-canoe-20261227-011856-9001",
+   "title": "MOON CANOE",
+   "kind": "art",
+   "style": "sauna",
+   "scene": "moonlight canoe on the lake",
+   "scene_key": "moon_canoe",
+   "face": "smug",
+   "cast": [
+    "husky",
+    "owl",
+    "puppies"
+   ],
+   "funny": "ROW ROW ONE MORE ROUND",
+   "source": "moon-canoe-20261227-011856-9001.png",
+   "source_width": 900,
+   "source_sha16": "e977bf6d770c3ade",
+   "source_size": 20310,
+   "engine": 2,
+   "recipe": 2,
+   "recipe_name": "scene2:moon_canoe",
+   "loop_s": 8.0,
+   "fps": 15,
+   "frames": 120,
+   "made_at": "2026-12-27T01:19:02+02:00",
+   "seamless": true,
+   "frame0_equals_end": true,
+   "seam_to_step_ratio": 0.167,
+   "seam": {
+    "frames": 120,
+    "frame0_equals_end": true,
+    "seam_diff": 0.3422,
+    "step_diff": 2.0496,
+    "seam_to_step_ratio": 0.167,
+    "seamless": true
+   },
+   "text_count": 8,
+   "texts_loop": true,
+   "sun_moon": "moon",
+   "effects": [
+    "seamless loop",
+    "text pop, bob and fade loop",
+    "moon face blink",
+    "moon glow breathing",
+    "moon slow bob",
+    "moon craters drift",
+    "moon colour breathes",
+    "character bob and breathe",
+    "bottles and cans wobble",
+    "sign text loop",
+    "bubbles pop bob and fade in a loop",
+    "funny line text loop",
+    "sparkles",
+    "notes drift",
+    "scanline sweep",
+    "vignette"
+   ],
+   "files": {
+    "mp4_900": {
+     "name": "moon-canoe-20261227-011856-9001-900.mp4",
+     "bytes": 431573,
+     "mime": "video/mp4",
+     "width": 900,
+     "height": 900
+    },
+    "mp4_512": {
+     "name": "moon-canoe-20261227-011856-9001-512.mp4",
+     "bytes": 238026,
+     "mime": "video/mp4",
+     "width": 512,
+     "height": 512
+    },
+    "webp_512": {
+     "name": "moon-canoe-20261227-011856-9001-320.webp",
+     "bytes": 590546,
+     "mime": "image/webp",
+     "width": 320,
+     "height": 320
+    },
+    "gif": {
+     "name": "moon-canoe-20261227-011856-9001.gif",
+     "bytes": 532910,
+     "mime": "image/gif",
+     "width": 280,
+     "height": 280
+    }
+   },
+   "bytes": 1793055
   }
  }
 }
