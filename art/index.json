@@ -1,6 +1,6 @@
 {
  "format": "slave-art-gallery-1",
- "updated": "2026-12-26T23:07:41",
+ "updated": "2026-12-27T00:11:42+02:00",
  "arts": [
   {
    "title": "NIGHT SAUNA",
@@ -93,35 +93,6 @@
    "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/elevate-iconic-western-20261226-155407-1623.png"
   },
   {
-   "title": "SUNNY DAY SAUNA",
-   "prompt": "sunny day sauna with white husky owl dog pack seed 777",
-   "date": "2026-12-26",
-   "created": "2026-12-26T17:25:39",
-   "seed": 777,
-   "description": "Day Sauna Radio-style pixel art for Sunny Day Sauna: day sauna cabin with glowing window, pine forest, boombox and log pile; a big sun with a face; the white husky, the brown owl and little brown puppies; tipsy drinking mood with bottles...",
-   "kind": "art",
-   "source": "master",
-   "auto": false,
-   "file": "sunny-day-sauna-20261226-172539-0777.png",
-   "width": 512,
-   "height": 512,
-   "style": "sauna",
-   "scene": "day sauna",
-   "mood": "day",
-   "face": "happy",
-   "drinking": 2,
-   "caption": "SUNDAY FUNDAY",
-   "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/sunny-day-sauna-20261226-172539-0777.png",
-   "scene_key": "day_lake",
-   "cast": [
-    "husky",
-    "owl",
-    "puppies"
-   ],
-   "funny": "THE DOCK IS A BAR NOW",
-   "recipe": "scene2:day_lake"
-  },
-  {
    "title": "NIGHT SAUNA",
    "prompt": "a night sauna, white husky mascot and dog pack, beer and HIC! bubbles, full moon",
    "date": "2026-12-26",
@@ -207,34 +178,6 @@
    "recipe": "scene2:cat_roof"
   },
   {
-   "title": "LAST CALL",
-   "prompt": "last call, everyone is out, sleepy husky and puppies under the moon",
-   "date": "2026-12-26",
-   "created": "2026-12-26T17:25:55",
-   "seed": 505,
-   "description": "Night Sauna Radio-style pixel art for Last Call: night last call cabin with glowing window, pine forest, boombox and log pile; a big glowing moon with a face; the white husky, the brown owl and little brown puppies; calm drinking mood wi...",
-   "kind": "art",
-   "source": "master",
-   "auto": false,
-   "file": "last-call-20261226-172555-0505.png",
-   "width": 900,
-   "height": 900,
-   "style": "sauna",
-   "scene": "night last call",
-   "mood": "sleep",
-   "face": "sleepy",
-   "drinking": 1,
-   "caption": "LAST CALL, FIRST REGRET",
-   "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/last-call-20261226-172555-0505.png",
-   "scene_key": "last_call_bar",
-   "cast": [
-    "husky",
-    "puppies"
-   ],
-   "funny": "LAST CALL, FIRST REGRET",
-   "recipe": "scene2:last_call_bar"
-  },
-  {
    "title": "KEEP 5 BEST",
    "prompt": "aurora sky over the snow hill, owl, husky and cat watching, calm, funny: \"THE SKY IS DRUNK TOO\"",
    "date": "2026-12-26",
@@ -262,34 +205,6 @@
    ],
    "funny": "THE SKY IS DRUNK TOO",
    "recipe": "scene2:aurora_sky"
-  },
-  {
-   "title": "WESTERN CHIP",
-   "prompt": "cover art for WESTERN CHIP, dusty western style, snowy bus stop, husky and dog pack, tipsy, funny: \"NEXT BUS: MAYBE\"",
-   "date": "2026-12-26",
-   "created": "2026-12-26T23:02:38",
-   "seed": 26011,
-   "description": "Night Sauna Radio-style pixel cover art for Western Chip: bus stop in snow scene; with white husky, little dog pack; calm drinking mood; a big sun with a face; funny line \"NEXT BUS: MAYBE\".",
-   "kind": "cover",
-   "source": "master",
-   "auto": false,
-   "file": "western-chip.png",
-   "width": 512,
-   "height": 512,
-   "style": "sauna",
-   "scene": "bus stop in snow",
-   "scene_key": "bus_stop_snow",
-   "cast": [
-    "husky",
-    "puppies"
-   ],
-   "funny": "NEXT BUS: MAYBE",
-   "recipe": "scene2:bus_stop_snow",
-   "mood": "calm",
-   "face": "happy",
-   "drinking": 1,
-   "caption": "WESTERN CHIP",
-   "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/western-chip.png"
   },
   {
    "title": "FUNK CHIP",
@@ -431,33 +346,6 @@
    "drinking": 2,
    "caption": "WASTED",
    "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/wasted.png"
-  },
-  {
-   "title": "PASSED OUT",
-   "prompt": "cover art for PASSED OUT, last call at the bar, sleepy dog pack passed out, funny: \"CLOSING TIME IS A RUMOUR\"",
-   "date": "2026-12-26",
-   "created": "2026-12-26T23:02:39",
-   "seed": 26019,
-   "description": "Night Sauna Radio-style pixel cover art for Passed Out: last call at the bar scene; with little dog pack; calm drinking mood; a big moon with a face; funny line \"CLOSING TIME IS A RUMOUR\".",
-   "kind": "cover",
-   "source": "master",
-   "auto": false,
-   "file": "passed-out.png",
-   "width": 512,
-   "height": 512,
-   "style": "sauna",
-   "scene": "last call at the bar",
-   "scene_key": "last_call_bar",
-   "cast": [
-    "puppies"
-   ],
-   "funny": "CLOSING TIME IS A RUMOUR",
-   "recipe": "scene2:last_call_bar",
-   "mood": "calm",
-   "face": "smug",
-   "drinking": 1,
-   "caption": "PASSED OUT",
-   "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/passed-out.png"
   },
   {
    "title": "LATIN CHIP",
