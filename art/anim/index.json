@@ -1,7 +1,7 @@
 {
  "format": "slave-art-anim-1",
  "version": 2,
- "updated": "2026-12-27T02:27:30+02:00",
+ "updated": "2026-12-27T02:28:42+02:00",
  "loop_s": 8.0,
  "fps": 15,
  "frames": 120,
@@ -2931,6 +2931,98 @@
     }
    },
    "bytes": 1800082
+  },
+  "drill-chip": {
+   "slug": "drill-chip",
+   "title": "DRILL CHIP",
+   "kind": "cover",
+   "style": "sauna",
+   "scene": "aurora sky",
+   "scene_key": "aurora_sky",
+   "face": "happy",
+   "cast": [
+    "owl",
+    "puppies"
+   ],
+   "funny": "DRILL ON THE DECK",
+   "source": "drill-chip.png",
+   "source_width": 512,
+   "source_sha16": "800afdb8365896a8",
+   "source_size": 15770,
+   "engine": 2,
+   "recipe": 2,
+   "render_rev": 2,
+   "recipe_name": "scene2:aurora_sky",
+   "loop_s": 8.0,
+   "fps": 15,
+   "frames": 120,
+   "made_at": "2026-12-27T02:28:42+02:00",
+   "seamless": true,
+   "frame0_equals_end": true,
+   "seam_to_step_ratio": 0.518,
+   "seam": {
+    "frames": 120,
+    "frame0_equals_end": true,
+    "seam_diff": 1.3489,
+    "step_diff": 2.6039,
+    "seam_to_step_ratio": 0.518,
+    "seamless": true
+   },
+   "text_count": 8,
+   "texts_loop": true,
+   "sun_moon": "moon",
+   "effects": [
+    "seamless loop",
+    "text pop, bob and fade loop",
+    "moon face blink",
+    "moon glow breathing",
+    "moon slow bob",
+    "moon craters drift",
+    "moon colour breathes",
+    "character bob and breathe",
+    "bottles and cans wobble",
+    "sign text loop",
+    "bubbles pop bob and fade in a loop",
+    "funny line text loop",
+    "aurora waves moving",
+    "falling snow",
+    "shooting star",
+    "sparkles",
+    "slow sway",
+    "scanline sweep",
+    "vignette"
+   ],
+   "files": {
+    "mp4_900": {
+     "name": "drill-chip-900.mp4",
+     "bytes": 563817,
+     "mime": "video/mp4",
+     "width": 900,
+     "height": 900
+    },
+    "mp4_512": {
+     "name": "drill-chip-512.mp4",
+     "bytes": 308873,
+     "mime": "video/mp4",
+     "width": 512,
+     "height": 512
+    },
+    "webp_512": {
+     "name": "drill-chip-320.webp",
+     "bytes": 863708,
+     "mime": "image/webp",
+     "width": 320,
+     "height": 320
+    },
+    "gif": {
+     "name": "drill-chip.gif",
+     "bytes": 687373,
+     "mime": "image/gif",
+     "width": 280,
+     "height": 280
+    }
+   },
+   "bytes": 2423771
   }
  }
 }
