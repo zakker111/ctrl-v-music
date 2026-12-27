@@ -1,7 +1,7 @@
 {
  "format": "slave-art-anim-1",
  "version": 2,
- "updated": "2026-12-27T08:41:21+02:00",
+ "updated": "2026-12-27T08:59:10+02:00",
  "loop_s": 8.0,
  "fps": 15,
  "frames": 120,
@@ -3398,6 +3398,111 @@
     }
    },
    "bytes": 2469195
+  },
+  "comet-sauna-20261227-085910-1227": {
+   "slug": "comet-sauna-20261227-085910-1227",
+   "title": "COMET SAUNA",
+   "kind": "art",
+   "style": "sauna",
+   "scene": "comet sauna riding through deep space",
+   "scene_key": "comet_sauna",
+   "face": "laugh",
+   "cast": [
+    "husky",
+    "owl",
+    "puppies",
+    "cat"
+   ],
+   "funny": "ZERO G, FULL STEAM",
+   "source": "comet-sauna-20261227-085910-1227.png",
+   "source_width": 512,
+   "source_sha16": "878f0df618d63342",
+   "source_size": 21608,
+   "engine": 2,
+   "recipe": 2,
+   "render_rev": 3,
+   "recipe_name": "scene2:comet_sauna",
+   "loop_s": 8.0,
+   "fps": 15,
+   "frames": 120,
+   "made_at": "2026-12-27T08:59:10+02:00",
+   "seamless": true,
+   "frame0_equals_end": true,
+   "seam_to_step_ratio": 0.656,
+   "seam": {
+    "frames": 120,
+    "frame0_equals_end": true,
+    "seam_diff": 2.8092,
+    "step_diff": 4.2813,
+    "seam_to_step_ratio": 0.656,
+    "seamless": true
+   },
+   "text_count": 9,
+   "texts_loop": true,
+   "sun_moon": "moon",
+   "effects": [
+    "seamless loop",
+    "text pop, bob and fade loop",
+    "moon face blink",
+    "moon glow breathing",
+    "moon slow bob",
+    "moon craters drift",
+    "moon colour breathes",
+    "character bob and breathe",
+    "bottles and cans wobble",
+    "sign text loop",
+    "bubbles pop bob and fade in a loop",
+    "funny line text loop",
+    "nebula drift parallax",
+    "drifting ice chunks",
+    "far dust parallax",
+    "spiral galaxy glints",
+    "planet ring glints",
+    "comet tail particles",
+    "lightning strikes",
+    "zero-g floating sauna gear",
+    "glowing hot spring pool",
+    "rising pool bubbles",
+    "chimney smoke",
+    "pool steam",
+    "space motes",
+    "twinkling stars",
+    "shooting star",
+    "notes drift",
+    "scanline sweep",
+    "vignette"
+   ],
+   "files": {
+    "mp4_900": {
+     "name": "comet-sauna-20261227-085910-1227-900.mp4",
+     "bytes": 644058,
+     "mime": "video/mp4",
+     "width": 900,
+     "height": 900
+    },
+    "mp4_512": {
+     "name": "comet-sauna-20261227-085910-1227-512.mp4",
+     "bytes": 380566,
+     "mime": "video/mp4",
+     "width": 512,
+     "height": 512
+    },
+    "webp_512": {
+     "name": "comet-sauna-20261227-085910-1227-320.webp",
+     "bytes": 973110,
+     "mime": "image/webp",
+     "width": 320,
+     "height": 320
+    },
+    "gif": {
+     "name": "comet-sauna-20261227-085910-1227.gif",
+     "bytes": 770393,
+     "mime": "image/gif",
+     "width": 280,
+     "height": 280
+    }
+   },
+   "bytes": 2768127
   }
  }
 }

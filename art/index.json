@@ -1,6 +1,6 @@
 {
  "format": "slave-art-gallery-1",
- "updated": "2026-12-27T08:41:21",
+ "updated": "2026-12-27T08:59:10",
  "arts": [
   {
    "title": "NIGHT SAUNA",
@@ -2226,6 +2226,71 @@
    "drinking": 3,
    "caption": "PENTIUM PUNK",
    "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/pentium-punk.png"
+  },
+  {
+   "title": "COMET SAUNA",
+   "prompt": "comet sauna, wild out of this world space sauna cabin riding a comet, ringed planet with a face, glowing cosmic hot spring pool, floating bucket ladle log and beer cans in zero gravity, lightning in space storm clouds, husky owl dog pack cat, funny line \"ZERO G, FULL STEAM\"",
+   "date": "2026-12-27",
+   "created": "2026-12-27T08:59:10",
+   "seed": 271227,
+   "description": "Night Sauna Radio-style pixel art for Comet Sauna: comet sauna riding through deep space scene; with white husky, brown owl, little dog pack, grey cat; wasted drinking mood; a big moon with a face; funny line \"ZERO G, FULL STEAM\".",
+   "kind": "art",
+   "source": "master",
+   "auto": false,
+   "file": "comet-sauna-20261227-085910-1227.png",
+   "width": 512,
+   "height": 512,
+   "style": "sauna",
+   "style_score": 0.7794,
+   "bubble_check": {
+    "ok": true,
+    "count": 29,
+    "issues": []
+   },
+   "bubble_owner_check": {
+    "ok": true,
+    "count": 4,
+    "issues": [],
+    "owners": [
+     "husky",
+     "puppies",
+     "owl",
+     "cat"
+    ]
+   },
+   "bubbles": [
+    {
+     "text": "ZERO-G!",
+     "owner": "husky"
+    },
+    {
+     "text": "WHEE!",
+     "owner": "puppies"
+    },
+    {
+     "text": "HOOT!",
+     "owner": "owl"
+    },
+    {
+     "text": "MEOW!",
+     "owner": "cat"
+    }
+   ],
+   "scene": "comet sauna riding through deep space",
+   "scene_key": "comet_sauna",
+   "cast": [
+    "husky",
+    "owl",
+    "puppies",
+    "cat"
+   ],
+   "funny": "ZERO G, FULL STEAM",
+   "recipe": "scene2:comet_sauna",
+   "mood": "cat",
+   "face": "laugh",
+   "drinking": 3,
+   "caption": "ZERO G, FULL STEAM",
+   "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/comet-sauna-20261227-085910-1227.png"
   }
  ]
 }
