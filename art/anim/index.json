@@ -1,7 +1,7 @@
 {
  "format": "slave-art-anim-1",
  "version": 2,
- "updated": "2026-12-27T02:28:42+02:00",
+ "updated": "2026-12-27T02:47:38+02:00",
  "loop_s": 8.0,
  "fps": 15,
  "frames": 120,
@@ -3023,6 +3023,98 @@
     }
    },
    "bytes": 2423771
+  },
+  "jalka-kylby": {
+   "slug": "jalka-kylby",
+   "title": "JALKA KYLBY",
+   "kind": "cover",
+   "style": "sauna",
+   "scene": "owl leg bath in the sauna with a puking moon",
+   "scene_key": "jalka_kylpy",
+   "face": "happy",
+   "cast": [
+    "owl",
+    "cat"
+   ],
+   "funny": "LEGS IN, BEER UP",
+   "source": "jalka-kylby.png",
+   "source_width": 512,
+   "source_sha16": "7af7e11c1cbc8012",
+   "source_size": 11787,
+   "engine": 2,
+   "recipe": 2,
+   "render_rev": 2,
+   "recipe_name": "scene2:jalka_kylpy",
+   "loop_s": 8.0,
+   "fps": 15,
+   "frames": 120,
+   "made_at": "2026-12-27T02:47:38+02:00",
+   "seamless": true,
+   "frame0_equals_end": true,
+   "seam_to_step_ratio": 0.365,
+   "seam": {
+    "frames": 120,
+    "frame0_equals_end": true,
+    "seam_diff": 0.5624,
+    "step_diff": 1.5391,
+    "seam_to_step_ratio": 0.365,
+    "seamless": true
+   },
+   "text_count": 11,
+   "texts_loop": true,
+   "sun_moon": "moon",
+   "effects": [
+    "seamless loop",
+    "text pop, bob and fade loop",
+    "moon face blink",
+    "moon glow breathing",
+    "moon slow bob",
+    "moon craters drift",
+    "moon colour breathes",
+    "character bob and breathe",
+    "bottles and cans wobble",
+    "sign text loop",
+    "bubbles pop bob and fade in a loop",
+    "funny line text loop",
+    "steam puffs from hot sauna rocks",
+    "rock embers",
+    "moon puke drip and blink",
+    "tub water ripples",
+    "warm sauna sway",
+    "scanline sweep",
+    "vignette"
+   ],
+   "files": {
+    "mp4_900": {
+     "name": "jalka-kylby-900.mp4",
+     "bytes": 355306,
+     "mime": "video/mp4",
+     "width": 900,
+     "height": 900
+    },
+    "mp4_512": {
+     "name": "jalka-kylby-512.mp4",
+     "bytes": 208835,
+     "mime": "video/mp4",
+     "width": 512,
+     "height": 512
+    },
+    "webp_512": {
+     "name": "jalka-kylby-320.webp",
+     "bytes": 518944,
+     "mime": "image/webp",
+     "width": 320,
+     "height": 320
+    },
+    "gif": {
+     "name": "jalka-kylby.gif",
+     "bytes": 534855,
+     "mime": "image/gif",
+     "width": 280,
+     "height": 280
+    }
+   },
+   "bytes": 1617940
   }
  }
 }

@@ -1,6 +1,6 @@
 {
  "format": "slave-art-gallery-1",
- "updated": "2026-12-27T02:28:42",
+ "updated": "2026-12-27T02:47:38",
  "arts": [
   {
    "title": "NIGHT SAUNA",
@@ -1024,6 +1024,34 @@
    "drinking": 1,
    "caption": "DRILL CHIP",
    "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/drill-chip.png"
+  },
+  {
+   "title": "JALKA KYLBY",
+   "prompt": "inside the sauna, owl drinking beer in a wooden leg bath bucket, grey cat napping on the lauteet benches, moon puking in the window, steam rising off the sauna rocks, funny: \"LEGS IN, BEER UP\"",
+   "date": "2026-12-27",
+   "created": "2026-12-27T02:47:38",
+   "seed": 9201,
+   "description": "Night Sauna Radio-style pixel cover art for Jalka Kylby: owl leg bath in the sauna with a puking moon scene; with brown owl, grey cat; calm drinking mood; a big moon with a face; funny line \"LEGS IN, BEER UP\".",
+   "kind": "cover",
+   "source": "master",
+   "auto": false,
+   "file": "jalka-kylby.png",
+   "width": 512,
+   "height": 512,
+   "style": "sauna",
+   "scene": "owl leg bath in the sauna with a puking moon",
+   "scene_key": "jalka_kylpy",
+   "cast": [
+    "owl",
+    "cat"
+   ],
+   "funny": "LEGS IN, BEER UP",
+   "recipe": "scene2:jalka_kylpy",
+   "mood": "calm",
+   "face": "happy",
+   "drinking": 1,
+   "caption": "JALKA KYLBY",
+   "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/jalka-kylby.png"
   }
  ]
 }
