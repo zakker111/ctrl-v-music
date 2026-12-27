@@ -1,6 +1,6 @@
 {
  "format": "slave-art-gallery-1",
- "updated": "2026-12-27T02:47:38",
+ "updated": "2026-12-27T03:25:59",
  "arts": [
   {
    "title": "NIGHT SAUNA",
@@ -1052,6 +1052,35 @@
    "drinking": 1,
    "caption": "JALKA KYLBY",
    "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/jalka-kylby.png"
+  },
+  {
+   "title": "PIXEL PARADISE",
+   "prompt": "pixel paradise dance floor at night, owl DJ scratching two turntables in the DJ booth with pink headphones, white husky and grey cat and the dog pack dancing with paws up, giant speaker stacks, disco ball, laser beams, pixel checkered dance floor, neon sign, moon with sunglasses, confetti, sauna cabin",
+   "date": "2026-12-27",
+   "created": "2026-12-27T03:25:59",
+   "seed": 424242,
+   "description": "Night Sauna Radio-style pixel cover art for Pixel Paradise: pixel dance floor under the disco moon scene; with white husky, brown owl, little dog pack; tipsy drinking mood; a big moon with a face; funny line \"ROCK THE SAUNA HOUSE\".",
+   "kind": "cover",
+   "source": "master",
+   "auto": false,
+   "file": "pixel-paradise.png",
+   "width": 512,
+   "height": 512,
+   "style": "sauna",
+   "scene": "pixel dance floor under the disco moon",
+   "scene_key": "pixel_paradise",
+   "cast": [
+    "husky",
+    "owl",
+    "puppies"
+   ],
+   "funny": "ROCK THE SAUNA HOUSE",
+   "recipe": "scene2:pixel_paradise",
+   "mood": "happy",
+   "face": "happy",
+   "drinking": 2,
+   "caption": "PIXEL PARADISE",
+   "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/pixel-paradise.png"
   }
  ]
 }
