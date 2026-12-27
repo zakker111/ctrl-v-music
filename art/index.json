@@ -1,6 +1,6 @@
 {
  "format": "slave-art-gallery-1",
- "updated": "2026-12-27T04:04:21+02:00",
+ "updated": "2026-12-27T05:09:04",
  "arts": [
   {
    "title": "NIGHT SAUNA",
@@ -1014,6 +1014,34 @@
    "caption": "PIXEL PARADISE",
    "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/pixel-paradise.png",
    "audit": "cleaned 2026-12-27"
+  },
+  {
+   "title": "SPACE SHOOTER",
+   "prompt": "cover art for Space Shooter: night sauna cabin on a frozen lake, bright green aurora and shooting stars shaped like tiny rockets over the snowy roof, steam from the chimney, white husky and little dog pack on the cabin steps with cold beers, a big smiling moon, funny line \"SHOOT THE STARS, SIP THE BEER\", sauna cabin, snow, cozy glow",
+   "date": "2026-12-27",
+   "created": "2026-12-27T05:09:04",
+   "seed": 270514,
+   "description": "Night Sauna Radio-style pixel cover art for Space Shooter: aurora sky scene; with white husky, little dog pack; calm drinking mood; a big moon with a face; funny line \"SHOOT THE STARS, SIP THE BEER\".",
+   "kind": "cover",
+   "source": "master",
+   "auto": false,
+   "file": "space-shooter.png",
+   "width": 512,
+   "height": 512,
+   "style": "sauna",
+   "scene": "aurora sky",
+   "scene_key": "aurora_sky",
+   "cast": [
+    "husky",
+    "puppies"
+   ],
+   "funny": "SHOOT THE STARS, SIP THE BEER",
+   "recipe": "scene2:aurora_sky",
+   "mood": "calm",
+   "face": "smug",
+   "drinking": 1,
+   "caption": "SPACE SHOOTER",
+   "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/space-shooter.png"
   }
  ]
 }
