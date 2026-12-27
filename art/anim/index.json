@@ -1,7 +1,7 @@
 {
  "format": "slave-art-anim-1",
  "version": 2,
- "updated": "2026-12-27T02:22:10+02:00",
+ "updated": "2026-12-27T02:22:34+02:00",
  "loop_s": 8.0,
  "fps": 15,
  "frames": 120,
@@ -2288,6 +2288,98 @@
     }
    },
    "bytes": 1815318
+  },
+  "dungeon-dark": {
+   "slug": "dungeon-dark",
+   "title": "DUNGEON DARK",
+   "kind": "cover",
+   "style": "sauna",
+   "scene": "snow fight",
+   "scene_key": "snow_fight",
+   "face": "laugh",
+   "cast": [
+    "owl",
+    "puppies"
+   ],
+   "funny": "LOOT THE FRIDGE",
+   "source": "dungeon-dark.png",
+   "source_width": 512,
+   "source_sha16": "c79a3a28c001ad30",
+   "source_size": 14037,
+   "engine": 2,
+   "recipe": 2,
+   "render_rev": 2,
+   "recipe_name": "scene2:snow_fight",
+   "loop_s": 8.0,
+   "fps": 15,
+   "frames": 120,
+   "made_at": "2026-12-27T02:22:34+02:00",
+   "seamless": true,
+   "frame0_equals_end": true,
+   "seam_to_step_ratio": 0.337,
+   "seam": {
+    "frames": 120,
+    "frame0_equals_end": true,
+    "seam_diff": 0.8136,
+    "step_diff": 2.4179,
+    "seam_to_step_ratio": 0.337,
+    "seamless": true
+   },
+   "text_count": 9,
+   "texts_loop": true,
+   "sun_moon": "sun",
+   "effects": [
+    "seamless loop",
+    "text pop, bob and fade loop",
+    "sun face blink",
+    "sun glow breathing",
+    "sun slow bob",
+    "sun rays turn",
+    "sun colour breathes",
+    "character bob and breathe",
+    "bottles and cans wobble",
+    "sign text loop",
+    "bubbles pop bob and fade in a loop",
+    "funny line text loop",
+    "flying snowballs",
+    "falling snow",
+    "snow splats",
+    "sparkles",
+    "fast snow sway",
+    "scanline sweep",
+    "vignette"
+   ],
+   "files": {
+    "mp4_900": {
+     "name": "dungeon-dark-900.mp4",
+     "bytes": 501496,
+     "mime": "video/mp4",
+     "width": 900,
+     "height": 900
+    },
+    "mp4_512": {
+     "name": "dungeon-dark-512.mp4",
+     "bytes": 280410,
+     "mime": "video/mp4",
+     "width": 512,
+     "height": 512
+    },
+    "webp_512": {
+     "name": "dungeon-dark-320.webp",
+     "bytes": 726170,
+     "mime": "image/webp",
+     "width": 320,
+     "height": 320
+    },
+    "gif": {
+     "name": "dungeon-dark.gif",
+     "bytes": 671504,
+     "mime": "image/gif",
+     "width": 280,
+     "height": 280
+    }
+   },
+   "bytes": 2179580
   }
  }
 }
