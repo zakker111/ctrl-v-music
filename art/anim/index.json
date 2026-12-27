@@ -1,7 +1,7 @@
 {
  "format": "slave-art-anim-1",
  "version": 2,
- "updated": "2026-12-27T02:25:44+02:00",
+ "updated": "2026-12-27T02:26:12+02:00",
  "loop_s": 8.0,
  "fps": 15,
  "frames": 120,
@@ -2655,6 +2655,97 @@
     }
    },
    "bytes": 1808823
+  },
+  "western-chip": {
+   "slug": "western-chip",
+   "title": "WESTERN CHIP",
+   "kind": "cover",
+   "style": "sauna",
+   "scene": "bus stop in snow",
+   "scene_key": "bus_stop_snow",
+   "face": "laugh",
+   "cast": [
+    "husky",
+    "owl"
+   ],
+   "funny": "SADDLE UP, SIP UP",
+   "source": "western-chip.png",
+   "source_width": 512,
+   "source_sha16": "9ae88ce3cf47d0b5",
+   "source_size": 14007,
+   "engine": 2,
+   "recipe": 2,
+   "render_rev": 2,
+   "recipe_name": "scene2:bus_stop_snow",
+   "loop_s": 8.0,
+   "fps": 15,
+   "frames": 120,
+   "made_at": "2026-12-27T02:26:12+02:00",
+   "seamless": true,
+   "frame0_equals_end": true,
+   "seam_to_step_ratio": 0.405,
+   "seam": {
+    "frames": 120,
+    "frame0_equals_end": true,
+    "seam_diff": 1.1876,
+    "step_diff": 2.9333,
+    "seam_to_step_ratio": 0.405,
+    "seamless": true
+   },
+   "text_count": 10,
+   "texts_loop": true,
+   "sun_moon": "sun",
+   "effects": [
+    "seamless loop",
+    "text pop, bob and fade loop",
+    "sun face blink",
+    "sun glow breathing",
+    "sun slow bob",
+    "sun rays turn",
+    "sun colour breathes",
+    "character bob and breathe",
+    "bottles and cans wobble",
+    "sign text loop",
+    "bubbles pop bob and fade in a loop",
+    "funny line text loop",
+    "falling snow",
+    "lamp glow breathing",
+    "sparkles",
+    "cold wind sway",
+    "scanline sweep",
+    "vignette"
+   ],
+   "files": {
+    "mp4_900": {
+     "name": "western-chip-900.mp4",
+     "bytes": 502024,
+     "mime": "video/mp4",
+     "width": 900,
+     "height": 900
+    },
+    "mp4_512": {
+     "name": "western-chip-512.mp4",
+     "bytes": 281558,
+     "mime": "video/mp4",
+     "width": 512,
+     "height": 512
+    },
+    "webp_512": {
+     "name": "western-chip-320.webp",
+     "bytes": 747120,
+     "mime": "image/webp",
+     "width": 320,
+     "height": 320
+    },
+    "gif": {
+     "name": "western-chip.gif",
+     "bytes": 594140,
+     "mime": "image/gif",
+     "width": 280,
+     "height": 280
+    }
+   },
+   "bytes": 2124842
   }
  }
 }
