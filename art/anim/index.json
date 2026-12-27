@@ -1,7 +1,7 @@
 {
  "format": "slave-art-anim-1",
  "version": 2,
- "updated": "2026-12-27T08:41:16+02:00",
+ "updated": "2026-12-27T08:41:21+02:00",
  "loop_s": 8.0,
  "fps": 15,
  "frames": 120,
@@ -3302,6 +3302,102 @@
     }
    },
    "bytes": 2519381
+  },
+  "pentium-punk": {
+   "slug": "pentium-punk",
+   "title": "PENTIUM PUNK",
+   "kind": "cover",
+   "style": "sauna",
+   "scene": "DOS punk PC stage under the red doom moon",
+   "scene_key": "doom_punk",
+   "face": "wink",
+   "cast": [
+    "husky",
+    "owl",
+    "puppies",
+    "cat"
+   ],
+   "funny": "C: RUN PUNK.BAT",
+   "source": "pentium-punk.png",
+   "source_width": 512,
+   "source_sha16": "4cb6a78a832b47c5",
+   "source_size": 19135,
+   "engine": 2,
+   "recipe": 2,
+   "render_rev": 3,
+   "recipe_name": "scene2:doom_punk",
+   "loop_s": 8.0,
+   "fps": 15,
+   "frames": 120,
+   "made_at": "2026-12-27T08:41:21+02:00",
+   "seamless": true,
+   "frame0_equals_end": true,
+   "seam_to_step_ratio": 0.433,
+   "seam": {
+    "frames": 120,
+    "frame0_equals_end": true,
+    "seam_diff": 1.2868,
+    "step_diff": 2.9743,
+    "seam_to_step_ratio": 0.433,
+    "seamless": true
+   },
+   "text_count": 9,
+   "texts_loop": true,
+   "sun_moon": "moon",
+   "effects": [
+    "seamless loop",
+    "text pop, bob and fade loop",
+    "moon face blink",
+    "moon glow breathing",
+    "moon slow bob",
+    "moon craters drift",
+    "moon colour breathes",
+    "character bob and breathe",
+    "bottles and cans wobble",
+    "sign text loop",
+    "bubbles pop bob and fade in a loop",
+    "funny line text loop",
+    "CRT screen glow and scan sweep",
+    "PC speaker sound waves",
+    "falling snow",
+    "twinkling stars",
+    "chimney smoke",
+    "notes drift",
+    "punk pogo sway",
+    "scanline sweep",
+    "vignette"
+   ],
+   "files": {
+    "mp4_900": {
+     "name": "pentium-punk-900.mp4",
+     "bytes": 557271,
+     "mime": "video/mp4",
+     "width": 900,
+     "height": 900
+    },
+    "mp4_512": {
+     "name": "pentium-punk-512.mp4",
+     "bytes": 325785,
+     "mime": "video/mp4",
+     "width": 512,
+     "height": 512
+    },
+    "webp_512": {
+     "name": "pentium-punk-320.webp",
+     "bytes": 877904,
+     "mime": "image/webp",
+     "width": 320,
+     "height": 320
+    },
+    "gif": {
+     "name": "pentium-punk.gif",
+     "bytes": 708235,
+     "mime": "image/gif",
+     "width": 280,
+     "height": 280
+    }
+   },
+   "bytes": 2469195
   }
  }
 }
