@@ -1,7 +1,7 @@
 {
  "format": "slave-art-anim-1",
  "version": 2,
- "updated": "2026-12-27T02:21:47+02:00",
+ "updated": "2026-12-27T02:22:10+02:00",
  "loop_s": 8.0,
  "fps": 15,
  "frames": 120,
@@ -2196,6 +2196,98 @@
     }
    },
    "bytes": 2050977
+  },
+  "dub-chip": {
+   "slug": "dub-chip",
+   "title": "DUB CHIP",
+   "kind": "cover",
+   "style": "sauna",
+   "scene": "cat on the roof",
+   "scene_key": "cat_roof",
+   "face": "laugh",
+   "cast": [
+    "owl",
+    "cat"
+   ],
+   "funny": "DUB IN THE TUB",
+   "source": "dub-chip.png",
+   "source_width": 512,
+   "source_sha16": "5c4a234c75ca098e",
+   "source_size": 14541,
+   "engine": 2,
+   "recipe": 2,
+   "render_rev": 2,
+   "recipe_name": "scene2:cat_roof",
+   "loop_s": 8.0,
+   "fps": 15,
+   "frames": 120,
+   "made_at": "2026-12-27T02:22:10+02:00",
+   "seamless": true,
+   "frame0_equals_end": true,
+   "seam_to_step_ratio": 0.796,
+   "seam": {
+    "frames": 120,
+    "frame0_equals_end": true,
+    "seam_diff": 1.0865,
+    "step_diff": 1.3645,
+    "seam_to_step_ratio": 0.796,
+    "seamless": true
+   },
+   "text_count": 9,
+   "texts_loop": true,
+   "sun_moon": "moon",
+   "effects": [
+    "seamless loop",
+    "text pop, bob and fade loop",
+    "moon face blink",
+    "moon glow breathing",
+    "moon slow bob",
+    "moon craters drift",
+    "moon colour breathes",
+    "character bob and breathe",
+    "bottles and cans wobble",
+    "sign text loop",
+    "bubbles pop bob and fade in a loop",
+    "funny line text loop",
+    "chimney smoke",
+    "lantern glow",
+    "cat and owl bob",
+    "sparkles",
+    "roof sway",
+    "scanline sweep",
+    "vignette"
+   ],
+   "files": {
+    "mp4_900": {
+     "name": "dub-chip-900.mp4",
+     "bytes": 405509,
+     "mime": "video/mp4",
+     "width": 900,
+     "height": 900
+    },
+    "mp4_512": {
+     "name": "dub-chip-512.mp4",
+     "bytes": 227402,
+     "mime": "video/mp4",
+     "width": 512,
+     "height": 512
+    },
+    "webp_512": {
+     "name": "dub-chip-320.webp",
+     "bytes": 561792,
+     "mime": "image/webp",
+     "width": 320,
+     "height": 320
+    },
+    "gif": {
+     "name": "dub-chip.gif",
+     "bytes": 620615,
+     "mime": "image/gif",
+     "width": 280,
+     "height": 280
+    }
+   },
+   "bytes": 1815318
   }
  }
 }
