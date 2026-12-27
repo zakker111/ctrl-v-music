@@ -1,7 +1,7 @@
 {
  "format": "slave-art-anim-1",
  "version": 2,
- "updated": "2026-12-27T04:07:06+02:00",
+ "updated": "2026-12-27T04:13:22+02:00",
  "loop_s": 8.0,
  "fps": 15,
  "frames": 120,
@@ -30,7 +30,7 @@
    "loop_s": 8.0,
    "fps": 15,
    "frames": 120,
-   "made_at": "2026-12-27T04:05:02+02:00",
+   "made_at": "2026-12-27T04:10:54+02:00",
    "seamless": true,
    "frame0_equals_end": true,
    "seam_to_step_ratio": 0.086,
@@ -72,34 +72,34 @@
    "files": {
     "mp4_900": {
      "name": "night-sauna-20261226-172554-0101-900.mp4",
-     "bytes": 459525,
+     "bytes": 461318,
      "mime": "video/mp4",
      "width": 900,
      "height": 900
     },
     "mp4_512": {
      "name": "night-sauna-20261226-172554-0101-512.mp4",
-     "bytes": 261329,
+     "bytes": 261141,
      "mime": "video/mp4",
      "width": 512,
      "height": 512
     },
     "webp_512": {
      "name": "night-sauna-20261226-172554-0101-320.webp",
-     "bytes": 714624,
+     "bytes": 713480,
      "mime": "image/webp",
      "width": 320,
      "height": 320
     },
     "gif": {
      "name": "night-sauna-20261226-172554-0101.gif",
-     "bytes": 713133,
+     "bytes": 720846,
      "mime": "image/gif",
      "width": 280,
      "height": 280
     }
    },
-   "bytes": 2148611
+   "bytes": 2156785
   },
   "drunk-pack-party-20261226-172554-0303": {
    "slug": "drunk-pack-party-20261226-172554-0303",
@@ -125,7 +125,7 @@
    "loop_s": 8.0,
    "fps": 15,
    "frames": 120,
-   "made_at": "2026-12-27T04:05:02+02:00",
+   "made_at": "2026-12-27T04:10:54+02:00",
    "seamless": true,
    "frame0_equals_end": true,
    "seam_to_step_ratio": 0.726,
@@ -164,34 +164,34 @@
    "files": {
     "mp4_900": {
      "name": "drunk-pack-party-20261226-172554-0303-900.mp4",
-     "bytes": 526821,
+     "bytes": 526013,
      "mime": "video/mp4",
      "width": 900,
      "height": 900
     },
     "mp4_512": {
      "name": "drunk-pack-party-20261226-172554-0303-512.mp4",
-     "bytes": 299521,
+     "bytes": 298999,
      "mime": "video/mp4",
      "width": 512,
      "height": 512
     },
     "webp_512": {
      "name": "drunk-pack-party-20261226-172554-0303-320.webp",
-     "bytes": 801410,
+     "bytes": 797220,
      "mime": "image/webp",
      "width": 320,
      "height": 320
     },
     "gif": {
      "name": "drunk-pack-party-20261226-172554-0303.gif",
-     "bytes": 705637,
+     "bytes": 702428,
      "mime": "image/gif",
      "width": 280,
      "height": 280
     }
    },
-   "bytes": 2333389
+   "bytes": 2324660
   },
   "cat-astrophe-20261226-172555-0404": {
    "slug": "cat-astrophe-20261226-172555-0404",
@@ -218,7 +218,7 @@
    "loop_s": 8.0,
    "fps": 15,
    "frames": 120,
-   "made_at": "2026-12-27T04:05:02+02:00",
+   "made_at": "2026-12-27T04:10:54+02:00",
    "seamless": true,
    "frame0_equals_end": true,
    "seam_to_step_ratio": 0.11,
@@ -257,34 +257,34 @@
    "files": {
     "mp4_900": {
      "name": "cat-astrophe-20261226-172555-0404-900.mp4",
-     "bytes": 433601,
+     "bytes": 433415,
      "mime": "video/mp4",
      "width": 900,
      "height": 900
     },
     "mp4_512": {
      "name": "cat-astrophe-20261226-172555-0404-512.mp4",
-     "bytes": 243423,
+     "bytes": 243828,
      "mime": "video/mp4",
      "width": 512,
      "height": 512
     },
     "webp_512": {
      "name": "cat-astrophe-20261226-172555-0404-320.webp",
-     "bytes": 597926,
+     "bytes": 596912,
      "mime": "image/webp",
      "width": 320,
      "height": 320
     },
     "gif": {
      "name": "cat-astrophe-20261226-172555-0404.gif",
-     "bytes": 652302,
+     "bytes": 666484,
      "mime": "image/gif",
      "width": 280,
      "height": 280
     }
    },
-   "bytes": 1927252
+   "bytes": 1940639
   },
   "keep-5-best-20261226-173042-3646": {
    "slug": "keep-5-best-20261226-173042-3646",
@@ -311,7 +311,7 @@
    "loop_s": 8.0,
    "fps": 15,
    "frames": 120,
-   "made_at": "2026-12-27T04:05:02+02:00",
+   "made_at": "2026-12-27T04:10:54+02:00",
    "seamless": true,
    "frame0_equals_end": true,
    "seam_to_step_ratio": 0.36,
@@ -350,34 +350,34 @@
    "files": {
     "mp4_900": {
      "name": "keep-5-best-20261226-173042-3646-900.mp4",
-     "bytes": 631267,
+     "bytes": 630273,
      "mime": "video/mp4",
      "width": 900,
      "height": 900
     },
     "mp4_512": {
      "name": "keep-5-best-20261226-173042-3646-512.mp4",
-     "bytes": 366382,
+     "bytes": 366002,
      "mime": "video/mp4",
      "width": 512,
      "height": 512
     },
     "webp_512": {
      "name": "keep-5-best-20261226-173042-3646-320.webp",
-     "bytes": 981808,
+     "bytes": 980666,
      "mime": "image/webp",
      "width": 320,
      "height": 320
     },
     "gif": {
      "name": "keep-5-best-20261226-173042-3646.gif",
-     "bytes": 730060,
+     "bytes": 732031,
      "mime": "image/gif",
      "width": 280,
      "height": 280
     }
    },
-   "bytes": 2709517
+   "bytes": 2708972
   },
   "funk-chip": {
    "slug": "funk-chip",
@@ -403,7 +403,7 @@
    "loop_s": 8.0,
    "fps": 15,
    "frames": 120,
-   "made_at": "2026-12-27T04:05:02+02:00",
+   "made_at": "2026-12-27T04:10:54+02:00",
    "seamless": true,
    "frame0_equals_end": true,
    "seam_to_step_ratio": 0.801,
@@ -442,34 +442,34 @@
    "files": {
     "mp4_900": {
      "name": "funk-chip-900.mp4",
-     "bytes": 338962,
+     "bytes": 333463,
      "mime": "video/mp4",
      "width": 900,
      "height": 900
     },
     "mp4_512": {
      "name": "funk-chip-512.mp4",
-     "bytes": 197882,
+     "bytes": 197779,
      "mime": "video/mp4",
      "width": 512,
      "height": 512
     },
     "webp_512": {
      "name": "funk-chip-320.webp",
-     "bytes": 465306,
+     "bytes": 464798,
      "mime": "image/webp",
      "width": 320,
      "height": 320
     },
     "gif": {
      "name": "funk-chip.gif",
-     "bytes": 582409,
+     "bytes": 584959,
      "mime": "image/gif",
      "width": 280,
      "height": 280
     }
    },
-   "bytes": 1584559
+   "bytes": 1580999
   },
   "metal-chip": {
    "slug": "metal-chip",
@@ -495,7 +495,7 @@
    "loop_s": 8.0,
    "fps": 15,
    "frames": 120,
-   "made_at": "2026-12-27T04:05:18+02:00",
+   "made_at": "2026-12-27T04:11:20+02:00",
    "seamless": true,
    "frame0_equals_end": true,
    "seam_to_step_ratio": 0.243,
@@ -533,34 +533,34 @@
    "files": {
     "mp4_900": {
      "name": "metal-chip-900.mp4",
-     "bytes": 324721,
+     "bytes": 324165,
      "mime": "video/mp4",
      "width": 900,
      "height": 900
     },
     "mp4_512": {
      "name": "metal-chip-512.mp4",
-     "bytes": 187708,
+     "bytes": 186713,
      "mime": "video/mp4",
      "width": 512,
      "height": 512
     },
     "webp_512": {
      "name": "metal-chip-320.webp",
-     "bytes": 465492,
+     "bytes": 464576,
      "mime": "image/webp",
      "width": 320,
      "height": 320
     },
     "gif": {
      "name": "metal-chip.gif",
-     "bytes": 560469,
+     "bytes": 559005,
      "mime": "image/gif",
      "width": 280,
      "height": 280
     }
    },
-   "bytes": 1538390
+   "bytes": 1534459
   },
   "reggae-chip": {
    "slug": "reggae-chip",
@@ -587,7 +587,7 @@
    "loop_s": 8.0,
    "fps": 15,
    "frames": 120,
-   "made_at": "2026-12-27T04:05:19+02:00",
+   "made_at": "2026-12-27T04:11:19+02:00",
    "seamless": true,
    "frame0_equals_end": true,
    "seam_to_step_ratio": 0.311,
@@ -626,34 +626,34 @@
    "files": {
     "mp4_900": {
      "name": "reggae-chip-900.mp4",
-     "bytes": 420710,
+     "bytes": 421339,
      "mime": "video/mp4",
      "width": 900,
      "height": 900
     },
     "mp4_512": {
      "name": "reggae-chip-512.mp4",
-     "bytes": 242981,
+     "bytes": 242688,
      "mime": "video/mp4",
      "width": 512,
      "height": 512
     },
     "webp_512": {
      "name": "reggae-chip-320.webp",
-     "bytes": 570008,
+     "bytes": 568992,
      "mime": "image/webp",
      "width": 320,
      "height": 320
     },
     "gif": {
      "name": "reggae-chip.gif",
-     "bytes": 563899,
+     "bytes": 561813,
      "mime": "image/gif",
      "width": 280,
      "height": 280
     }
    },
-   "bytes": 1797598
+   "bytes": 1794832
   },
   "wasted": {
    "slug": "wasted",
@@ -679,7 +679,7 @@
    "loop_s": 8.0,
    "fps": 15,
    "frames": 120,
-   "made_at": "2026-12-27T04:05:18+02:00",
+   "made_at": "2026-12-27T04:11:17+02:00",
    "seamless": true,
    "frame0_equals_end": true,
    "seam_to_step_ratio": 0.568,
@@ -719,34 +719,34 @@
    "files": {
     "mp4_900": {
      "name": "wasted-900.mp4",
-     "bytes": 311118,
+     "bytes": 309099,
      "mime": "video/mp4",
      "width": 900,
      "height": 900
     },
     "mp4_512": {
      "name": "wasted-512.mp4",
-     "bytes": 187585,
+     "bytes": 187360,
      "mime": "video/mp4",
      "width": 512,
      "height": 512
     },
     "webp_512": {
      "name": "wasted-320.webp",
-     "bytes": 445042,
+     "bytes": 444888,
      "mime": "image/webp",
      "width": 320,
      "height": 320
     },
     "gif": {
      "name": "wasted.gif",
-     "bytes": 491135,
+     "bytes": 488311,
      "mime": "image/gif",
      "width": 280,
      "height": 280
     }
    },
-   "bytes": 1434880
+   "bytes": 1429658
   },
   "nervous-pack": {
    "slug": "nervous-pack",
@@ -771,7 +771,7 @@
    "loop_s": 8.0,
    "fps": 15,
    "frames": 120,
-   "made_at": "2026-12-27T04:05:18+02:00",
+   "made_at": "2026-12-27T04:11:18+02:00",
    "seamless": true,
    "frame0_equals_end": true,
    "seam_to_step_ratio": 0.666,
@@ -809,34 +809,34 @@
    "files": {
     "mp4_900": {
      "name": "nervous-pack-900.mp4",
-     "bytes": 453469,
+     "bytes": 451152,
      "mime": "video/mp4",
      "width": 900,
      "height": 900
     },
     "mp4_512": {
      "name": "nervous-pack-512.mp4",
-     "bytes": 247922,
+     "bytes": 247775,
      "mime": "video/mp4",
      "width": 512,
      "height": 512
     },
     "webp_512": {
      "name": "nervous-pack-320.webp",
-     "bytes": 645958,
+     "bytes": 644922,
      "mime": "image/webp",
      "width": 320,
      "height": 320
     },
     "gif": {
      "name": "nervous-pack.gif",
-     "bytes": 547520,
+     "bytes": 544053,
      "mime": "image/gif",
      "width": 280,
      "height": 280
     }
    },
-   "bytes": 1894869
+   "bytes": 1887902
   },
   "moon-canoe-20261227-011856-9001": {
    "slug": "moon-canoe-20261227-011856-9001",
@@ -863,7 +863,7 @@
    "loop_s": 8.0,
    "fps": 15,
    "frames": 120,
-   "made_at": "2026-12-27T04:05:16+02:00",
+   "made_at": "2026-12-27T04:11:14+02:00",
    "seamless": true,
    "frame0_equals_end": true,
    "seam_to_step_ratio": 0.141,
@@ -903,34 +903,34 @@
    "files": {
     "mp4_900": {
      "name": "moon-canoe-20261227-011856-9001-900.mp4",
-     "bytes": 433773,
+     "bytes": 433352,
      "mime": "video/mp4",
      "width": 900,
      "height": 900
     },
     "mp4_512": {
      "name": "moon-canoe-20261227-011856-9001-512.mp4",
-     "bytes": 233516,
+     "bytes": 233426,
      "mime": "video/mp4",
      "width": 512,
      "height": 512
     },
     "webp_512": {
      "name": "moon-canoe-20261227-011856-9001-320.webp",
-     "bytes": 614630,
+     "bytes": 613358,
      "mime": "image/webp",
      "width": 320,
      "height": 320
     },
     "gif": {
      "name": "moon-canoe-20261227-011856-9001.gif",
-     "bytes": 549792,
+     "bytes": 550700,
      "mime": "image/gif",
      "width": 280,
      "height": 280
     }
    },
-   "bytes": 1831711
+   "bytes": 1830836
   },
   "picnic-rules-20261227-011856-9002": {
    "slug": "picnic-rules-20261227-011856-9002",
@@ -957,7 +957,7 @@
    "loop_s": 8.0,
    "fps": 15,
    "frames": 120,
-   "made_at": "2026-12-27T04:05:33+02:00",
+   "made_at": "2026-12-27T04:11:42+02:00",
    "seamless": true,
    "frame0_equals_end": true,
    "seam_to_step_ratio": 0.144,
@@ -996,34 +996,34 @@
    "files": {
     "mp4_900": {
      "name": "picnic-rules-20261227-011856-9002-900.mp4",
-     "bytes": 492393,
+     "bytes": 491944,
      "mime": "video/mp4",
      "width": 900,
      "height": 900
     },
     "mp4_512": {
      "name": "picnic-rules-20261227-011856-9002-512.mp4",
-     "bytes": 273653,
+     "bytes": 271895,
      "mime": "video/mp4",
      "width": 512,
      "height": 512
     },
     "webp_512": {
      "name": "picnic-rules-20261227-011856-9002-320.webp",
-     "bytes": 682074,
+     "bytes": 677028,
      "mime": "image/webp",
      "width": 320,
      "height": 320
     },
     "gif": {
      "name": "picnic-rules-20261227-011856-9002.gif",
-     "bytes": 588973,
+     "bytes": 623978,
      "mime": "image/gif",
      "width": 280,
      "height": 280
     }
    },
-   "bytes": 2037093
+   "bytes": 2064845
   },
   "sled-fast-20261227-011856-9003": {
    "slug": "sled-fast-20261227-011856-9003",
@@ -1050,7 +1050,7 @@
    "loop_s": 8.0,
    "fps": 15,
    "frames": 120,
-   "made_at": "2026-12-27T04:05:33+02:00",
+   "made_at": "2026-12-27T04:11:40+02:00",
    "seamless": true,
    "frame0_equals_end": true,
    "seam_to_step_ratio": 0.346,
@@ -1089,34 +1089,34 @@
    "files": {
     "mp4_900": {
      "name": "sled-fast-20261227-011856-9003-900.mp4",
-     "bytes": 502127,
+     "bytes": 502259,
      "mime": "video/mp4",
      "width": 900,
      "height": 900
     },
     "mp4_512": {
      "name": "sled-fast-20261227-011856-9003-512.mp4",
-     "bytes": 293735,
+     "bytes": 293885,
      "mime": "video/mp4",
      "width": 512,
      "height": 512
     },
     "webp_512": {
      "name": "sled-fast-20261227-011856-9003-320.webp",
-     "bytes": 779718,
+     "bytes": 778400,
      "mime": "image/webp",
      "width": 320,
      "height": 320
     },
     "gif": {
      "name": "sled-fast-20261227-011856-9003.gif",
-     "bytes": 627573,
+     "bytes": 638366,
      "mime": "image/gif",
      "width": 280,
      "height": 280
     }
    },
-   "bytes": 2203153
+   "bytes": 2212910
   },
   "tub-time-20261227-011857-9004": {
    "slug": "tub-time-20261227-011857-9004",
@@ -1143,7 +1143,7 @@
    "loop_s": 8.0,
    "fps": 15,
    "frames": 120,
-   "made_at": "2026-12-27T04:05:31+02:00",
+   "made_at": "2026-12-27T04:11:38+02:00",
    "seamless": true,
    "frame0_equals_end": true,
    "seam_to_step_ratio": 0.182,
@@ -1183,34 +1183,34 @@
    "files": {
     "mp4_900": {
      "name": "tub-time-20261227-011857-9004-900.mp4",
-     "bytes": 415833,
+     "bytes": 417653,
      "mime": "video/mp4",
      "width": 900,
      "height": 900
     },
     "mp4_512": {
      "name": "tub-time-20261227-011857-9004-512.mp4",
-     "bytes": 237797,
+     "bytes": 237622,
      "mime": "video/mp4",
      "width": 512,
      "height": 512
     },
     "webp_512": {
      "name": "tub-time-20261227-011857-9004-320.webp",
-     "bytes": 622008,
+     "bytes": 621434,
      "mime": "image/webp",
      "width": 320,
      "height": 320
     },
     "gif": {
      "name": "tub-time-20261227-011857-9004.gif",
-     "bytes": 569863,
+     "bytes": 564655,
      "mime": "image/gif",
      "width": 280,
      "height": 280
     }
    },
-   "bytes": 1845501
+   "bytes": 1841364
   },
   "ice-dip-20261227-021307-9101": {
    "slug": "ice-dip-20261227-021307-9101",
@@ -1236,7 +1236,7 @@
    "loop_s": 8.0,
    "fps": 15,
    "frames": 120,
-   "made_at": "2026-12-27T04:05:33+02:00",
+   "made_at": "2026-12-27T04:11:43+02:00",
    "seamless": true,
    "frame0_equals_end": true,
    "seam_to_step_ratio": 0.134,
@@ -1272,34 +1272,34 @@
    "files": {
     "mp4_900": {
      "name": "ice-dip-20261227-021307-9101-900.mp4",
-     "bytes": 434328,
+     "bytes": 431120,
      "mime": "video/mp4",
      "width": 900,
      "height": 900
     },
     "mp4_512": {
      "name": "ice-dip-20261227-021307-9101-512.mp4",
-     "bytes": 247794,
+     "bytes": 247117,
      "mime": "video/mp4",
      "width": 512,
      "height": 512
     },
     "webp_512": {
      "name": "ice-dip-20261227-021307-9101-320.webp",
-     "bytes": 589054,
+     "bytes": 586512,
      "mime": "image/webp",
      "width": 320,
      "height": 320
     },
     "gif": {
      "name": "ice-dip-20261227-021307-9101.gif",
-     "bytes": 609616,
+     "bytes": 596633,
      "mime": "image/gif",
      "width": 280,
      "height": 280
     }
    },
-   "bytes": 1880792
+   "bytes": 1861382
   },
   "rink-night-20261227-021307-9102": {
    "slug": "rink-night-20261227-021307-9102",
@@ -1325,7 +1325,7 @@
    "loop_s": 8.0,
    "fps": 15,
    "frames": 120,
-   "made_at": "2026-12-27T04:05:31+02:00",
+   "made_at": "2026-12-27T04:11:37+02:00",
    "seamless": true,
    "frame0_equals_end": true,
    "seam_to_step_ratio": 0.68,
@@ -1361,34 +1361,34 @@
    "files": {
     "mp4_900": {
      "name": "rink-night-20261227-021307-9102-900.mp4",
-     "bytes": 422744,
+     "bytes": 424482,
      "mime": "video/mp4",
      "width": 900,
      "height": 900
     },
     "mp4_512": {
      "name": "rink-night-20261227-021307-9102-512.mp4",
-     "bytes": 245123,
+     "bytes": 244782,
      "mime": "video/mp4",
      "width": 512,
      "height": 512
     },
     "webp_512": {
      "name": "rink-night-20261227-021307-9102-320.webp",
-     "bytes": 577860,
+     "bytes": 576562,
      "mime": "image/webp",
      "width": 320,
      "height": 320
     },
     "gif": {
      "name": "rink-night-20261227-021307-9102.gif",
-     "bytes": 510806,
+     "bytes": 513487,
      "mime": "image/gif",
      "width": 280,
      "height": 280
     }
    },
-   "bytes": 1756533
+   "bytes": 1759313
   },
   "sauna-ferry-20261227-021307-9103": {
    "slug": "sauna-ferry-20261227-021307-9103",
@@ -1414,7 +1414,7 @@
    "loop_s": 8.0,
    "fps": 15,
    "frames": 120,
-   "made_at": "2026-12-27T04:05:49+02:00",
+   "made_at": "2026-12-27T04:12:09+02:00",
    "seamless": true,
    "frame0_equals_end": true,
    "seam_to_step_ratio": 0.077,
@@ -1450,34 +1450,34 @@
    "files": {
     "mp4_900": {
      "name": "sauna-ferry-20261227-021307-9103-900.mp4",
-     "bytes": 374319,
+     "bytes": 375198,
      "mime": "video/mp4",
      "width": 900,
      "height": 900
     },
     "mp4_512": {
      "name": "sauna-ferry-20261227-021307-9103-512.mp4",
-     "bytes": 204223,
+     "bytes": 204453,
      "mime": "video/mp4",
      "width": 512,
      "height": 512
     },
     "webp_512": {
      "name": "sauna-ferry-20261227-021307-9103-320.webp",
-     "bytes": 498324,
+     "bytes": 497138,
      "mime": "image/webp",
      "width": 320,
      "height": 320
     },
     "gif": {
      "name": "sauna-ferry-20261227-021307-9103.gif",
-     "bytes": 509832,
+     "bytes": 510841,
      "mime": "image/gif",
      "width": 280,
      "height": 280
     }
    },
-   "bytes": 1586698
+   "bytes": 1587630
   },
   "snow-king-20261227-021307-9104": {
    "slug": "snow-king-20261227-021307-9104",
@@ -1503,7 +1503,7 @@
    "loop_s": 8.0,
    "fps": 15,
    "frames": 120,
-   "made_at": "2026-12-27T04:05:50+02:00",
+   "made_at": "2026-12-27T04:12:07+02:00",
    "seamless": true,
    "frame0_equals_end": true,
    "seam_to_step_ratio": 0.667,
@@ -1539,34 +1539,34 @@
    "files": {
     "mp4_900": {
      "name": "snow-king-20261227-021307-9104-900.mp4",
-     "bytes": 436871,
+     "bytes": 434305,
      "mime": "video/mp4",
      "width": 900,
      "height": 900
     },
     "mp4_512": {
      "name": "snow-king-20261227-021307-9104-512.mp4",
-     "bytes": 251902,
+     "bytes": 251001,
      "mime": "video/mp4",
      "width": 512,
      "height": 512
     },
     "webp_512": {
      "name": "snow-king-20261227-021307-9104-320.webp",
-     "bytes": 581050,
+     "bytes": 579702,
      "mime": "image/webp",
      "width": 320,
      "height": 320
     },
     "gif": {
      "name": "snow-king-20261227-021307-9104.gif",
-     "bytes": 575854,
+     "bytes": 567668,
      "mime": "image/gif",
      "width": 280,
      "height": 280
     }
    },
-   "bytes": 1845677
+   "bytes": 1832676
   },
   "frozen-falls-20261227-021307-9105": {
    "slug": "frozen-falls-20261227-021307-9105",
@@ -1592,7 +1592,7 @@
    "loop_s": 8.0,
    "fps": 15,
    "frames": 120,
-   "made_at": "2026-12-27T04:05:47+02:00",
+   "made_at": "2026-12-27T04:11:59+02:00",
    "seamless": true,
    "frame0_equals_end": true,
    "seam_to_step_ratio": 0.15,
@@ -1628,34 +1628,34 @@
    "files": {
     "mp4_900": {
      "name": "frozen-falls-20261227-021307-9105-900.mp4",
-     "bytes": 390171,
+     "bytes": 388836,
      "mime": "video/mp4",
      "width": 900,
      "height": 900
     },
     "mp4_512": {
      "name": "frozen-falls-20261227-021307-9105-512.mp4",
-     "bytes": 216203,
+     "bytes": 216814,
      "mime": "video/mp4",
      "width": 512,
      "height": 512
     },
     "webp_512": {
      "name": "frozen-falls-20261227-021307-9105-320.webp",
-     "bytes": 506648,
+     "bytes": 504766,
      "mime": "image/webp",
      "width": 320,
      "height": 320
     },
     "gif": {
      "name": "frozen-falls-20261227-021307-9105.gif",
-     "bytes": 500159,
+     "bytes": 508227,
      "mime": "image/gif",
      "width": 280,
      "height": 280
     }
    },
-   "bytes": 1613181
+   "bytes": 1618643
   },
   "tent-night-20261227-021307-9106": {
    "slug": "tent-night-20261227-021307-9106",
@@ -1682,7 +1682,7 @@
    "loop_s": 8.0,
    "fps": 15,
    "frames": 120,
-   "made_at": "2026-12-27T04:05:48+02:00",
+   "made_at": "2026-12-27T04:12:06+02:00",
    "seamless": true,
    "frame0_equals_end": true,
    "seam_to_step_ratio": 0.151,
@@ -1718,34 +1718,34 @@
    "files": {
     "mp4_900": {
      "name": "tent-night-20261227-021307-9106-900.mp4",
-     "bytes": 483776,
+     "bytes": 487564,
      "mime": "video/mp4",
      "width": 900,
      "height": 900
     },
     "mp4_512": {
      "name": "tent-night-20261227-021307-9106-512.mp4",
-     "bytes": 278596,
+     "bytes": 278439,
      "mime": "video/mp4",
      "width": 512,
      "height": 512
     },
     "webp_512": {
      "name": "tent-night-20261227-021307-9106-320.webp",
-     "bytes": 651934,
+     "bytes": 650052,
      "mime": "image/webp",
      "width": 320,
      "height": 320
     },
     "gif": {
      "name": "tent-night-20261227-021307-9106.gif",
-     "bytes": 584210,
+     "bytes": 575585,
      "mime": "image/gif",
      "width": 280,
      "height": 280
     }
    },
-   "bytes": 1998516
+   "bytes": 1991640
   },
   "trail-one-20261227-021307-9107": {
    "slug": "trail-one-20261227-021307-9107",
@@ -1771,7 +1771,7 @@
    "loop_s": 8.0,
    "fps": 15,
    "frames": 120,
-   "made_at": "2026-12-27T04:05:46+02:00",
+   "made_at": "2026-12-27T04:11:59+02:00",
    "seamless": true,
    "frame0_equals_end": true,
    "seam_to_step_ratio": 0.072,
@@ -1807,34 +1807,34 @@
    "files": {
     "mp4_900": {
      "name": "trail-one-20261227-021307-9107-900.mp4",
-     "bytes": 427415,
+     "bytes": 429013,
      "mime": "video/mp4",
      "width": 900,
      "height": 900
     },
     "mp4_512": {
      "name": "trail-one-20261227-021307-9107-512.mp4",
-     "bytes": 243472,
+     "bytes": 242775,
      "mime": "video/mp4",
      "width": 512,
      "height": 512
     },
     "webp_512": {
      "name": "trail-one-20261227-021307-9107-320.webp",
-     "bytes": 541532,
+     "bytes": 539504,
      "mime": "image/webp",
      "width": 320,
      "height": 320
     },
     "gif": {
      "name": "trail-one-20261227-021307-9107.gif",
-     "bytes": 572145,
+     "bytes": 584524,
      "mime": "image/gif",
      "width": 280,
      "height": 280
     }
    },
-   "bytes": 1784564
+   "bytes": 1795816
   },
   "market-night-20261227-021307-9108": {
    "slug": "market-night-20261227-021307-9108",
@@ -1861,7 +1861,7 @@
    "loop_s": 8.0,
    "fps": 15,
    "frames": 120,
-   "made_at": "2026-12-27T04:06:04+02:00",
+   "made_at": "2026-12-27T04:12:24+02:00",
    "seamless": true,
    "frame0_equals_end": true,
    "seam_to_step_ratio": 0.181,
@@ -1897,34 +1897,34 @@
    "files": {
     "mp4_900": {
      "name": "market-night-20261227-021307-9108-900.mp4",
-     "bytes": 426660,
+     "bytes": 426415,
      "mime": "video/mp4",
      "width": 900,
      "height": 900
     },
     "mp4_512": {
      "name": "market-night-20261227-021307-9108-512.mp4",
-     "bytes": 241930,
+     "bytes": 241430,
      "mime": "video/mp4",
      "width": 512,
      "height": 512
     },
     "webp_512": {
      "name": "market-night-20261227-021307-9108-320.webp",
-     "bytes": 582858,
+     "bytes": 582094,
      "mime": "image/webp",
      "width": 320,
      "height": 320
     },
     "gif": {
      "name": "market-night-20261227-021307-9108.gif",
-     "bytes": 511857,
+     "bytes": 531068,
      "mime": "image/gif",
      "width": 280,
      "height": 280
     }
    },
-   "bytes": 1763305
+   "bytes": 1781007
   },
   "tram-three-20261227-021307-9109": {
    "slug": "tram-three-20261227-021307-9109",
@@ -1950,7 +1950,7 @@
    "loop_s": 8.0,
    "fps": 15,
    "frames": 120,
-   "made_at": "2026-12-27T04:06:04+02:00",
+   "made_at": "2026-12-27T04:12:24+02:00",
    "seamless": true,
    "frame0_equals_end": true,
    "seam_to_step_ratio": 0.121,
@@ -1986,34 +1986,34 @@
    "files": {
     "mp4_900": {
      "name": "tram-three-20261227-021307-9109-900.mp4",
-     "bytes": 368846,
+     "bytes": 367362,
      "mime": "video/mp4",
      "width": 900,
      "height": 900
     },
     "mp4_512": {
      "name": "tram-three-20261227-021307-9109-512.mp4",
-     "bytes": 214232,
+     "bytes": 213830,
      "mime": "video/mp4",
      "width": 512,
      "height": 512
     },
     "webp_512": {
      "name": "tram-three-20261227-021307-9109-320.webp",
-     "bytes": 548024,
+     "bytes": 546622,
      "mime": "image/webp",
      "width": 320,
      "height": 320
     },
     "gif": {
      "name": "tram-three-20261227-021307-9109.gif",
-     "bytes": 480699,
+     "bytes": 476738,
      "mime": "image/gif",
      "width": 280,
      "height": 280
     }
    },
-   "bytes": 1611801
+   "bytes": 1604552
   },
   "midnight-swing-20261227-021308-9110": {
    "slug": "midnight-swing-20261227-021308-9110",
@@ -2040,7 +2040,7 @@
    "loop_s": 8.0,
    "fps": 15,
    "frames": 120,
-   "made_at": "2026-12-27T04:06:01+02:00",
+   "made_at": "2026-12-27T04:12:17+02:00",
    "seamless": true,
    "frame0_equals_end": true,
    "seam_to_step_ratio": 0.174,
@@ -2076,34 +2076,34 @@
    "files": {
     "mp4_900": {
      "name": "midnight-swing-20261227-021308-9110-900.mp4",
-     "bytes": 499928,
+     "bytes": 498080,
      "mime": "video/mp4",
      "width": 900,
      "height": 900
     },
     "mp4_512": {
      "name": "midnight-swing-20261227-021308-9110-512.mp4",
-     "bytes": 266101,
+     "bytes": 265499,
      "mime": "video/mp4",
      "width": 512,
      "height": 512
     },
     "webp_512": {
      "name": "midnight-swing-20261227-021308-9110-320.webp",
-     "bytes": 666756,
+     "bytes": 659560,
      "mime": "image/webp",
      "width": 320,
      "height": 320
     },
     "gif": {
      "name": "midnight-swing-20261227-021308-9110.gif",
-     "bytes": 560009,
+     "bytes": 557396,
      "mime": "image/gif",
      "width": 280,
      "height": 280
     }
    },
-   "bytes": 1992794
+   "bytes": 1980535
   },
   "rpg-town": {
    "slug": "rpg-town",
@@ -2129,7 +2129,7 @@
    "loop_s": 8.0,
    "fps": 15,
    "frames": 120,
-   "made_at": "2026-12-27T04:06:03+02:00",
+   "made_at": "2026-12-27T04:12:23+02:00",
    "seamless": true,
    "frame0_equals_end": true,
    "seam_to_step_ratio": 0.283,
@@ -2168,34 +2168,34 @@
    "files": {
     "mp4_900": {
      "name": "rpg-town-900.mp4",
-     "bytes": 461552,
+     "bytes": 458487,
      "mime": "video/mp4",
      "width": 900,
      "height": 900
     },
     "mp4_512": {
      "name": "rpg-town-512.mp4",
-     "bytes": 250728,
+     "bytes": 249773,
      "mime": "video/mp4",
      "width": 512,
      "height": 512
     },
     "webp_512": {
      "name": "rpg-town-320.webp",
-     "bytes": 667168,
+     "bytes": 663352,
      "mime": "image/webp",
      "width": 320,
      "height": 320
     },
     "gif": {
      "name": "rpg-town.gif",
-     "bytes": 653992,
+     "bytes": 637558,
      "mime": "image/gif",
      "width": 280,
      "height": 280
     }
    },
-   "bytes": 2033440
+   "bytes": 2009170
   },
   "dub-chip": {
    "slug": "dub-chip",
@@ -2221,7 +2221,7 @@
    "loop_s": 8.0,
    "fps": 15,
    "frames": 120,
-   "made_at": "2026-12-27T04:06:00+02:00",
+   "made_at": "2026-12-27T04:12:17+02:00",
    "seamless": true,
    "frame0_equals_end": true,
    "seam_to_step_ratio": 0.796,
@@ -2260,34 +2260,34 @@
    "files": {
     "mp4_900": {
      "name": "dub-chip-900.mp4",
-     "bytes": 401338,
+     "bytes": 400888,
      "mime": "video/mp4",
      "width": 900,
      "height": 900
     },
     "mp4_512": {
      "name": "dub-chip-512.mp4",
-     "bytes": 225238,
+     "bytes": 225000,
      "mime": "video/mp4",
      "width": 512,
      "height": 512
     },
     "webp_512": {
      "name": "dub-chip-320.webp",
-     "bytes": 558386,
+     "bytes": 557162,
      "mime": "image/webp",
      "width": 320,
      "height": 320
     },
     "gif": {
      "name": "dub-chip.gif",
-     "bytes": 612865,
+     "bytes": 605056,
      "mime": "image/gif",
      "width": 280,
      "height": 280
     }
    },
-   "bytes": 1797827
+   "bytes": 1788106
   },
   "dungeon-dark": {
    "slug": "dungeon-dark",
@@ -2313,7 +2313,7 @@
    "loop_s": 8.0,
    "fps": 15,
    "frames": 120,
-   "made_at": "2026-12-27T04:06:18+02:00",
+   "made_at": "2026-12-27T04:12:39+02:00",
    "seamless": true,
    "frame0_equals_end": true,
    "seam_to_step_ratio": 0.337,
@@ -2352,34 +2352,34 @@
    "files": {
     "mp4_900": {
      "name": "dungeon-dark-900.mp4",
-     "bytes": 496574,
+     "bytes": 490487,
      "mime": "video/mp4",
      "width": 900,
      "height": 900
     },
     "mp4_512": {
      "name": "dungeon-dark-512.mp4",
-     "bytes": 275856,
+     "bytes": 275057,
      "mime": "video/mp4",
      "width": 512,
      "height": 512
     },
     "webp_512": {
      "name": "dungeon-dark-320.webp",
-     "bytes": 719914,
+     "bytes": 716494,
      "mime": "image/webp",
      "width": 320,
      "height": 320
     },
     "gif": {
      "name": "dungeon-dark.gif",
-     "bytes": 685174,
+     "bytes": 646814,
      "mime": "image/gif",
      "width": 280,
      "height": 280
     }
    },
-   "bytes": 2177518
+   "bytes": 2128852
   },
   "sea-shanty-chip": {
    "slug": "sea-shanty-chip",
@@ -2405,7 +2405,7 @@
    "loop_s": 8.0,
    "fps": 15,
    "frames": 120,
-   "made_at": "2026-12-27T04:06:18+02:00",
+   "made_at": "2026-12-27T04:12:38+02:00",
    "seamless": true,
    "frame0_equals_end": true,
    "seam_to_step_ratio": 0.185,
@@ -2443,34 +2443,34 @@
    "files": {
     "mp4_900": {
      "name": "sea-shanty-chip-900.mp4",
-     "bytes": 428522,
+     "bytes": 426768,
      "mime": "video/mp4",
      "width": 900,
      "height": 900
     },
     "mp4_512": {
      "name": "sea-shanty-chip-512.mp4",
-     "bytes": 226715,
+     "bytes": 226747,
      "mime": "video/mp4",
      "width": 512,
      "height": 512
     },
     "webp_512": {
      "name": "sea-shanty-chip-320.webp",
-     "bytes": 553952,
+     "bytes": 552792,
      "mime": "image/webp",
      "width": 320,
      "height": 320
     },
     "gif": {
      "name": "sea-shanty-chip.gif",
-     "bytes": 531846,
+     "bytes": 518195,
      "mime": "image/gif",
      "width": 280,
      "height": 280
     }
    },
-   "bytes": 1741035
+   "bytes": 1724502
   },
   "platformer-happy": {
    "slug": "platformer-happy",
@@ -2496,7 +2496,7 @@
    "loop_s": 8.0,
    "fps": 15,
    "frames": 120,
-   "made_at": "2026-12-27T04:06:17+02:00",
+   "made_at": "2026-12-27T04:12:33+02:00",
    "seamless": true,
    "frame0_equals_end": true,
    "seam_to_step_ratio": 0.271,
@@ -2535,34 +2535,34 @@
    "files": {
     "mp4_900": {
      "name": "platformer-happy-900.mp4",
-     "bytes": 333731,
+     "bytes": 329594,
      "mime": "video/mp4",
      "width": 900,
      "height": 900
     },
     "mp4_512": {
      "name": "platformer-happy-512.mp4",
-     "bytes": 194609,
+     "bytes": 193010,
      "mime": "video/mp4",
      "width": 512,
      "height": 512
     },
     "webp_512": {
      "name": "platformer-happy-320.webp",
-     "bytes": 441190,
+     "bytes": 440584,
      "mime": "image/webp",
      "width": 320,
      "height": 320
     },
     "gif": {
      "name": "platformer-happy.gif",
-     "bytes": 588509,
+     "bytes": 549928,
      "mime": "image/gif",
      "width": 280,
      "height": 280
     }
    },
-   "bytes": 1558039
+   "bytes": 1513116
   },
   "horror-chip": {
    "slug": "horror-chip",
@@ -2588,7 +2588,7 @@
    "loop_s": 8.0,
    "fps": 15,
    "frames": 120,
-   "made_at": "2026-12-27T04:06:18+02:00",
+   "made_at": "2026-12-27T04:12:40+02:00",
    "seamless": true,
    "frame0_equals_end": true,
    "seam_to_step_ratio": 0.349,
@@ -2627,34 +2627,34 @@
    "files": {
     "mp4_900": {
      "name": "horror-chip-900.mp4",
-     "bytes": 412726,
+     "bytes": 409076,
      "mime": "video/mp4",
      "width": 900,
      "height": 900
     },
     "mp4_512": {
      "name": "horror-chip-512.mp4",
-     "bytes": 235843,
+     "bytes": 235779,
      "mime": "video/mp4",
      "width": 512,
      "height": 512
     },
     "webp_512": {
      "name": "horror-chip-320.webp",
-     "bytes": 566826,
+     "bytes": 565352,
      "mime": "image/webp",
      "width": 320,
      "height": 320
     },
     "gif": {
      "name": "horror-chip.gif",
-     "bytes": 591625,
+     "bytes": 589784,
      "mime": "image/gif",
      "width": 280,
      "height": 280
     }
    },
-   "bytes": 1807020
+   "bytes": 1799991
   },
   "western-chip": {
    "slug": "western-chip",
@@ -2680,7 +2680,7 @@
    "loop_s": 8.0,
    "fps": 15,
    "frames": 120,
-   "made_at": "2026-12-27T04:06:15+02:00",
+   "made_at": "2026-12-27T04:12:33+02:00",
    "seamless": true,
    "frame0_equals_end": true,
    "seam_to_step_ratio": 0.405,
@@ -2718,34 +2718,34 @@
    "files": {
     "mp4_900": {
      "name": "western-chip-900.mp4",
-     "bytes": 493869,
+     "bytes": 496347,
      "mime": "video/mp4",
      "width": 900,
      "height": 900
     },
     "mp4_512": {
      "name": "western-chip-512.mp4",
-     "bytes": 278493,
+     "bytes": 277980,
      "mime": "video/mp4",
      "width": 512,
      "height": 512
     },
     "webp_512": {
      "name": "western-chip-320.webp",
-     "bytes": 743118,
+     "bytes": 742358,
      "mime": "image/webp",
      "width": 320,
      "height": 320
     },
     "gif": {
      "name": "western-chip.gif",
-     "bytes": 582981,
+     "bytes": 585391,
      "mime": "image/gif",
      "width": 280,
      "height": 280
     }
    },
-   "bytes": 2098461
+   "bytes": 2102076
   },
   "breakbeat-chip": {
    "slug": "breakbeat-chip",
@@ -2771,7 +2771,7 @@
    "loop_s": 8.0,
    "fps": 15,
    "frames": 120,
-   "made_at": "2026-12-27T04:06:34+02:00",
+   "made_at": "2026-12-27T04:12:55+02:00",
    "seamless": true,
    "frame0_equals_end": true,
    "seam_to_step_ratio": 0.103,
@@ -2811,34 +2811,34 @@
    "files": {
     "mp4_900": {
      "name": "breakbeat-chip-900.mp4",
-     "bytes": 300342,
+     "bytes": 295607,
      "mime": "video/mp4",
      "width": 900,
      "height": 900
     },
     "mp4_512": {
      "name": "breakbeat-chip-512.mp4",
-     "bytes": 171866,
+     "bytes": 171999,
      "mime": "video/mp4",
      "width": 512,
      "height": 512
     },
     "webp_512": {
      "name": "breakbeat-chip-320.webp",
-     "bytes": 397684,
+     "bytes": 397932,
      "mime": "image/webp",
      "width": 320,
      "height": 320
     },
     "gif": {
      "name": "breakbeat-chip.gif",
-     "bytes": 467291,
+     "bytes": 452103,
      "mime": "image/gif",
      "width": 280,
      "height": 280
     }
    },
-   "bytes": 1337183
+   "bytes": 1317641
   },
   "latin-chip": {
    "slug": "latin-chip",
@@ -2864,7 +2864,7 @@
    "loop_s": 8.0,
    "fps": 15,
    "frames": 120,
-   "made_at": "2026-12-27T04:06:34+02:00",
+   "made_at": "2026-12-27T04:12:52+02:00",
    "seamless": true,
    "frame0_equals_end": true,
    "seam_to_step_ratio": 0.245,
@@ -2903,34 +2903,34 @@
    "files": {
     "mp4_900": {
      "name": "latin-chip-900.mp4",
-     "bytes": 441566,
+     "bytes": 441363,
      "mime": "video/mp4",
      "width": 900,
      "height": 900
     },
     "mp4_512": {
      "name": "latin-chip-512.mp4",
-     "bytes": 240210,
+     "bytes": 239591,
      "mime": "video/mp4",
      "width": 512,
      "height": 512
     },
     "webp_512": {
      "name": "latin-chip-320.webp",
-     "bytes": 590488,
+     "bytes": 584734,
      "mime": "image/webp",
      "width": 320,
      "height": 320
     },
     "gif": {
      "name": "latin-chip.gif",
-     "bytes": 528942,
+     "bytes": 508341,
      "mime": "image/gif",
      "width": 280,
      "height": 280
     }
    },
-   "bytes": 1801206
+   "bytes": 1774029
   },
   "drill-chip": {
    "slug": "drill-chip",
@@ -2956,7 +2956,7 @@
    "loop_s": 8.0,
    "fps": 15,
    "frames": 120,
-   "made_at": "2026-12-27T04:06:31+02:00",
+   "made_at": "2026-12-27T04:12:47+02:00",
    "seamless": true,
    "frame0_equals_end": true,
    "seam_to_step_ratio": 0.518,
@@ -2995,34 +2995,34 @@
    "files": {
     "mp4_900": {
      "name": "drill-chip-900.mp4",
-     "bytes": 558469,
+     "bytes": 555574,
      "mime": "video/mp4",
      "width": 900,
      "height": 900
     },
     "mp4_512": {
      "name": "drill-chip-512.mp4",
-     "bytes": 306710,
+     "bytes": 306556,
      "mime": "video/mp4",
      "width": 512,
      "height": 512
     },
     "webp_512": {
      "name": "drill-chip-320.webp",
-     "bytes": 860410,
+     "bytes": 859006,
      "mime": "image/webp",
      "width": 320,
      "height": 320
     },
     "gif": {
      "name": "drill-chip.gif",
-     "bytes": 708906,
+     "bytes": 699567,
      "mime": "image/gif",
      "width": 280,
      "height": 280
     }
    },
-   "bytes": 2434495
+   "bytes": 2420703
   },
   "jalka-kylby": {
    "slug": "jalka-kylby",
@@ -3048,7 +3048,7 @@
    "loop_s": 8.0,
    "fps": 15,
    "frames": 120,
-   "made_at": "2026-12-27T04:06:33+02:00",
+   "made_at": "2026-12-27T04:12:55+02:00",
    "seamless": true,
    "frame0_equals_end": true,
    "seam_to_step_ratio": 0.375,
@@ -3087,34 +3087,34 @@
    "files": {
     "mp4_900": {
      "name": "jalka-kylby-900.mp4",
-     "bytes": 352370,
+     "bytes": 351099,
      "mime": "video/mp4",
      "width": 900,
      "height": 900
     },
     "mp4_512": {
      "name": "jalka-kylby-512.mp4",
-     "bytes": 203666,
+     "bytes": 203530,
      "mime": "video/mp4",
      "width": 512,
      "height": 512
     },
     "webp_512": {
      "name": "jalka-kylby-320.webp",
-     "bytes": 526316,
+     "bytes": 525708,
      "mime": "image/webp",
      "width": 320,
      "height": 320
     },
     "gif": {
      "name": "jalka-kylby.gif",
-     "bytes": 542420,
+     "bytes": 557759,
      "mime": "image/gif",
      "width": 280,
      "height": 280
     }
    },
-   "bytes": 1624772
+   "bytes": 1638096
   },
   "pixel-paradise": {
    "slug": "pixel-paradise",
@@ -3142,7 +3142,7 @@
    "loop_s": 8.0,
    "fps": 15,
    "frames": 120,
-   "made_at": "2026-12-27T04:06:31+02:00",
+   "made_at": "2026-12-27T04:12:49+02:00",
    "seamless": true,
    "frame0_equals_end": true,
    "seam_to_step_ratio": 0.643,
@@ -3182,34 +3182,34 @@
    "files": {
     "mp4_900": {
      "name": "pixel-paradise-900.mp4",
-     "bytes": 525079,
+     "bytes": 524431,
      "mime": "video/mp4",
      "width": 900,
      "height": 900
     },
     "mp4_512": {
      "name": "pixel-paradise-512.mp4",
-     "bytes": 319837,
+     "bytes": 319889,
      "mime": "video/mp4",
      "width": 512,
      "height": 512
     },
     "webp_512": {
      "name": "pixel-paradise-320.webp",
-     "bytes": 790106,
+     "bytes": 788760,
      "mime": "image/webp",
      "width": 320,
      "height": 320
     },
     "gif": {
      "name": "pixel-paradise.gif",
-     "bytes": 646758,
+     "bytes": 654393,
      "mime": "image/gif",
      "width": 280,
      "height": 280
     }
    },
-   "bytes": 2281780
+   "bytes": 2287473
   }
  }
 }
