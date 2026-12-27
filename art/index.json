@@ -1,104 +1,14 @@
 {
  "format": "slave-art-gallery-1",
- "updated": "2026-12-27T03:28:54",
+ "updated": "2026-12-27T04:04:21+02:00",
  "arts": [
-  {
-   "title": "NIGHT SAUNA",
-   "prompt": "a night sauna",
-   "date": "2026-12-26",
-   "created": "2026-12-26T15:11:02",
-   "seed": 2040595289,
-   "description": "Pixel-art art for Night Sauna: a night sauna with a glowing cabin, embers and rising steam, warm ember mood.",
-   "kind": "art",
-   "source": "master",
-   "auto": false,
-   "file": "night-sauna-20261226-151102-5289.png",
-   "width": 512,
-   "height": 512,
-   "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/night-sauna-20261226-151102-5289.png"
-  },
-  {
-   "title": "WESTERN CHIP WESTERN",
-   "prompt": "cover art for western chip, western chip style, dusty mood, retro pixel art",
-   "date": "2026-12-26",
-   "created": "2026-12-26T15:12:16",
-   "seed": 1316870038,
-   "description": "Pixel-art art for Western Chip Western: a friendly pixel robot with glowing eyes, warm ember mood.",
-   "kind": "art",
-   "source": "self",
-   "auto": false,
-   "file": "western-chip-western-20261226-151216-0038.png",
-   "width": 512,
-   "height": 512,
-   "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/western-chip-western-20261226-151216-0038.png"
-  },
-  {
-   "title": "KEEP MIND RETRO",
-   "prompt": "Keep in mind: a retro pixel-art image of a boy in white playing a guitar",
-   "date": "2026-12-26",
-   "created": "2026-12-26T15:13:38",
-   "seed": 805895708,
-   "description": "Pixel-art art for Keep Mind Retro: a layered pixel landscape with stars and geometric shapes, candy pop mood in white.",
-   "kind": "art",
-   "source": "self",
-   "auto": false,
-   "file": "keep-mind-retro-20261226-151338-5708.png",
-   "width": 512,
-   "height": 512,
-   "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/keep-mind-retro-20261226-151338-5708.png"
-  },
-  {
-   "title": "DUSTY WESTERN CHIP",
-   "prompt": "dusty western chip night landscape with neon lights",
-   "date": "2026-12-26",
-   "created": "2026-12-26T15:13:44",
-   "seed": 209781286,
-   "description": "Pixel-art art for Dusty Western Chip: a friendly pixel robot with glowing eyes, warm ember mood.",
-   "kind": "art",
-   "source": "self",
-   "auto": false,
-   "file": "dusty-western-chip-20261226-151344-1286.png",
-   "width": 512,
-   "height": 512,
-   "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/dusty-western-chip-20261226-151344-1286.png"
-  },
-  {
-   "title": "EXPLORE VIBRANT COLORS",
-   "prompt": "Explore the vibrant colors of Western themes in your pixel-art style. Choose iconic icons from your music, reflecting",
-   "date": "2026-12-26",
-   "created": "2026-12-26T15:34:05",
-   "seed": 779955226,
-   "description": "Pixel-art art for Explore Vibrant Colors: a warm desert with a big low sun, warm ember mood.",
-   "kind": "art",
-   "source": "idle-auto",
-   "auto": true,
-   "file": "explore-vibrant-colors-20261226-153405-5226.png",
-   "width": 512,
-   "height": 512,
-   "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/explore-vibrant-colors-20261226-153405-5226.png"
-  },
-  {
-   "title": "ELEVATE ICONIC WESTERN",
-   "prompt": "Elevate the iconic Western chip theme with a retro touch. Keep 5 of your favorite classic 5th best",
-   "date": "2026-12-26",
-   "created": "2026-12-26T15:54:07",
-   "seed": 1023111623,
-   "description": "Pixel-art art for Elevate Iconic Western: a warm desert with a big low sun, warm ember mood.",
-   "kind": "art",
-   "source": "idle-auto",
-   "auto": true,
-   "file": "elevate-iconic-western-20261226-155407-1623.png",
-   "width": 512,
-   "height": 512,
-   "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/elevate-iconic-western-20261226-155407-1623.png"
-  },
   {
    "title": "NIGHT SAUNA",
    "prompt": "a night sauna, white husky mascot and dog pack, beer and HIC! bubbles, full moon",
    "date": "2026-12-26",
    "created": "2026-12-26T17:25:54",
    "seed": 101,
-   "description": "Night Sauna Radio-style pixel art for Night Sauna: night sauna cabin with glowing window, pine forest, boombox and log pile; a big glowing moon with a face; the white husky, the brown owl and little brown puppies; calm drinking mood with...",
+   "description": "Night Sauna Radio-style pixel art for Night Sauna: night sauna scene; with white husky, little dog pack; calm drinking mood; a big moon with a face; funny line \"HOT STEAM, COLD BEER\".",
    "kind": "art",
    "source": "master",
    "auto": false,
@@ -118,7 +28,8 @@
     "puppies"
    ],
    "funny": "HOT STEAM, COLD BEER",
-   "recipe": "scene2:night_sauna"
+   "recipe": "scene2:night_sauna",
+   "audit": "cleaned 2026-12-27"
   },
   {
    "title": "DRUNK PACK PARTY",
@@ -146,7 +57,8 @@
     "cat"
    ],
    "funny": "SNOWBALLS AND BEER",
-   "recipe": "scene2:snow_fight"
+   "recipe": "scene2:snow_fight",
+   "audit": "cleaned 2026-12-27"
   },
   {
    "title": "CAT-ASTROPHE",
@@ -154,7 +66,7 @@
    "date": "2026-12-26",
    "created": "2026-12-26T17:25:55",
    "seed": 404,
-   "description": "Night Sauna Radio-style pixel art for Cat-Astrophe: a grey striped cat crashing on the cabin roof with MEOW! sparks; night cat cabin with glowing window, pine forest, boombox and log pile; a big glowing moon with a face; the white husky,...",
+   "description": "Night Sauna Radio-style pixel art for Cat-Astrophe: cat on the roof scene; with white husky, little dog pack, grey cat; tipsy drinking mood; a big moon with a face; funny line \"NINE LIVES, ZERO PLANS\".",
    "kind": "art",
    "source": "master",
    "auto": false,
@@ -162,7 +74,7 @@
    "width": 900,
    "height": 900,
    "style": "sauna",
-   "scene": "night cat",
+   "scene": "cat on the roof",
    "mood": "cat",
    "face": "laugh",
    "drinking": 2,
@@ -175,7 +87,8 @@
     "cat"
    ],
    "funny": "NINE LIVES, ZERO PLANS",
-   "recipe": "scene2:cat_roof"
+   "recipe": "scene2:cat_roof",
+   "audit": "cleaned 2026-12-27"
   },
   {
    "title": "KEEP 5 BEST",
@@ -204,7 +117,8 @@
     "cat"
    ],
    "funny": "THE SKY IS DRUNK TOO",
-   "recipe": "scene2:aurora_sky"
+   "recipe": "scene2:aurora_sky",
+   "audit": "cleaned 2026-12-27"
   },
   {
    "title": "FUNK CHIP",
@@ -232,7 +146,8 @@
    "face": "smug",
    "drinking": 1,
    "caption": "FUNK CHIP",
-   "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/funk-chip.png"
+   "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/funk-chip.png",
+   "audit": "cleaned 2026-12-27"
   },
   {
    "title": "METAL CHIP",
@@ -260,7 +175,8 @@
    "face": "happy",
    "drinking": 1,
    "caption": "METAL CHIP",
-   "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/metal-chip.png"
+   "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/metal-chip.png",
+   "audit": "cleaned 2026-12-27"
   },
   {
    "title": "REGGAE CHIP",
@@ -373,7 +289,8 @@
    "face": "smug",
    "drinking": 1,
    "caption": "ROW ROW ONE MORE ROUND",
-   "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/moon-canoe-20261227-011856-9001.png"
+   "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/moon-canoe-20261227-011856-9001.png",
+   "audit": "cleaned 2026-12-27"
   },
   {
    "title": "PICNIC RULES",
@@ -402,7 +319,8 @@
    "face": "laugh",
    "drinking": 2,
    "caption": "SAUSAGE FIRST, SAUNA LATER",
-   "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/picnic-rules-20261227-011856-9002.png"
+   "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/picnic-rules-20261227-011856-9002.png",
+   "audit": "cleaned 2026-12-27"
   },
   {
    "title": "SLED FAST",
@@ -431,7 +349,8 @@
    "face": "smug",
    "drinking": 1,
    "caption": "SLED FAST, FLY SLOW",
-   "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/sled-fast-20261227-011856-9003.png"
+   "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/sled-fast-20261227-011856-9003.png",
+   "audit": "cleaned 2026-12-27"
   },
   {
    "title": "TUB TIME",
@@ -460,7 +379,8 @@
    "face": "laugh",
    "drinking": 2,
    "caption": "HOT TUB, COLD BEER",
-   "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/tub-time-20261227-011857-9004.png"
+   "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/tub-time-20261227-011857-9004.png",
+   "audit": "cleaned 2026-12-27"
   },
   {
    "title": "ICE DIP",
@@ -488,7 +408,8 @@
    "face": "happy",
    "drinking": 2,
    "caption": "COLD DIP, WARM BEER",
-   "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/ice-dip-20261227-021307-9101.png"
+   "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/ice-dip-20261227-021307-9101.png",
+   "audit": "cleaned 2026-12-27"
   },
   {
    "title": "RINK NIGHT",
@@ -516,7 +437,8 @@
    "face": "laugh",
    "drinking": 2,
    "caption": "SKATE NOW, FALL LATER",
-   "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/rink-night-20261227-021307-9102.png"
+   "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/rink-night-20261227-021307-9102.png",
+   "audit": "cleaned 2026-12-27"
   },
   {
    "title": "SAUNA FERRY",
@@ -544,7 +466,8 @@
    "face": "happy",
    "drinking": 2,
    "caption": "FERRY FULL, COOLER FULL",
-   "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/sauna-ferry-20261227-021307-9103.png"
+   "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/sauna-ferry-20261227-021307-9103.png",
+   "audit": "cleaned 2026-12-27"
   },
   {
    "title": "SNOW KING",
@@ -572,7 +495,8 @@
    "face": "laugh",
    "drinking": 2,
    "caption": "KING OF THE SNOW",
-   "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/snow-king-20261227-021307-9104.png"
+   "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/snow-king-20261227-021307-9104.png",
+   "audit": "cleaned 2026-12-27"
   },
   {
    "title": "FROZEN FALLS",
@@ -600,7 +524,8 @@
    "face": "grin",
    "drinking": 2,
    "caption": "THE WATER IS CLOSED",
-   "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/frozen-falls-20261227-021307-9105.png"
+   "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/frozen-falls-20261227-021307-9105.png",
+   "audit": "cleaned 2026-12-27"
   },
   {
    "title": "TENT NIGHT",
@@ -629,7 +554,8 @@
    "face": "laugh",
    "drinking": 2,
    "caption": "TENT FIRST, SHOWER LATER",
-   "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/tent-night-20261227-021307-9106.png"
+   "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/tent-night-20261227-021307-9106.png",
+   "audit": "cleaned 2026-12-27"
   },
   {
    "title": "TRAIL ONE",
@@ -686,7 +612,8 @@
    "face": "laugh",
    "drinking": 2,
    "caption": "GLUG AND SHOP",
-   "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/market-night-20261227-021307-9108.png"
+   "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/market-night-20261227-021307-9108.png",
+   "audit": "cleaned 2026-12-27"
   },
   {
    "title": "TRAM THREE",
@@ -714,7 +641,8 @@
    "face": "smug",
    "drinking": 1,
    "caption": "NEXT STOP: SAUNA",
-   "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/tram-three-20261227-021307-9109.png"
+   "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/tram-three-20261227-021307-9109.png",
+   "audit": "cleaned 2026-12-27"
   },
   {
    "title": "MIDNIGHT SWING",
@@ -743,7 +671,8 @@
    "face": "laugh",
    "drinking": 2,
    "caption": "SWING HIGH, SIP LOW",
-   "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/midnight-swing-20261227-021308-9110.png"
+   "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/midnight-swing-20261227-021308-9110.png",
+   "audit": "cleaned 2026-12-27"
   },
   {
    "title": "RPG TOWN",
@@ -855,7 +784,8 @@
    "face": "sad",
    "drinking": 1,
    "caption": "SEA SHANTY CHIP",
-   "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/sea-shanty-chip.png"
+   "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/sea-shanty-chip.png",
+   "audit": "cleaned 2026-12-27"
   },
   {
    "title": "PLATFORMER HAPPY",
@@ -883,7 +813,8 @@
    "face": "laugh",
    "drinking": 3,
    "caption": "PLATFORMER HAPPY",
-   "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/platformer-happy.png"
+   "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/platformer-happy.png",
+   "audit": "cleaned 2026-12-27"
   },
   {
    "title": "HORROR CHIP",
@@ -1081,7 +1012,8 @@
    "face": "happy",
    "drinking": 2,
    "caption": "PIXEL PARADISE",
-   "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/pixel-paradise.png"
+   "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/pixel-paradise.png",
+   "audit": "cleaned 2026-12-27"
   }
  ]
 }
