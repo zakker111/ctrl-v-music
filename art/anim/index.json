@@ -1,7 +1,7 @@
 {
  "format": "slave-art-anim-1",
  "version": 2,
- "updated": "2026-12-27T02:18:43+02:00",
+ "updated": "2026-12-27T02:19:17+02:00",
  "loop_s": 8.0,
  "fps": 15,
  "frames": 120,
@@ -1656,6 +1656,96 @@
     }
    },
    "bytes": 1646519
+  },
+  "tent-night-20261227-021307-9106": {
+   "slug": "tent-night-20261227-021307-9106",
+   "title": "TENT NIGHT",
+   "kind": "art",
+   "style": "sauna",
+   "scene": "sauna tent in the snow at night",
+   "scene_key": "sauna_tent",
+   "face": "laugh",
+   "cast": [
+    "husky",
+    "owl",
+    "cat"
+   ],
+   "funny": "TENT FIRST, SHOWER LATER",
+   "source": "tent-night-20261227-021307-9106.png",
+   "source_width": 512,
+   "source_sha16": "10d2f2dad0c4c446",
+   "source_size": 17133,
+   "engine": 2,
+   "recipe": 2,
+   "render_rev": 2,
+   "recipe_name": "scene2:sauna_tent",
+   "loop_s": 8.0,
+   "fps": 15,
+   "frames": 120,
+   "made_at": "2026-12-27T02:19:17+02:00",
+   "seamless": true,
+   "frame0_equals_end": true,
+   "seam_to_step_ratio": 0.151,
+   "seam": {
+    "frames": 120,
+    "frame0_equals_end": true,
+    "seam_diff": 0.3547,
+    "step_diff": 2.3426,
+    "seam_to_step_ratio": 0.151,
+    "seamless": true
+   },
+   "text_count": 9,
+   "texts_loop": true,
+   "sun_moon": "moon",
+   "effects": [
+    "seamless loop",
+    "text pop, bob and fade loop",
+    "moon face blink",
+    "moon glow breathing",
+    "moon slow bob",
+    "moon craters drift",
+    "moon colour breathes",
+    "character bob and breathe",
+    "bottles and cans wobble",
+    "sign text loop",
+    "bubbles pop bob and fade in a loop",
+    "funny line text loop",
+    "sparkles",
+    "notes drift",
+    "scanline sweep",
+    "vignette"
+   ],
+   "files": {
+    "mp4_900": {
+     "name": "tent-night-20261227-021307-9106-900.mp4",
+     "bytes": 491668,
+     "mime": "video/mp4",
+     "width": 900,
+     "height": 900
+    },
+    "mp4_512": {
+     "name": "tent-night-20261227-021307-9106-512.mp4",
+     "bytes": 282578,
+     "mime": "video/mp4",
+     "width": 512,
+     "height": 512
+    },
+    "webp_512": {
+     "name": "tent-night-20261227-021307-9106-320.webp",
+     "bytes": 658072,
+     "mime": "image/webp",
+     "width": 320,
+     "height": 320
+    },
+    "gif": {
+     "name": "tent-night-20261227-021307-9106.gif",
+     "bytes": 607334,
+     "mime": "image/gif",
+     "width": 280,
+     "height": 280
+    }
+   },
+   "bytes": 2039652
   }
  }
 }
