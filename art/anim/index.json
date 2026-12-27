@@ -1,7 +1,7 @@
 {
  "format": "slave-art-anim-1",
  "version": 2,
- "updated": "2026-12-27T02:26:12+02:00",
+ "updated": "2026-12-27T02:26:47+02:00",
  "loop_s": 8.0,
  "fps": 15,
  "frames": 120,
@@ -2746,6 +2746,99 @@
     }
    },
    "bytes": 2124842
+  },
+  "breakbeat-chip": {
+   "slug": "breakbeat-chip",
+   "title": "BREAKBEAT CHIP",
+   "kind": "cover",
+   "style": "sauna",
+   "scene": "last call at the bar",
+   "scene_key": "last_call_bar",
+   "face": "wink",
+   "cast": [
+    "husky",
+    "puppies"
+   ],
+   "funny": "BREAK THE ICE, NOT THE BEAT",
+   "source": "breakbeat-chip.png",
+   "source_width": 512,
+   "source_sha16": "971a8c4856e2fc27",
+   "source_size": 8769,
+   "engine": 2,
+   "recipe": 2,
+   "render_rev": 2,
+   "recipe_name": "scene2:last_call_bar",
+   "loop_s": 8.0,
+   "fps": 15,
+   "frames": 120,
+   "made_at": "2026-12-27T02:26:47+02:00",
+   "seamless": true,
+   "frame0_equals_end": true,
+   "seam_to_step_ratio": 0.103,
+   "seam": {
+    "frames": 120,
+    "frame0_equals_end": true,
+    "seam_diff": 0.1913,
+    "step_diff": 1.8594,
+    "seam_to_step_ratio": 0.103,
+    "seamless": true
+   },
+   "text_count": 8,
+   "texts_loop": true,
+   "sun_moon": "moon",
+   "effects": [
+    "seamless loop",
+    "text pop, bob and fade loop",
+    "moon face blink",
+    "moon glow breathing",
+    "moon slow bob",
+    "moon craters drift",
+    "moon colour breathes",
+    "character bob and breathe",
+    "bottles and cans wobble",
+    "sign text loop",
+    "bubbles pop bob and fade in a loop",
+    "funny line text loop",
+    "sleepy breathing and rising Zzz",
+    "neon sign pulse",
+    "bar lamp flicker",
+    "sparkles",
+    "notes drift",
+    "tipsy sway",
+    "scanline sweep",
+    "vignette"
+   ],
+   "files": {
+    "mp4_900": {
+     "name": "breakbeat-chip-900.mp4",
+     "bytes": 306882,
+     "mime": "video/mp4",
+     "width": 900,
+     "height": 900
+    },
+    "mp4_512": {
+     "name": "breakbeat-chip-512.mp4",
+     "bytes": 174423,
+     "mime": "video/mp4",
+     "width": 512,
+     "height": 512
+    },
+    "webp_512": {
+     "name": "breakbeat-chip-320.webp",
+     "bytes": 399392,
+     "mime": "image/webp",
+     "width": 320,
+     "height": 320
+    },
+    "gif": {
+     "name": "breakbeat-chip.gif",
+     "bytes": 457056,
+     "mime": "image/gif",
+     "width": 280,
+     "height": 280
+    }
+   },
+   "bytes": 1337753
   }
  }
 }
