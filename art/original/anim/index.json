@@ -1,0 +1,495 @@
+{
+ "format": "slave-art-anim-1",
+ "version": 2,
+ "updated": "2026-12-27T08:11:37+02:00",
+ "loop_s": 8.0,
+ "fps": 15,
+ "frames": 120,
+ "sizes": {
+  "mp4": [
+   900,
+   512
+  ],
+  "webp": [
+   320
+  ],
+  "gif": [
+   280
+  ]
+ },
+ "items": {
+  "cover-front": {
+   "slug": "cover-front",
+   "title": "HOPE[A] NUOLI STANDS HIS GROUND",
+   "kind": "original-cover",
+   "style": "original",
+   "source": "cover-front.png",
+   "source_width": 3000,
+   "source_sha16": "cac7bf10c245e190",
+   "engine": 2,
+   "recipe": 1,
+   "render_rev": 1,
+   "loop_s": 8.0,
+   "fps": 15,
+   "frames": 120,
+   "made_at": "2026-12-27T08:09:06+02:00",
+   "seamless": true,
+   "frame0_equals_end": true,
+   "seam_to_step_ratio": 1.274,
+   "seam": {
+    "frames": 120,
+    "frame0_equals_end": true,
+    "seam_diff": 0.1084,
+    "step_diff": 0.0851,
+    "seam_to_step_ratio": 1.274,
+    "seamless": true
+   },
+   "motion": [
+    "moon glow and blink",
+    "breathing sauna fire",
+    "drifting chimney smoke",
+    "twinkling stars",
+    "light falling snow",
+    "gentle pine breeze",
+    "bobbing speech bubble"
+   ],
+   "files": {
+    "mp4_900": {
+     "name": "cover-front-900.mp4",
+     "bytes": 249705,
+     "mime": "video/mp4",
+     "width": 900,
+     "height": 900
+    },
+    "mp4_512": {
+     "name": "cover-front-512.mp4",
+     "bytes": 122697,
+     "mime": "video/mp4",
+     "width": 512,
+     "height": 512
+    },
+    "webp_512": {
+     "name": "cover-front-320.webp",
+     "bytes": 201514,
+     "mime": "image/webp",
+     "width": 320,
+     "height": 320
+    },
+    "gif": {
+     "name": "cover-front.gif",
+     "bytes": 164014,
+     "mime": "image/gif",
+     "width": 280,
+     "height": 280
+    }
+   },
+   "bytes": 737930,
+   "source_untouched": true
+  },
+  "cover-back": {
+   "slug": "cover-back",
+   "title": "THE NERVOUS PACK",
+   "kind": "original-cover",
+   "style": "original",
+   "source": "cover-back.png",
+   "source_width": 3000,
+   "source_sha16": "0b88ae6b436fcf8a",
+   "engine": 2,
+   "recipe": 1,
+   "render_rev": 1,
+   "loop_s": 8.0,
+   "fps": 15,
+   "frames": 120,
+   "made_at": "2026-12-27T08:09:30+02:00",
+   "seamless": true,
+   "frame0_equals_end": true,
+   "seam_to_step_ratio": 1.192,
+   "seam": {
+    "frames": 120,
+    "frame0_equals_end": true,
+    "seam_diff": 0.0962,
+    "step_diff": 0.0807,
+    "seam_to_step_ratio": 1.192,
+    "seamless": true
+   },
+   "motion": [
+    "moon glow and blink",
+    "breathing sauna fire",
+    "drifting chimney smoke",
+    "twinkling stars",
+    "light falling snow",
+    "gentle pine breeze",
+    "bobbing speech bubble"
+   ],
+   "files": {
+    "mp4_900": {
+     "name": "cover-back-900.mp4",
+     "bytes": 209188,
+     "mime": "video/mp4",
+     "width": 900,
+     "height": 900
+    },
+    "mp4_512": {
+     "name": "cover-back-512.mp4",
+     "bytes": 106466,
+     "mime": "video/mp4",
+     "width": 512,
+     "height": 512
+    },
+    "webp_512": {
+     "name": "cover-back-320.webp",
+     "bytes": 204032,
+     "mime": "image/webp",
+     "width": 320,
+     "height": 320
+    },
+    "gif": {
+     "name": "cover-back.gif",
+     "bytes": 140642,
+     "mime": "image/gif",
+     "width": 280,
+     "height": 280
+    }
+   },
+   "bytes": 660328,
+   "source_untouched": true
+  },
+  "cover-wasted": {
+   "slug": "cover-wasted",
+   "title": "EVERYTHING IS ALRIGHT",
+   "kind": "original-cover",
+   "style": "original",
+   "source": "cover-wasted.png",
+   "source_width": 3000,
+   "source_sha16": "9d519a7ebf6adc29",
+   "engine": 2,
+   "recipe": 1,
+   "render_rev": 1,
+   "loop_s": 8.0,
+   "fps": 15,
+   "frames": 120,
+   "made_at": "2026-12-27T08:09:57+02:00",
+   "seamless": true,
+   "frame0_equals_end": true,
+   "seam_to_step_ratio": 1.26,
+   "seam": {
+    "frames": 120,
+    "frame0_equals_end": true,
+    "seam_diff": 0.1204,
+    "step_diff": 0.0955,
+    "seam_to_step_ratio": 1.26,
+    "seamless": true
+   },
+   "motion": [
+    "moon glow",
+    "breathing sauna fire",
+    "drifting chimney smoke",
+    "twinkling stars",
+    "light falling snow",
+    "gentle pine breeze",
+    "bobbing speech bubble"
+   ],
+   "files": {
+    "mp4_900": {
+     "name": "cover-wasted-900.mp4",
+     "bytes": 254662,
+     "mime": "video/mp4",
+     "width": 900,
+     "height": 900
+    },
+    "mp4_512": {
+     "name": "cover-wasted-512.mp4",
+     "bytes": 128450,
+     "mime": "video/mp4",
+     "width": 512,
+     "height": 512
+    },
+    "webp_512": {
+     "name": "cover-wasted-320.webp",
+     "bytes": 210252,
+     "mime": "image/webp",
+     "width": 320,
+     "height": 320
+    },
+    "gif": {
+     "name": "cover-wasted.gif",
+     "bytes": 201539,
+     "mime": "image/gif",
+     "width": 280,
+     "height": 280
+    }
+   },
+   "bytes": 794903,
+   "source_untouched": true
+  },
+  "cover-pack": {
+   "slug": "cover-pack",
+   "title": "DRUNK AS FUCK",
+   "kind": "original-cover",
+   "style": "original",
+   "source": "cover-pack.png",
+   "source_width": 3000,
+   "source_sha16": "223e681385019036",
+   "engine": 2,
+   "recipe": 1,
+   "render_rev": 1,
+   "loop_s": 8.0,
+   "fps": 15,
+   "frames": 120,
+   "made_at": "2026-12-27T08:10:24+02:00",
+   "seamless": true,
+   "frame0_equals_end": true,
+   "seam_to_step_ratio": 1.349,
+   "seam": {
+    "frames": 120,
+    "frame0_equals_end": true,
+    "seam_diff": 0.1304,
+    "step_diff": 0.0967,
+    "seam_to_step_ratio": 1.349,
+    "seamless": true
+   },
+   "motion": [
+    "moon glow and blink",
+    "breathing sauna fire",
+    "drifting chimney smoke",
+    "twinkling stars",
+    "light falling snow",
+    "gentle pine breeze",
+    "bobbing speech bubble"
+   ],
+   "files": {
+    "mp4_900": {
+     "name": "cover-pack-900.mp4",
+     "bytes": 275100,
+     "mime": "video/mp4",
+     "width": 900,
+     "height": 900
+    },
+    "mp4_512": {
+     "name": "cover-pack-512.mp4",
+     "bytes": 141428,
+     "mime": "video/mp4",
+     "width": 512,
+     "height": 512
+    },
+    "webp_512": {
+     "name": "cover-pack-320.webp",
+     "bytes": 262612,
+     "mime": "image/webp",
+     "width": 320,
+     "height": 320
+    },
+    "gif": {
+     "name": "cover-pack.gif",
+     "bytes": 200326,
+     "mime": "image/gif",
+     "width": 280,
+     "height": 280
+    }
+   },
+   "bytes": 879466,
+   "source_untouched": true
+  },
+  "cover-passed": {
+   "slug": "cover-passed",
+   "title": "EVERYONE IS OUT",
+   "kind": "original-cover",
+   "style": "original",
+   "source": "cover-passed.png",
+   "source_width": 3000,
+   "source_sha16": "fd4ca6cb40197c4e",
+   "engine": 2,
+   "recipe": 1,
+   "render_rev": 1,
+   "loop_s": 8.0,
+   "fps": 15,
+   "frames": 120,
+   "made_at": "2026-12-27T08:10:50+02:00",
+   "seamless": true,
+   "frame0_equals_end": true,
+   "seam_to_step_ratio": 1.453,
+   "seam": {
+    "frames": 120,
+    "frame0_equals_end": true,
+    "seam_diff": 0.1396,
+    "step_diff": 0.096,
+    "seam_to_step_ratio": 1.453,
+    "seamless": true
+   },
+   "motion": [
+    "moon glow",
+    "breathing sauna fire",
+    "drifting chimney smoke",
+    "twinkling stars",
+    "light falling snow",
+    "gentle pine breeze"
+   ],
+   "files": {
+    "mp4_900": {
+     "name": "cover-passed-900.mp4",
+     "bytes": 258490,
+     "mime": "video/mp4",
+     "width": 900,
+     "height": 900
+    },
+    "mp4_512": {
+     "name": "cover-passed-512.mp4",
+     "bytes": 131821,
+     "mime": "video/mp4",
+     "width": 512,
+     "height": 512
+    },
+    "webp_512": {
+     "name": "cover-passed-320.webp",
+     "bytes": 240902,
+     "mime": "image/webp",
+     "width": 320,
+     "height": 320
+    },
+    "gif": {
+     "name": "cover-passed.gif",
+     "bytes": 217967,
+     "mime": "image/gif",
+     "width": 280,
+     "height": 280
+    }
+   },
+   "bytes": 849180,
+   "source_untouched": true
+  },
+  "cover-lastcall": {
+   "slug": "cover-lastcall",
+   "title": "ONE MORE ROUND",
+   "kind": "original-cover",
+   "style": "original",
+   "source": "cover-lastcall.png",
+   "source_width": 3000,
+   "source_sha16": "322a5360273e016b",
+   "engine": 2,
+   "recipe": 1,
+   "render_rev": 1,
+   "loop_s": 8.0,
+   "fps": 15,
+   "frames": 120,
+   "made_at": "2026-12-27T08:11:15+02:00",
+   "seamless": true,
+   "frame0_equals_end": true,
+   "seam_to_step_ratio": 1.605,
+   "seam": {
+    "frames": 120,
+    "frame0_equals_end": true,
+    "seam_diff": 0.1165,
+    "step_diff": 0.0726,
+    "seam_to_step_ratio": 1.605,
+    "seamless": true
+   },
+   "motion": [
+    "moon glow",
+    "breathing sauna fire",
+    "drifting chimney smoke",
+    "twinkling stars",
+    "light falling snow",
+    "gentle pine breeze"
+   ],
+   "files": {
+    "mp4_900": {
+     "name": "cover-lastcall-900.mp4",
+     "bytes": 237589,
+     "mime": "video/mp4",
+     "width": 900,
+     "height": 900
+    },
+    "mp4_512": {
+     "name": "cover-lastcall-512.mp4",
+     "bytes": 119430,
+     "mime": "video/mp4",
+     "width": 512,
+     "height": 512
+    },
+    "webp_512": {
+     "name": "cover-lastcall-320.webp",
+     "bytes": 233448,
+     "mime": "image/webp",
+     "width": 320,
+     "height": 320
+    },
+    "gif": {
+     "name": "cover-lastcall.gif",
+     "bytes": 202125,
+     "mime": "image/gif",
+     "width": 280,
+     "height": 280
+    }
+   },
+   "bytes": 792592,
+   "source_untouched": true
+  },
+  "cover-cat": {
+   "slug": "cover-cat",
+   "title": "CAT-ASTROPHE",
+   "kind": "original-cover",
+   "style": "original",
+   "source": "cover-cat.png",
+   "source_width": 3000,
+   "source_sha16": "8c13b4deef9fc1f8",
+   "engine": 2,
+   "recipe": 1,
+   "render_rev": 1,
+   "loop_s": 8.0,
+   "fps": 15,
+   "frames": 120,
+   "made_at": "2026-12-27T08:11:37+02:00",
+   "seamless": true,
+   "frame0_equals_end": true,
+   "seam_to_step_ratio": 1.699,
+   "seam": {
+    "frames": 120,
+    "frame0_equals_end": true,
+    "seam_diff": 0.1438,
+    "step_diff": 0.0846,
+    "seam_to_step_ratio": 1.699,
+    "seamless": true
+   },
+   "motion": [
+    "moon glow",
+    "breathing sauna fire",
+    "drifting chimney smoke",
+    "twinkling stars",
+    "light falling snow",
+    "gentle pine breeze"
+   ],
+   "files": {
+    "mp4_900": {
+     "name": "cover-cat-900.mp4",
+     "bytes": 291523,
+     "mime": "video/mp4",
+     "width": 900,
+     "height": 900
+    },
+    "mp4_512": {
+     "name": "cover-cat-512.mp4",
+     "bytes": 146050,
+     "mime": "video/mp4",
+     "width": 512,
+     "height": 512
+    },
+    "webp_512": {
+     "name": "cover-cat-320.webp",
+     "bytes": 276622,
+     "mime": "image/webp",
+     "width": 320,
+     "height": 320
+    },
+    "gif": {
+     "name": "cover-cat.gif",
+     "bytes": 202416,
+     "mime": "image/gif",
+     "width": 280,
+     "height": 280
+    }
+   },
+   "bytes": 916611,
+   "source_untouched": true
+  }
+ }
+}

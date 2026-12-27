@@ -133,6 +133,9 @@
 .art-orig-card:hover { border-color: #4b5f8f; box-shadow: 0 8px 22px rgba(56, 189, 248, 0.16); transform: translateY(-2px) rotate(-0.35deg); }
 .art-orig-card:focus-visible { outline: 2px solid #38bdf8; outline-offset: 2px; }
 .art-orig-card .art-media img { display: block; width: 100%; height: auto; aspect-ratio: 1 / 1; image-rendering: pixelated; }
+.art-orig-card .art-media video.art-loop { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; image-rendering: pixelated; opacity: 0; transition: opacity 0.35s ease; pointer-events: none; background: #0b1020; }
+.art-orig-card .art-media.is-live video.art-loop { opacity: 1; }
+.art-orig-card .art-media.no-anim video.art-loop { display: none; }
 .art-orig-card figcaption { padding: 8px 10px 10px; font-size: 0.78rem; color: #c7d2e8; line-height: 1.35; }
 .art-orig-card b { display: block; color: #ffffff; font-size: 0.86rem; letter-spacing: 0.04em; margin-bottom: 2px; }
 .art-orig-card span { color: #9aa6bd; }
@@ -617,47 +620,54 @@ html.art-lightbox-open, body.art-lightbox-open { overflow: hidden; }
 
   <div class="art-originals" id="slave-art-original">
     <h2 class="section-title">ORIGINAL ART</h2>
-    <p class="art-orig-note">The first artworks we made: the original Night Sauna Radio covers (FIRST ROUND). They stay in their own place, apart from the live Night Sauna gallery above.</p>
+    <p class="art-orig-note">The first artworks we made: the original Night Sauna Radio covers (FIRST ROUND). They stay in their own place, apart from the live Night Sauna gallery above. Move the pointer over a cover or tap it to see it move.</p>
     <div class="art-orig-grid">
       <figure class="art-orig-card">
         <div class="art-media">
-          <img src="art/original/cover-front.png" alt="HOPE[A] NUOLI STANDS HIS GROUND original pixel art" loading="lazy" width="3000" height="3000">
+          <img class="art-still" src="art/original/cover-front.png" alt="HOPE[A] NUOLI STANDS HIS GROUND original pixel art" loading="lazy" width="3000" height="3000">
+          <video class="art-loop art-orig-loop" muted loop playsinline preload="none" poster="art/original/cover-front.png" width="3000" height="3000" aria-hidden="true" tabindex="-1" data-src-900="art/original/anim/cover-front-900.mp4" data-src-512="art/original/anim/cover-front-512.mp4"></video>
         </div>
         <figcaption><b>HOPE[A] NUOLI STANDS HIS GROUND</b><span>FRONT · original Night Sauna Radio cover</span></figcaption>
       </figure>
       <figure class="art-orig-card">
         <div class="art-media">
-          <img src="art/original/cover-back.png" alt="THE NERVOUS PACK original pixel art" loading="lazy" width="3000" height="3000">
+          <img class="art-still" src="art/original/cover-back.png" alt="THE NERVOUS PACK original pixel art" loading="lazy" width="3000" height="3000">
+          <video class="art-loop art-orig-loop" muted loop playsinline preload="none" poster="art/original/cover-back.png" width="3000" height="3000" aria-hidden="true" tabindex="-1" data-src-900="art/original/anim/cover-back-900.mp4" data-src-512="art/original/anim/cover-back-512.mp4"></video>
         </div>
         <figcaption><b>THE NERVOUS PACK</b><span>BACK · original Night Sauna Radio cover</span></figcaption>
       </figure>
       <figure class="art-orig-card">
         <div class="art-media">
-          <img src="art/original/cover-wasted.png" alt="EVERYTHING IS ALRIGHT original pixel art" loading="lazy" width="3000" height="3000">
+          <img class="art-still" src="art/original/cover-wasted.png" alt="EVERYTHING IS ALRIGHT original pixel art" loading="lazy" width="3000" height="3000">
+          <video class="art-loop art-orig-loop" muted loop playsinline preload="none" poster="art/original/cover-wasted.png" width="3000" height="3000" aria-hidden="true" tabindex="-1" data-src-900="art/original/anim/cover-wasted-900.mp4" data-src-512="art/original/anim/cover-wasted-512.mp4"></video>
         </div>
         <figcaption><b>EVERYTHING IS ALRIGHT</b><span>WASTED · original Night Sauna Radio cover</span></figcaption>
       </figure>
       <figure class="art-orig-card">
         <div class="art-media">
-          <img src="art/original/cover-pack.png" alt="DRUNK AS FUCK original pixel art" loading="lazy" width="3000" height="3000">
+          <img class="art-still" src="art/original/cover-pack.png" alt="DRUNK AS FUCK original pixel art" loading="lazy" width="3000" height="3000">
+          <video class="art-loop art-orig-loop" muted loop playsinline preload="none" poster="art/original/cover-pack.png" width="3000" height="3000" aria-hidden="true" tabindex="-1" data-src-900="art/original/anim/cover-pack-900.mp4" data-src-512="art/original/anim/cover-pack-512.mp4"></video>
         </div>
         <figcaption><b>DRUNK AS FUCK</b><span>DRUNK PACK · original Night Sauna Radio cover</span></figcaption>
       </figure>
       <figure class="art-orig-card">
         <div class="art-media">
-          <img src="art/original/cover-passed.png" alt="EVERYONE IS OUT original pixel art" loading="lazy" width="3000" height="3000">
+          <img class="art-still" src="art/original/cover-passed.png" alt="EVERYONE IS OUT original pixel art" loading="lazy" width="3000" height="3000">
+          <video class="art-loop art-orig-loop" muted loop playsinline preload="none" poster="art/original/cover-passed.png" width="3000" height="3000" aria-hidden="true" tabindex="-1" data-src-900="art/original/anim/cover-passed-900.mp4" data-src-512="art/original/anim/cover-passed-512.mp4"></video>
         </div>
         <figcaption><b>EVERYONE IS OUT</b><span>PASSED OUT · original Night Sauna Radio cover</span></figcaption>
       </figure>
       <figure class="art-orig-card">
         <div class="art-media">
-          <img src="art/original/cover-lastcall.png" alt="ONE MORE ROUND original pixel art" loading="lazy" width="3000" height="3000">
+          <img class="art-still" src="art/original/cover-lastcall.png" alt="ONE MORE ROUND original pixel art" loading="lazy" width="3000" height="3000">
+          <video class="art-loop art-orig-loop" muted loop playsinline preload="none" poster="art/original/cover-lastcall.png" width="3000" height="3000" aria-hidden="true" tabindex="-1" data-src-900="art/original/anim/cover-lastcall-900.mp4" data-src-512="art/original/anim/cover-lastcall-512.mp4"></video>
         </div>
         <figcaption><b>ONE MORE ROUND</b><span>LAST CALL · original Night Sauna Radio cover</span></figcaption>
       </figure>
       <figure class="art-orig-card">
         <div class="art-media">
-          <img src="art/original/cover-cat.png" alt="CAT-ASTROPHE original pixel art" loading="lazy" width="3000" height="3000">
+          <img class="art-still" src="art/original/cover-cat.png" alt="CAT-ASTROPHE original pixel art" loading="lazy" width="3000" height="3000">
+          <video class="art-loop art-orig-loop" muted loop playsinline preload="none" poster="art/original/cover-cat.png" width="3000" height="3000" aria-hidden="true" tabindex="-1" data-src-900="art/original/anim/cover-cat-900.mp4" data-src-512="art/original/anim/cover-cat-512.mp4"></video>
         </div>
         <figcaption><b>CAT-ASTROPHE</b><span>CAT MENACE · original Night Sauna Radio cover</span></figcaption>
       </figure>
@@ -825,6 +835,41 @@ html.art-lightbox-open, body.art-lightbox-open { overflow: hidden; }
       } else { load(); }
       document.addEventListener('visibilitychange', function () { if (document.hidden) rest(); else wake(); });
     });
+    // ORIGINAL ART covers: play the gentle loop on hover, focus or touch tap.
+    if (origBox) {
+      Array.prototype.slice.call(origBox.querySelectorAll('figure.art-orig-card')).forEach(function (card) {
+        var v = card.querySelector('video.art-loop');
+        if (!v) return;
+        var wrap = v.closest('.art-media');
+        function start() {
+          if (wantsStill()) return;
+          if (v.getAttribute('data-loaded') !== '1') {
+            v.setAttribute('data-loaded', '1');
+            var narrow = (window.innerWidth || 1024) < 720;
+            v.src = (narrow ? v.getAttribute('data-src-512') : v.getAttribute('data-src-900')) || v.getAttribute('data-src-900');
+            v.addEventListener('loadeddata', function () {
+              if (wrap) wrap.classList.add('is-live');
+              var p = v.play(); if (p && p.catch) p.catch(function () {});
+            });
+            v.addEventListener('error', function () { if (wrap) wrap.classList.add('no-anim'); });
+            try { v.load(); } catch (e) {}
+          } else {
+            if (wrap) wrap.classList.add('is-live');
+            var p = v.play(); if (p && p.catch) p.catch(function () {});
+          }
+        }
+        function stop() {
+          try { v.pause(); } catch (e) {}
+          if (wrap) wrap.classList.remove('is-live');
+        }
+        card.addEventListener('mouseenter', start);
+        card.addEventListener('mouseleave', stop);
+        card.addEventListener('focusin', start);
+        card.addEventListener('focusout', stop);
+        card.addEventListener('pointerdown', function (e) { if (e.pointerType && e.pointerType !== 'mouse') start(); });
+        card.addEventListener('pointercancel', stop);
+      });
+    }
   })();
   </script>
   <!-- SLAVE-ART-GALLERY-END -->
