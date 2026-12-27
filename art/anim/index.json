@@ -1,7 +1,7 @@
 {
  "format": "slave-art-anim-1",
  "version": 2,
- "updated": "2026-12-27T02:22:52+02:00",
+ "updated": "2026-12-27T02:24:20+02:00",
  "loop_s": 8.0,
  "fps": 15,
  "frames": 120,
@@ -2380,6 +2380,97 @@
     }
    },
    "bytes": 2179580
+  },
+  "sea-shanty-chip": {
+   "slug": "sea-shanty-chip",
+   "title": "SEA SHANTY CHIP",
+   "kind": "cover",
+   "style": "sauna",
+   "scene": "ice fishing",
+   "scene_key": "ice_fishing",
+   "face": "sad",
+   "cast": [
+    "husky",
+    "owl"
+   ],
+   "funny": "HEAVE HO, HERE'S THE BEER",
+   "source": "sea-shanty-chip.png",
+   "source_width": 512,
+   "source_sha16": "0ce171e90afbbec5",
+   "source_size": 12521,
+   "engine": 2,
+   "recipe": 2,
+   "render_rev": 2,
+   "recipe_name": "scene2:ice_fishing",
+   "loop_s": 8.0,
+   "fps": 15,
+   "frames": 120,
+   "made_at": "2026-12-27T02:24:20+02:00",
+   "seamless": true,
+   "frame0_equals_end": true,
+   "seam_to_step_ratio": 0.183,
+   "seam": {
+    "frames": 120,
+    "frame0_equals_end": true,
+    "seam_diff": 0.4042,
+    "step_diff": 2.2057,
+    "seam_to_step_ratio": 0.183,
+    "seamless": true
+   },
+   "text_count": 10,
+   "texts_loop": true,
+   "sun_moon": "sun",
+   "effects": [
+    "seamless loop",
+    "text pop, bob and fade loop",
+    "sun face blink",
+    "sun glow breathing",
+    "sun slow bob",
+    "sun rays turn",
+    "sun colour breathes",
+    "character bob and breathe",
+    "bottles and cans wobble",
+    "sign text loop",
+    "bubbles pop bob and fade in a loop",
+    "funny line text loop",
+    "ice glints",
+    "fishing float bob",
+    "sparkles",
+    "cold air sway",
+    "scanline sweep",
+    "vignette"
+   ],
+   "files": {
+    "mp4_900": {
+     "name": "sea-shanty-chip-900.mp4",
+     "bytes": 442070,
+     "mime": "video/mp4",
+     "width": 900,
+     "height": 900
+    },
+    "mp4_512": {
+     "name": "sea-shanty-chip-512.mp4",
+     "bytes": 229453,
+     "mime": "video/mp4",
+     "width": 512,
+     "height": 512
+    },
+    "webp_512": {
+     "name": "sea-shanty-chip-320.webp",
+     "bytes": 558406,
+     "mime": "image/webp",
+     "width": 320,
+     "height": 320
+    },
+    "gif": {
+     "name": "sea-shanty-chip.gif",
+     "bytes": 531148,
+     "mime": "image/gif",
+     "width": 280,
+     "height": 280
+    }
+   },
+   "bytes": 1761077
   }
  }
 }
