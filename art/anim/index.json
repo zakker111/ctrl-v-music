@@ -1,7 +1,7 @@
 {
  "format": "slave-art-anim-1",
  "version": 2,
- "updated": "2026-12-27T02:26:47+02:00",
+ "updated": "2026-12-27T02:27:30+02:00",
  "loop_s": 8.0,
  "fps": 15,
  "frames": 120,
@@ -2839,6 +2839,98 @@
     }
    },
    "bytes": 1337753
+  },
+  "latin-chip": {
+   "slug": "latin-chip",
+   "title": "LATIN CHIP",
+   "kind": "cover",
+   "style": "sauna",
+   "scene": "day sauna by the lake",
+   "scene_key": "day_lake",
+   "face": "happy",
+   "cast": [
+    "owl",
+    "puppies"
+   ],
+   "funny": "FIESTA ON THE BLANKET",
+   "source": "latin-chip.png",
+   "source_width": 512,
+   "source_sha16": "ba092ecec6947a44",
+   "source_size": 12624,
+   "engine": 2,
+   "recipe": 2,
+   "render_rev": 2,
+   "recipe_name": "scene2:day_lake",
+   "loop_s": 8.0,
+   "fps": 15,
+   "frames": 120,
+   "made_at": "2026-12-27T02:27:30+02:00",
+   "seamless": true,
+   "frame0_equals_end": true,
+   "seam_to_step_ratio": 0.245,
+   "seam": {
+    "frames": 120,
+    "frame0_equals_end": true,
+    "seam_diff": 0.4281,
+    "step_diff": 1.7471,
+    "seam_to_step_ratio": 0.245,
+    "seamless": true
+   },
+   "text_count": 9,
+   "texts_loop": true,
+   "sun_moon": "sun",
+   "effects": [
+    "seamless loop",
+    "text pop, bob and fade loop",
+    "sun face blink",
+    "sun glow breathing",
+    "sun slow bob",
+    "sun rays turn",
+    "sun colour breathes",
+    "character bob and breathe",
+    "bottles and cans wobble",
+    "sign text loop",
+    "bubbles pop bob and fade in a loop",
+    "funny line text loop",
+    "lake ripples",
+    "dock bob",
+    "sparkles",
+    "notes drift",
+    "soft day sway",
+    "scanline sweep",
+    "vignette"
+   ],
+   "files": {
+    "mp4_900": {
+     "name": "latin-chip-900.mp4",
+     "bytes": 452128,
+     "mime": "video/mp4",
+     "width": 900,
+     "height": 900
+    },
+    "mp4_512": {
+     "name": "latin-chip-512.mp4",
+     "bytes": 242310,
+     "mime": "video/mp4",
+     "width": 512,
+     "height": 512
+    },
+    "webp_512": {
+     "name": "latin-chip-320.webp",
+     "bytes": 594568,
+     "mime": "image/webp",
+     "width": 320,
+     "height": 320
+    },
+    "gif": {
+     "name": "latin-chip.gif",
+     "bytes": 511076,
+     "mime": "image/gif",
+     "width": 280,
+     "height": 280
+    }
+   },
+   "bytes": 1800082
   }
  }
 }
