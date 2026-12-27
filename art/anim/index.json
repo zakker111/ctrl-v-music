@@ -1,7 +1,7 @@
 {
  "format": "slave-art-anim-1",
  "version": 2,
- "updated": "2026-12-27T03:27:30+02:00",
+ "updated": "2026-12-27T03:28:54+02:00",
  "loop_s": 8.0,
  "fps": 15,
  "frames": 120,
@@ -3127,13 +3127,14 @@
    "cast": [
     "husky",
     "owl",
-    "puppies"
+    "puppies",
+    "cat"
    ],
    "funny": "ROCK THE SAUNA HOUSE",
    "source": "pixel-paradise.png",
    "source_width": 512,
-   "source_sha16": "41449ff8cfc25fa4",
-   "source_size": 20188,
+   "source_sha16": "1d1714461169448b",
+   "source_size": 21558,
    "engine": 2,
    "recipe": 2,
    "render_rev": 2,
@@ -3141,16 +3142,16 @@
    "loop_s": 8.0,
    "fps": 15,
    "frames": 120,
-   "made_at": "2026-12-27T03:27:30+02:00",
+   "made_at": "2026-12-27T03:28:54+02:00",
    "seamless": true,
    "frame0_equals_end": true,
-   "seam_to_step_ratio": 0.587,
+   "seam_to_step_ratio": 0.643,
    "seam": {
     "frames": 120,
     "frame0_equals_end": true,
-    "seam_diff": 1.7092,
-    "step_diff": 2.9131,
-    "seam_to_step_ratio": 0.587,
+    "seam_diff": 1.9604,
+    "step_diff": 3.0466,
+    "seam_to_step_ratio": 0.643,
     "seamless": true
    },
    "text_count": 11,
@@ -3181,34 +3182,34 @@
    "files": {
     "mp4_900": {
      "name": "pixel-paradise-900.mp4",
-     "bytes": 510014,
+     "bytes": 536502,
      "mime": "video/mp4",
      "width": 900,
      "height": 900
     },
     "mp4_512": {
      "name": "pixel-paradise-512.mp4",
-     "bytes": 306467,
+     "bytes": 321884,
      "mime": "video/mp4",
      "width": 512,
      "height": 512
     },
     "webp_512": {
      "name": "pixel-paradise-320.webp",
-     "bytes": 753092,
+     "bytes": 795068,
      "mime": "image/webp",
      "width": 320,
      "height": 320
     },
     "gif": {
      "name": "pixel-paradise.gif",
-     "bytes": 621148,
+     "bytes": 667989,
      "mime": "image/gif",
      "width": 280,
      "height": 280
     }
    },
-   "bytes": 2190721
+   "bytes": 2321443
   }
  }
 }

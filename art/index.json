@@ -1,6 +1,6 @@
 {
  "format": "slave-art-gallery-1",
- "updated": "2026-12-27T03:27:30",
+ "updated": "2026-12-27T03:28:54",
  "arts": [
   {
    "title": "NIGHT SAUNA",
@@ -1057,9 +1057,9 @@
    "title": "PIXEL PARADISE",
    "prompt": "pixel paradise dance floor at night, owl DJ scratching two turntables in the DJ booth with pink headphones, white husky and grey cat and the dog pack dancing with paws up, giant speaker stacks, disco ball, laser beams, pixel checkered dance floor, neon sign, moon with sunglasses, confetti, sauna cabin",
    "date": "2026-12-27",
-   "created": "2026-12-27T03:27:29",
+   "created": "2026-12-27T03:28:54",
    "seed": 424242,
-   "description": "Night Sauna Radio-style pixel cover art for Pixel Paradise: pixel dance floor under the disco moon scene; with white husky, brown owl, little dog pack; tipsy drinking mood; a big moon with a face; funny line \"ROCK THE SAUNA HOUSE\".",
+   "description": "Night Sauna Radio-style pixel cover art for Pixel Paradise: pixel dance floor under the disco moon scene; with white husky, brown owl, little dog pack, grey cat; tipsy drinking mood; a big moon with a face; funny line \"ROCK THE SAUNA HOU...",
    "kind": "cover",
    "source": "master",
    "auto": false,
@@ -1072,7 +1072,8 @@
    "cast": [
     "husky",
     "owl",
-    "puppies"
+    "puppies",
+    "cat"
    ],
    "funny": "ROCK THE SAUNA HOUSE",
    "recipe": "scene2:pixel_paradise",
