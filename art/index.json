@@ -1,6 +1,6 @@
 {
  "format": "slave-art-gallery-1",
- "updated": "2026-12-27T07:33:27",
+ "updated": "2026-12-27T08:41:21",
  "arts": [
   {
    "title": "NIGHT SAUNA",
@@ -2166,6 +2166,66 @@
    "caption": "SPACE SHOOTER",
    "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/space-shooter.png",
    "rerendered": "2026-12-27T07:33:27"
+  },
+  {
+   "title": "PENTIUM PUNK",
+   "prompt": "pentium punk DOS PC punk night at the sauna, beige CRT computer and big speaker by the log cabin, husky and dog pack pogo, owl and cat, beer cans, funny line \"C: RUN PUNK.BAT\"",
+   "date": "2026-12-27",
+   "created": "2026-12-27T08:41:20",
+   "seed": 20261227,
+   "description": "Night Sauna Radio-style pixel cover art for Pentium Punk: DOS punk PC stage under the red doom moon scene; with white husky, brown owl, little dog pack, grey cat; wasted drinking mood; a big moon with a face; funny line \"C: RUN PUNK.BAT\".",
+   "kind": "cover",
+   "source": "master",
+   "auto": false,
+   "file": "pentium-punk.png",
+   "width": 512,
+   "height": 512,
+   "style": "sauna",
+   "style_score": 0.7421,
+   "bubble_check": {
+    "ok": true,
+    "count": 28,
+    "issues": []
+   },
+   "bubble_owner_check": {
+    "ok": true,
+    "count": 3,
+    "issues": [],
+    "owners": [
+     "husky",
+     "husky",
+     "owl"
+    ]
+   },
+   "bubbles": [
+    {
+     "text": "POGO!",
+     "owner": "husky"
+    },
+    {
+     "text": "RIOT!",
+     "owner": "husky"
+    },
+    {
+     "text": "BEEP!",
+     "owner": "owl"
+    }
+   ],
+   "scene": "DOS punk PC stage under the red doom moon",
+   "scene_key": "doom_punk",
+   "cast": [
+    "husky",
+    "owl",
+    "puppies",
+    "cat"
+   ],
+   "funny": "C: RUN PUNK.BAT",
+   "recipe": "scene2:doom_punk",
+   "mood": "love",
+   "face": "wink",
+   "drinking": 3,
+   "caption": "PENTIUM PUNK",
+   "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/pentium-punk.png"
   }
  ]
 }
