@@ -1,7 +1,7 @@
 {
  "format": "slave-art-anim-1",
  "version": 2,
- "updated": "2026-12-27T02:17:49+02:00",
+ "updated": "2026-12-27T02:18:43+02:00",
  "loop_s": 8.0,
  "fps": 15,
  "frames": 120,
@@ -1567,6 +1567,95 @@
     }
    },
    "bytes": 1891258
+  },
+  "frozen-falls-20261227-021307-9105": {
+   "slug": "frozen-falls-20261227-021307-9105",
+   "title": "FROZEN FALLS",
+   "kind": "art",
+   "style": "sauna",
+   "scene": "frozen waterfall in the snow",
+   "scene_key": "frozen_falls",
+   "face": "grin",
+   "cast": [
+    "husky",
+    "owl"
+   ],
+   "funny": "THE WATER IS CLOSED",
+   "source": "frozen-falls-20261227-021307-9105.png",
+   "source_width": 512,
+   "source_sha16": "b63d5207642cb4fd",
+   "source_size": 13694,
+   "engine": 2,
+   "recipe": 2,
+   "render_rev": 2,
+   "recipe_name": "scene2:frozen_falls",
+   "loop_s": 8.0,
+   "fps": 15,
+   "frames": 120,
+   "made_at": "2026-12-27T02:18:43+02:00",
+   "seamless": true,
+   "frame0_equals_end": true,
+   "seam_to_step_ratio": 0.132,
+   "seam": {
+    "frames": 120,
+    "frame0_equals_end": true,
+    "seam_diff": 0.2418,
+    "step_diff": 1.8269,
+    "seam_to_step_ratio": 0.132,
+    "seamless": true
+   },
+   "text_count": 8,
+   "texts_loop": true,
+   "sun_moon": "moon",
+   "effects": [
+    "seamless loop",
+    "text pop, bob and fade loop",
+    "moon face blink",
+    "moon glow breathing",
+    "moon slow bob",
+    "moon craters drift",
+    "moon colour breathes",
+    "character bob and breathe",
+    "bottles and cans wobble",
+    "sign text loop",
+    "bubbles pop bob and fade in a loop",
+    "funny line text loop",
+    "sparkles",
+    "notes drift",
+    "scanline sweep",
+    "vignette"
+   ],
+   "files": {
+    "mp4_900": {
+     "name": "frozen-falls-20261227-021307-9105-900.mp4",
+     "bytes": 396649,
+     "mime": "video/mp4",
+     "width": 900,
+     "height": 900
+    },
+    "mp4_512": {
+     "name": "frozen-falls-20261227-021307-9105-512.mp4",
+     "bytes": 225300,
+     "mime": "video/mp4",
+     "width": 512,
+     "height": 512
+    },
+    "webp_512": {
+     "name": "frozen-falls-20261227-021307-9105-320.webp",
+     "bytes": 509026,
+     "mime": "image/webp",
+     "width": 320,
+     "height": 320
+    },
+    "gif": {
+     "name": "frozen-falls-20261227-021307-9105.gif",
+     "bytes": 515544,
+     "mime": "image/gif",
+     "width": 280,
+     "height": 280
+    }
+   },
+   "bytes": 1646519
   }
  }
 }
