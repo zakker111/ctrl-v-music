@@ -1,7 +1,7 @@
 {
  "format": "slave-art-anim-1",
  "version": 2,
- "updated": "2026-12-27T02:19:17+02:00",
+ "updated": "2026-12-27T02:19:49+02:00",
  "loop_s": 8.0,
  "fps": 15,
  "frames": 120,
@@ -1746,6 +1746,95 @@
     }
    },
    "bytes": 2039652
+  },
+  "trail-one-20261227-021307-9107": {
+   "slug": "trail-one-20261227-021307-9107",
+   "title": "TRAIL ONE",
+   "kind": "art",
+   "style": "sauna",
+   "scene": "fatbike on a snowy trail under the moon",
+   "scene_key": "moon_bike",
+   "face": "happy",
+   "cast": [
+    "husky",
+    "puppies"
+   ],
+   "funny": "TWO WHEELS, ONE MOON",
+   "source": "trail-one-20261227-021307-9107.png",
+   "source_width": 512,
+   "source_sha16": "bc91a4d750b4e0e1",
+   "source_size": 15431,
+   "engine": 2,
+   "recipe": 2,
+   "render_rev": 2,
+   "recipe_name": "scene2:moon_bike",
+   "loop_s": 8.0,
+   "fps": 15,
+   "frames": 120,
+   "made_at": "2026-12-27T02:19:49+02:00",
+   "seamless": true,
+   "frame0_equals_end": true,
+   "seam_to_step_ratio": 0.072,
+   "seam": {
+    "frames": 120,
+    "frame0_equals_end": true,
+    "seam_diff": 0.1593,
+    "step_diff": 2.212,
+    "seam_to_step_ratio": 0.072,
+    "seamless": true
+   },
+   "text_count": 7,
+   "texts_loop": true,
+   "sun_moon": "moon",
+   "effects": [
+    "seamless loop",
+    "text pop, bob and fade loop",
+    "moon face blink",
+    "moon glow breathing",
+    "moon slow bob",
+    "moon craters drift",
+    "moon colour breathes",
+    "character bob and breathe",
+    "bottles and cans wobble",
+    "sign text loop",
+    "bubbles pop bob and fade in a loop",
+    "funny line text loop",
+    "sparkles",
+    "notes drift",
+    "scanline sweep",
+    "vignette"
+   ],
+   "files": {
+    "mp4_900": {
+     "name": "trail-one-20261227-021307-9107-900.mp4",
+     "bytes": 441999,
+     "mime": "video/mp4",
+     "width": 900,
+     "height": 900
+    },
+    "mp4_512": {
+     "name": "trail-one-20261227-021307-9107-512.mp4",
+     "bytes": 246771,
+     "mime": "video/mp4",
+     "width": 512,
+     "height": 512
+    },
+    "webp_512": {
+     "name": "trail-one-20261227-021307-9107-320.webp",
+     "bytes": 546900,
+     "mime": "image/webp",
+     "width": 320,
+     "height": 320
+    },
+    "gif": {
+     "name": "trail-one-20261227-021307-9107.gif",
+     "bytes": 537245,
+     "mime": "image/gif",
+     "width": 280,
+     "height": 280
+    }
+   },
+   "bytes": 1772915
   }
  }
 }
