@@ -126,6 +126,17 @@
 @media (prefers-reduced-motion: reduce) { .art-card { transition: none; } .art-card:hover { transform: none; } }
 .art-card { cursor: zoom-in; }
 .art-card:focus-visible { outline: 2px solid #38bdf8; outline-offset: 2px; }
+.art-originals { margin: 26px 0 6px; padding-top: 4px; border-top: 1px solid #2d3650; }
+.art-orig-note { margin: 4px 4px 10px; color: #9aa6bd; font-size: 0.82rem; line-height: 1.4; }
+.art-orig-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 12px; margin: 10px 4px 22px; }
+.art-orig-card { margin: 0; background: #121827; border: 1px solid #2d3650; border-radius: 14px; overflow: hidden; box-shadow: 0 2px 10px rgba(4, 8, 20, 0.35); cursor: zoom-in; transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease; }
+.art-orig-card:hover { border-color: #4b5f8f; box-shadow: 0 8px 22px rgba(56, 189, 248, 0.16); transform: translateY(-2px) rotate(-0.35deg); }
+.art-orig-card:focus-visible { outline: 2px solid #38bdf8; outline-offset: 2px; }
+.art-orig-card .art-media img { display: block; width: 100%; height: auto; aspect-ratio: 1 / 1; image-rendering: pixelated; }
+.art-orig-card figcaption { padding: 8px 10px 10px; font-size: 0.78rem; color: #c7d2e8; line-height: 1.35; }
+.art-orig-card b { display: block; color: #ffffff; font-size: 0.86rem; letter-spacing: 0.04em; margin-bottom: 2px; }
+.art-orig-card span { color: #9aa6bd; }
+@media (prefers-reduced-motion: reduce) { .art-orig-card { transition: none; } .art-orig-card:hover { transform: none; } }
 html.art-lightbox-open, body.art-lightbox-open { overflow: hidden; }
 .art-lightbox { position: fixed; inset: 0; z-index: 9999; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; padding: max(10px, env(safe-area-inset-top)) max(10px, env(safe-area-inset-right)) max(10px, env(safe-area-inset-bottom)) max(10px, env(safe-area-inset-left)); background: rgba(4, 8, 20, 0.94); overscroll-behavior: contain; }
 .art-lightbox[hidden] { display: none; }
@@ -151,6 +162,7 @@ html.art-lightbox-open, body.art-lightbox-open { overflow: hidden; }
   </header>
   <section id="page-text" style="margin:10px 4px 18px;padding:12px 16px;background:linear-gradient(180deg,#1b2131,#141824);border:1px solid #262e42;border-radius:16px">
     <p style="margin:0;color:#eef1f7;font-size:0.98rem;line-height:1.5">New songs first. Then all the art. Then the old songs. Newest first.</p>
+    <p style="margin:6px 0 0;color:#9aa6bd;font-size:0.9rem">Full music video: best bangers play at the bottom of this page.</p>
     <p id="log-link" style="margin:8px 0 0;font-size:0.9rem"><a href="log.html" style="color:#9fe3ff;text-decoration:none;font-weight:700">OPEN LOG PAGE →</a> <span style="color:#9aa6bd">· clean log, short lines, newest first</span></p>
   </section>
   <section id="new-songs" data-ctrlv-section="new-songs">
@@ -591,11 +603,99 @@ html.art-lightbox-open, body.art-lightbox-open { overflow: hidden; }
       <figcaption><b>NIGHT SAUNA</b><span>art · 2026-12-26 · Night Sauna Radio-style pixel art for Night Sauna: night sauna scene; with white husky, little dog pack; calm drinking mood; a big moon with a face; funny line &quot;HOT STEAM, COLD BEER&quot;.</span><em class="art-loop-tag">animated loop 8s</em></figcaption>
     </figure>
   </div>
+
+  <div class="art-originals" id="slave-art-original">
+    <h2 class="section-title">ORIGINAL ART</h2>
+    <p class="art-orig-note">The first artworks we made: the original Night Sauna Radio covers (FIRST ROUND) and the first Slave Art Maker pixel pieces. They stay in their own place, apart from the live Night Sauna gallery above.</p>
+    <div class="art-orig-grid">
+      <figure class="art-orig-card">
+        <div class="art-media">
+          <img src="art/original/cover-front.png" alt="HOPE[A] NUOLI STANDS HIS GROUND original pixel art" loading="lazy" width="3000" height="3000">
+        </div>
+        <figcaption><b>HOPE[A] NUOLI STANDS HIS GROUND</b><span>FRONT · original Night Sauna Radio cover</span></figcaption>
+      </figure>
+      <figure class="art-orig-card">
+        <div class="art-media">
+          <img src="art/original/cover-back.png" alt="THE NERVOUS PACK original pixel art" loading="lazy" width="3000" height="3000">
+        </div>
+        <figcaption><b>THE NERVOUS PACK</b><span>BACK · original Night Sauna Radio cover</span></figcaption>
+      </figure>
+      <figure class="art-orig-card">
+        <div class="art-media">
+          <img src="art/original/cover-wasted.png" alt="EVERYTHING IS ALRIGHT original pixel art" loading="lazy" width="3000" height="3000">
+        </div>
+        <figcaption><b>EVERYTHING IS ALRIGHT</b><span>WASTED · original Night Sauna Radio cover</span></figcaption>
+      </figure>
+      <figure class="art-orig-card">
+        <div class="art-media">
+          <img src="art/original/cover-pack.png" alt="DRUNK AS FUCK original pixel art" loading="lazy" width="3000" height="3000">
+        </div>
+        <figcaption><b>DRUNK AS FUCK</b><span>DRUNK PACK · original Night Sauna Radio cover</span></figcaption>
+      </figure>
+      <figure class="art-orig-card">
+        <div class="art-media">
+          <img src="art/original/cover-passed.png" alt="EVERYONE IS OUT original pixel art" loading="lazy" width="3000" height="3000">
+        </div>
+        <figcaption><b>EVERYONE IS OUT</b><span>PASSED OUT · original Night Sauna Radio cover</span></figcaption>
+      </figure>
+      <figure class="art-orig-card">
+        <div class="art-media">
+          <img src="art/original/cover-lastcall.png" alt="ONE MORE ROUND original pixel art" loading="lazy" width="3000" height="3000">
+        </div>
+        <figcaption><b>ONE MORE ROUND</b><span>LAST CALL · original Night Sauna Radio cover</span></figcaption>
+      </figure>
+      <figure class="art-orig-card">
+        <div class="art-media">
+          <img src="art/original/cover-cat.png" alt="CAT-ASTROPHE original pixel art" loading="lazy" width="3000" height="3000">
+        </div>
+        <figcaption><b>CAT-ASTROPHE</b><span>CAT MENACE · original Night Sauna Radio cover</span></figcaption>
+      </figure>
+      <figure class="art-orig-card">
+        <div class="art-media">
+          <img src="art/original/night-sauna-20261226-151102-5289.png" alt="NIGHT SAUNA original pixel art" loading="lazy" width="512" height="512">
+        </div>
+        <figcaption><b>NIGHT SAUNA</b><span>Legacy early Slave Art Maker piece · 26 Dec 2026</span></figcaption>
+      </figure>
+      <figure class="art-orig-card">
+        <div class="art-media">
+          <img src="art/original/western-chip-western-20261226-151216-0038.png" alt="WESTERN CHIP WESTERN original pixel art" loading="lazy" width="512" height="512">
+        </div>
+        <figcaption><b>WESTERN CHIP WESTERN</b><span>Early Slave Art Maker piece · 26 Dec 2026</span></figcaption>
+      </figure>
+      <figure class="art-orig-card">
+        <div class="art-media">
+          <img src="art/original/keep-mind-retro-20261226-151338-5708.png" alt="KEEP MIND RETRO original pixel art" loading="lazy" width="512" height="512">
+        </div>
+        <figcaption><b>KEEP MIND RETRO</b><span>Early Slave Art Maker piece · 26 Dec 2026</span></figcaption>
+      </figure>
+      <figure class="art-orig-card">
+        <div class="art-media">
+          <img src="art/original/dusty-western-chip-20261226-151344-1286.png" alt="DUSTY WESTERN CHIP original pixel art" loading="lazy" width="512" height="512">
+        </div>
+        <figcaption><b>DUSTY WESTERN CHIP</b><span>Early Slave Art Maker piece · 26 Dec 2026</span></figcaption>
+      </figure>
+      <figure class="art-orig-card">
+        <div class="art-media">
+          <img src="art/original/explore-vibrant-colors-20261226-153405-5226.png" alt="EXPLORE VIBRANT COLORS original pixel art" loading="lazy" width="512" height="512">
+        </div>
+        <figcaption><b>EXPLORE VIBRANT COLORS</b><span>Early Slave Art Maker piece · 26 Dec 2026</span></figcaption>
+      </figure>
+      <figure class="art-orig-card">
+        <div class="art-media">
+          <img src="art/original/elevate-iconic-western-20261226-155407-1623.png" alt="ELEVATE ICONIC WESTERN original pixel art" loading="lazy" width="512" height="512">
+        </div>
+        <figcaption><b>ELEVATE ICONIC WESTERN</b><span>Early Slave Art Maker piece · 26 Dec 2026</span></figcaption>
+      </figure>
+    </div>
+  </div>
+
   <script>
   /* SLAVE-ART-GALLERY-JS */
   (function () {
     var box = document.getElementById('slave-art');
-    if (!box) return;
+    var origBox = document.getElementById('slave-art-original');
+    if (!box && !origBox) return;
+    var boxes = [box, origBox].filter(Boolean);
     var lb = null, lbImg, lbVid, lbTitle, lbMeta, lbClose, savedY = 0, lastCard = null;
     function makeLightbox() {
       if (lb) return;
@@ -683,27 +783,29 @@ html.art-lightbox-open, body.art-lightbox-open { overflow: hidden; }
       window.scrollTo(0, savedY);
       if (lastCard && lastCard.focus) { try { lastCard.focus({ preventScroll: true }); } catch (e) {} }
     }
-    function cardOf(el) { return el && el.closest ? el.closest('figure.art-card') : null; }
-    box.addEventListener('click', function (e) {
-      var card = cardOf(e.target);
-      if (!card) return;
-      e.preventDefault();
-      openLightbox(card);
+    function cardOf(el) { return el && el.closest ? el.closest('figure.art-card, figure.art-orig-card') : null; }
+    boxes.forEach(function (b) {
+      b.addEventListener('click', function (e) {
+        var card = cardOf(e.target);
+        if (!card) return;
+        e.preventDefault();
+        openLightbox(card);
+      });
+      b.addEventListener('keydown', function (e) {
+        if (e.key !== 'Enter' && e.key !== ' ' && e.key !== 'Spacebar') return;
+        var card = cardOf(e.target);
+        if (!card) return;
+        e.preventDefault();
+        openLightbox(card);
+      });
+      Array.prototype.slice.call(b.querySelectorAll('figure.art-card, figure.art-orig-card')).forEach(function (card) {
+        var bb = card.querySelector('figcaption b');
+        card.setAttribute('role', 'button');
+        card.setAttribute('tabindex', '0');
+        card.setAttribute('aria-label', 'Open big art: ' + ((bb && bb.textContent) || 'SLAVE ART'));
+      });
     });
-    box.addEventListener('keydown', function (e) {
-      if (e.key !== 'Enter' && e.key !== ' ' && e.key !== 'Spacebar') return;
-      var card = cardOf(e.target);
-      if (!card) return;
-      e.preventDefault();
-      openLightbox(card);
-    });
-    Array.prototype.slice.call(box.querySelectorAll('figure.art-card')).forEach(function (card) {
-      var b = card.querySelector('figcaption b');
-      card.setAttribute('role', 'button');
-      card.setAttribute('tabindex', '0');
-      card.setAttribute('aria-label', 'Open big art: ' + ((b && b.textContent) || 'SLAVE ART'));
-    });
-    var vids = Array.prototype.slice.call(box.querySelectorAll('video.art-loop'));
+    var vids = box ? Array.prototype.slice.call(box.querySelectorAll('video.art-loop')) : [];
     if (!vids.length) return;
     function still(wrap) {
       if (!wrap) return;
@@ -1174,6 +1276,21 @@ html.art-lightbox-open, body.art-lightbox-open { overflow: hidden; }
 </section>
 </div>
   </section>
+  <!-- CTRLV-VIDEO:1 -->
+  <!-- CTRLV-VIDEO-START -->
+  <section id="video-section" data-ctrlv-section="video-section">
+  <h2 class="section-title" style="margin-top:22px">CTRL-V — best bangers (full music video)</h2>
+  <div style="margin:0 4px;padding:10px;background:linear-gradient(180deg,#1b2131,#141824);border:1px solid #262e42;border-radius:18px">
+    <video id="ctrlv-video" controls playsinline preload="metadata" width="1920" height="1080"
+      poster="video/ctrl-v-best-bangers-poster.jpg"
+      style="display:block;width:100%;height:auto;aspect-ratio:16/9;background:#05070c;border-radius:12px;border:1px solid #2c3650">
+      <source src="video/ctrl-v-best-bangers.mp4" type="video/mp4">
+      <a href="video/ctrl-v-best-bangers.mp4" style="color:#9fe3ff">Open the CTRL-V best bangers video (MP4)</a>
+    </video>
+  </div>
+  <p style="margin:8px 4px 0;color:#9aa6bd;font-size:0.9rem">12 master-rated 4–5 songs back to back · 23 min · AI ALERT intro · 1080p 30 fps · AAC 256k · audio at −14 LUFS · <a href="video/ctrl-v-best-bangers.mp4" style="color:#9fe3ff;text-decoration:none;font-weight:700">OPEN MP4 ↗</a></p>
+  </section>
+  <!-- CTRLV-VIDEO-END -->
 <footer>CTRL-V · MP3 320 kbps · one new song every day · loops best on headphones or a speaker.</footer>
 </main>
 <script>
