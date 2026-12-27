@@ -1,7 +1,7 @@
 {
  "format": "slave-art-anim-1",
  "version": 2,
- "updated": "2026-12-27T01:22:21+02:00",
+ "updated": "2026-12-27T02:13:43+02:00",
  "loop_s": 8.0,
  "fps": 15,
  "frames": 120,
@@ -562,97 +562,6 @@
    },
    "bytes": 1566813
   },
-  "sea-shanty-chip": {
-   "slug": "sea-shanty-chip",
-   "title": "SEA SHANTY CHIP",
-   "kind": "cover",
-   "style": "sauna",
-   "scene": "ice fishing",
-   "scene_key": "ice_fishing",
-   "face": "smug",
-   "cast": [
-    "owl",
-    "cat"
-   ],
-   "funny": "THE FISH ARE DRINKING TOO",
-   "source": "sea-shanty-chip.png",
-   "source_width": 512,
-   "source_sha16": "5b9dc05adcc3bb35",
-   "source_size": 13074,
-   "engine": 2,
-   "recipe": 2,
-   "render_rev": 2,
-   "recipe_name": "scene2:ice_fishing",
-   "loop_s": 8.0,
-   "fps": 15,
-   "frames": 120,
-   "made_at": "2026-12-27T01:19:59+02:00",
-   "seamless": true,
-   "frame0_equals_end": true,
-   "seam_to_step_ratio": 0.765,
-   "seam": {
-    "frames": 120,
-    "frame0_equals_end": true,
-    "seam_diff": 1.0235,
-    "step_diff": 1.3381,
-    "seam_to_step_ratio": 0.765,
-    "seamless": true
-   },
-   "text_count": 9,
-   "texts_loop": true,
-   "sun_moon": "sun",
-   "effects": [
-    "seamless loop",
-    "text pop, bob and fade loop",
-    "sun face blink",
-    "sun glow breathing",
-    "sun slow bob",
-    "sun rays turn",
-    "sun colour breathes",
-    "character bob and breathe",
-    "bottles and cans wobble",
-    "sign text loop",
-    "bubbles pop bob and fade in a loop",
-    "funny line text loop",
-    "ice glints",
-    "fishing float bob",
-    "sparkles",
-    "cold air sway",
-    "scanline sweep",
-    "vignette"
-   ],
-   "files": {
-    "mp4_900": {
-     "name": "sea-shanty-chip-900.mp4",
-     "bytes": 460166,
-     "mime": "video/mp4",
-     "width": 900,
-     "height": 900
-    },
-    "mp4_512": {
-     "name": "sea-shanty-chip-512.mp4",
-     "bytes": 245046,
-     "mime": "video/mp4",
-     "width": 512,
-     "height": 512
-    },
-    "webp_512": {
-     "name": "sea-shanty-chip-320.webp",
-     "bytes": 593300,
-     "mime": "image/webp",
-     "width": 320,
-     "height": 320
-    },
-    "gif": {
-     "name": "sea-shanty-chip.gif",
-     "bytes": 557899,
-     "mime": "image/gif",
-     "width": 280,
-     "height": 280
-    }
-   },
-   "bytes": 1856411
-  },
   "reggae-chip": {
    "slug": "reggae-chip",
    "title": "REGGAE CHIP",
@@ -838,98 +747,6 @@
     }
    },
    "bytes": 1420971
-  },
-  "latin-chip": {
-   "slug": "latin-chip",
-   "title": "LATIN CHIP",
-   "kind": "cover",
-   "style": "sauna",
-   "scene": "day sauna by the lake",
-   "scene_key": "day_lake",
-   "face": "sad",
-   "cast": [
-    "husky",
-    "owl"
-   ],
-   "funny": "SUNNY SIDE UP",
-   "source": "latin-chip.png",
-   "source_width": 512,
-   "source_sha16": "819357b4dc45fc4b",
-   "source_size": 13225,
-   "engine": 2,
-   "recipe": 2,
-   "render_rev": 2,
-   "recipe_name": "scene2:day_lake",
-   "loop_s": 8.0,
-   "fps": 15,
-   "frames": 120,
-   "made_at": "2026-12-27T01:20:18+02:00",
-   "seamless": true,
-   "frame0_equals_end": true,
-   "seam_to_step_ratio": 0.17,
-   "seam": {
-    "frames": 120,
-    "frame0_equals_end": true,
-    "seam_diff": 0.4041,
-    "step_diff": 2.3726,
-    "seam_to_step_ratio": 0.17,
-    "seamless": true
-   },
-   "text_count": 9,
-   "texts_loop": true,
-   "sun_moon": "sun",
-   "effects": [
-    "seamless loop",
-    "text pop, bob and fade loop",
-    "sun face blink",
-    "sun glow breathing",
-    "sun slow bob",
-    "sun rays turn",
-    "sun colour breathes",
-    "character bob and breathe",
-    "bottles and cans wobble",
-    "sign text loop",
-    "bubbles pop bob and fade in a loop",
-    "funny line text loop",
-    "lake ripples",
-    "dock bob",
-    "sparkles",
-    "notes drift",
-    "soft day sway",
-    "scanline sweep",
-    "vignette"
-   ],
-   "files": {
-    "mp4_900": {
-     "name": "latin-chip-900.mp4",
-     "bytes": 463728,
-     "mime": "video/mp4",
-     "width": 900,
-     "height": 900
-    },
-    "mp4_512": {
-     "name": "latin-chip-512.mp4",
-     "bytes": 239328,
-     "mime": "video/mp4",
-     "width": 512,
-     "height": 512
-    },
-    "webp_512": {
-     "name": "latin-chip-320.webp",
-     "bytes": 606744,
-     "mime": "image/webp",
-     "width": 320,
-     "height": 320
-    },
-    "gif": {
-     "name": "latin-chip.gif",
-     "bytes": 549553,
-     "mime": "image/gif",
-     "width": 280,
-     "height": 280
-    }
-   },
-   "bytes": 1859353
   },
   "nervous-pack": {
    "slug": "nervous-pack",
@@ -1394,6 +1211,95 @@
     }
    },
    "bytes": 1867829
+  },
+  "ice-dip-20261227-021307-9101": {
+   "slug": "ice-dip-20261227-021307-9101",
+   "title": "ICE DIP",
+   "kind": "art",
+   "style": "sauna",
+   "scene": "ice swimming hole at night",
+   "scene_key": "ice_swim",
+   "face": "happy",
+   "cast": [
+    "husky",
+    "owl"
+   ],
+   "funny": "COLD DIP, WARM BEER",
+   "source": "ice-dip-20261227-021307-9101.png",
+   "source_width": 512,
+   "source_sha16": "642d0edddb28e6d8",
+   "source_size": 14670,
+   "engine": 2,
+   "recipe": 2,
+   "render_rev": 2,
+   "recipe_name": "scene2:ice_swim",
+   "loop_s": 8.0,
+   "fps": 15,
+   "frames": 120,
+   "made_at": "2026-12-27T02:13:43+02:00",
+   "seamless": true,
+   "frame0_equals_end": true,
+   "seam_to_step_ratio": 0.135,
+   "seam": {
+    "frames": 120,
+    "frame0_equals_end": true,
+    "seam_diff": 0.3126,
+    "step_diff": 2.3199,
+    "seam_to_step_ratio": 0.135,
+    "seamless": true
+   },
+   "text_count": 9,
+   "texts_loop": true,
+   "sun_moon": "moon",
+   "effects": [
+    "seamless loop",
+    "text pop, bob and fade loop",
+    "moon face blink",
+    "moon glow breathing",
+    "moon slow bob",
+    "moon craters drift",
+    "moon colour breathes",
+    "character bob and breathe",
+    "bottles and cans wobble",
+    "sign text loop",
+    "bubbles pop bob and fade in a loop",
+    "funny line text loop",
+    "sparkles",
+    "notes drift",
+    "scanline sweep",
+    "vignette"
+   ],
+   "files": {
+    "mp4_900": {
+     "name": "ice-dip-20261227-021307-9101-900.mp4",
+     "bytes": 440979,
+     "mime": "video/mp4",
+     "width": 900,
+     "height": 900
+    },
+    "mp4_512": {
+     "name": "ice-dip-20261227-021307-9101-512.mp4",
+     "bytes": 253209,
+     "mime": "video/mp4",
+     "width": 512,
+     "height": 512
+    },
+    "webp_512": {
+     "name": "ice-dip-20261227-021307-9101-320.webp",
+     "bytes": 594468,
+     "mime": "image/webp",
+     "width": 320,
+     "height": 320
+    },
+    "gif": {
+     "name": "ice-dip-20261227-021307-9101.gif",
+     "bytes": 591342,
+     "mime": "image/gif",
+     "width": 280,
+     "height": 280
+    }
+   },
+   "bytes": 1879998
   }
  }
 }
