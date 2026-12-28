@@ -1,7 +1,7 @@
 {
  "format": "slave-art-anim-1",
  "version": 2,
- "updated": "2026-12-28T03:21:59+02:00",
+ "updated": "2026-12-28T03:24:28+02:00",
  "loop_s": 8.0,
  "fps": 15,
  "frames": 120,
@@ -30,7 +30,7 @@
    "loop_s": 8.0,
    "fps": 15,
    "frames": 120,
-   "made_at": "2026-12-28T03:17:50+02:00",
+   "made_at": "2026-12-28T03:23:28+02:00",
    "seamless": true,
    "frame0_equals_end": true,
    "seam_to_step_ratio": 0.052,
@@ -72,34 +72,34 @@
    "files": {
     "mp4_900": {
      "name": "night-sauna-20261226-172554-0101-900.mp4",
-     "bytes": 516879,
+     "bytes": 522008,
      "mime": "video/mp4",
      "width": 900,
      "height": 900
     },
     "mp4_512": {
      "name": "night-sauna-20261226-172554-0101-512.mp4",
-     "bytes": 300067,
+     "bytes": 302300,
      "mime": "video/mp4",
      "width": 512,
      "height": 512
     },
     "webp_512": {
      "name": "night-sauna-20261226-172554-0101-320.webp",
-     "bytes": 786984,
+     "bytes": 793028,
      "mime": "image/webp",
      "width": 320,
      "height": 320
     },
     "gif": {
      "name": "night-sauna-20261226-172554-0101.gif",
-     "bytes": 757861,
+     "bytes": 761708,
      "mime": "image/gif",
      "width": 280,
      "height": 280
     }
    },
-   "bytes": 2361791
+   "bytes": 2379044
   },
   "drunk-pack-party-20261226-172554-0303": {
    "slug": "drunk-pack-party-20261226-172554-0303",
@@ -125,16 +125,16 @@
    "loop_s": 8.0,
    "fps": 15,
    "frames": 120,
-   "made_at": "2026-12-28T03:19:57+02:00",
+   "made_at": "2026-12-28T03:23:38+02:00",
    "seamless": true,
    "frame0_equals_end": true,
-   "seam_to_step_ratio": 0.737,
+   "seam_to_step_ratio": 0.821,
    "seam": {
     "frames": 120,
     "frame0_equals_end": true,
-    "seam_diff": 1.3912,
-    "step_diff": 1.8885,
-    "seam_to_step_ratio": 0.737,
+    "seam_diff": 1.5978,
+    "step_diff": 1.9465,
+    "seam_to_step_ratio": 0.821,
     "seamless": true
    },
    "text_count": 8,
@@ -164,34 +164,34 @@
    "files": {
     "mp4_900": {
      "name": "drunk-pack-party-20261226-172554-0303-900.mp4",
-     "bytes": 570138,
+     "bytes": 598306,
      "mime": "video/mp4",
      "width": 900,
      "height": 900
     },
     "mp4_512": {
      "name": "drunk-pack-party-20261226-172554-0303-512.mp4",
-     "bytes": 318665,
+     "bytes": 339318,
      "mime": "video/mp4",
      "width": 512,
      "height": 512
     },
     "webp_512": {
      "name": "drunk-pack-party-20261226-172554-0303-320.webp",
-     "bytes": 862854,
+     "bytes": 910842,
      "mime": "image/webp",
      "width": 320,
      "height": 320
     },
     "gif": {
      "name": "drunk-pack-party-20261226-172554-0303.gif",
-     "bytes": 729782,
+     "bytes": 739286,
      "mime": "image/gif",
      "width": 280,
      "height": 280
     }
    },
-   "bytes": 2481439
+   "bytes": 2587752
   },
   "cat-astrophe-20261226-172555-0404": {
    "slug": "cat-astrophe-20261226-172555-0404",
@@ -217,7 +217,7 @@
    "loop_s": 8.0,
    "fps": 15,
    "frames": 120,
-   "made_at": "2026-12-28T03:21:59+02:00",
+   "made_at": "2026-12-28T03:23:47+02:00",
    "seamless": true,
    "frame0_equals_end": true,
    "seam_to_step_ratio": 0.147,
@@ -256,34 +256,217 @@
    "files": {
     "mp4_900": {
      "name": "cat-astrophe-20261226-172555-0404-900.mp4",
-     "bytes": 425710,
+     "bytes": 426826,
      "mime": "video/mp4",
      "width": 900,
      "height": 900
     },
     "mp4_512": {
      "name": "cat-astrophe-20261226-172555-0404-512.mp4",
-     "bytes": 237274,
+     "bytes": 238303,
      "mime": "video/mp4",
      "width": 512,
      "height": 512
     },
     "webp_512": {
      "name": "cat-astrophe-20261226-172555-0404-320.webp",
-     "bytes": 578890,
+     "bytes": 583564,
      "mime": "image/webp",
      "width": 320,
      "height": 320
     },
     "gif": {
      "name": "cat-astrophe-20261226-172555-0404.gif",
-     "bytes": 695248,
+     "bytes": 688030,
      "mime": "image/gif",
      "width": 280,
      "height": 280
     }
    },
-   "bytes": 1937122
+   "bytes": 1936723
+  },
+  "keep-5-best-20261226-173042-3646": {
+   "slug": "keep-5-best-20261226-173042-3646",
+   "title": "KEEP 5 BEST",
+   "kind": "art",
+   "style": "sauna",
+   "scene": "aurora sky",
+   "scene_key": "aurora_sky",
+   "face": "laugh",
+   "cast": [
+    "husky",
+    "owl"
+   ],
+   "funny": "THE SKY IS DRUNK TOO",
+   "source": "keep-5-best-20261226-173042-3646.png",
+   "source_width": 900,
+   "source_sha16": "5302bb547f696ac1",
+   "source_size": 28216,
+   "engine": 2,
+   "recipe": 2,
+   "render_rev": 3,
+   "recipe_name": "scene2:aurora_sky",
+   "loop_s": 8.0,
+   "fps": 15,
+   "frames": 120,
+   "made_at": "2026-12-28T03:24:05+02:00",
+   "seamless": true,
+   "frame0_equals_end": true,
+   "seam_to_step_ratio": 0.384,
+   "seam": {
+    "frames": 120,
+    "frame0_equals_end": true,
+    "seam_diff": 1.3936,
+    "step_diff": 3.6278,
+    "seam_to_step_ratio": 0.384,
+    "seamless": true
+   },
+   "text_count": 9,
+   "texts_loop": true,
+   "sun_moon": "moon",
+   "effects": [
+    "seamless loop",
+    "text pop, bob and fade loop",
+    "moon face blink",
+    "moon glow breathing",
+    "moon slow bob",
+    "moon craters drift",
+    "moon colour breathes",
+    "character bob and breathe",
+    "bottles and cans wobble",
+    "sign text loop",
+    "bubbles pop bob and fade in a loop",
+    "funny line text loop",
+    "aurora waves moving",
+    "falling snow",
+    "shooting star",
+    "sparkles",
+    "slow sway",
+    "scanline sweep",
+    "vignette"
+   ],
+   "files": {
+    "mp4_900": {
+     "name": "keep-5-best-20261226-173042-3646-900.mp4",
+     "bytes": 634091,
+     "mime": "video/mp4",
+     "width": 900,
+     "height": 900
+    },
+    "mp4_512": {
+     "name": "keep-5-best-20261226-173042-3646-512.mp4",
+     "bytes": 369233,
+     "mime": "video/mp4",
+     "width": 512,
+     "height": 512
+    },
+    "webp_512": {
+     "name": "keep-5-best-20261226-173042-3646-320.webp",
+     "bytes": 999656,
+     "mime": "image/webp",
+     "width": 320,
+     "height": 320
+    },
+    "gif": {
+     "name": "keep-5-best-20261226-173042-3646.gif",
+     "bytes": 706278,
+     "mime": "image/gif",
+     "width": 280,
+     "height": 280
+    }
+   },
+   "bytes": 2709258
+  },
+  "metal-chip": {
+   "slug": "metal-chip",
+   "title": "METAL CHIP",
+   "kind": "cover",
+   "style": "sauna",
+   "scene": "sauna stove",
+   "scene_key": "sauna_stove",
+   "face": "happy",
+   "cast": [
+    "husky",
+    "owl"
+   ],
+   "funny": "THE STOVE IS ANGRY AGAIN",
+   "source": "metal-chip.png",
+   "source_width": 900,
+   "source_sha16": "aa7364e776b32440",
+   "source_size": 16879,
+   "engine": 2,
+   "recipe": 2,
+   "render_rev": 3,
+   "recipe_name": "scene2:sauna_stove",
+   "loop_s": 8.0,
+   "fps": 15,
+   "frames": 120,
+   "made_at": "2026-12-28T03:24:28+02:00",
+   "seamless": true,
+   "frame0_equals_end": true,
+   "seam_to_step_ratio": 0.218,
+   "seam": {
+    "frames": 120,
+    "frame0_equals_end": true,
+    "seam_diff": 0.5035,
+    "step_diff": 2.3068,
+    "seam_to_step_ratio": 0.218,
+    "seamless": true
+   },
+   "text_count": 8,
+   "texts_loop": true,
+   "sun_moon": "moon",
+   "effects": [
+    "seamless loop",
+    "text pop, bob and fade loop",
+    "moon face blink",
+    "moon glow breathing",
+    "moon slow bob",
+    "moon craters drift",
+    "moon colour breathes",
+    "character bob and breathe",
+    "bottles and cans wobble",
+    "sign text loop",
+    "bubbles pop bob and fade in a loop",
+    "funny line text loop",
+    "stove glow and steam",
+    "hot stone embers",
+    "sparkles",
+    "warm sway",
+    "scanline sweep",
+    "vignette"
+   ],
+   "files": {
+    "mp4_900": {
+     "name": "metal-chip-900.mp4",
+     "bytes": 348753,
+     "mime": "video/mp4",
+     "width": 900,
+     "height": 900
+    },
+    "mp4_512": {
+     "name": "metal-chip-512.mp4",
+     "bytes": 206350,
+     "mime": "video/mp4",
+     "width": 512,
+     "height": 512
+    },
+    "webp_512": {
+     "name": "metal-chip-320.webp",
+     "bytes": 505268,
+     "mime": "image/webp",
+     "width": 320,
+     "height": 320
+    },
+    "gif": {
+     "name": "metal-chip.gif",
+     "bytes": 607132,
+     "mime": "image/gif",
+     "width": 280,
+     "height": 280
+    }
+   },
+   "bytes": 1667503
   },
   "fatbike-snowy-trail-20261228-020716-5786": {
    "slug": "fatbike-snowy-trail-20261228-020716-5786",
