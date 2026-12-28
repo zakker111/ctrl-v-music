@@ -1,6 +1,6 @@
 {
  "format": "slave-art-gallery-1",
- "updated": "2026-12-28T22:54:18",
+ "updated": "2026-12-29T00:02:13",
  "arts": [
   {
    "title": "NIGHT SAUNA",
@@ -2747,6 +2747,64 @@
    "drinking": 3,
    "caption": "PSYCHOBILLY REACTOR",
    "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/psychobilly-reactor.png"
+  },
+  {
+   "title": "HIGH-VOLTAGE SKA-PUNK ",
+   "prompt": "HIGH-VOLTAGE SKA-PUNK CHAOS",
+   "date": "2026-12-29",
+   "created": "2026-12-29T00:02:12",
+   "seed": 883888901,
+   "description": "Night Sauna Radio-style pixel cover art for High-Voltage Ska-Punk : inside the sauna scene; with white husky, grey cat; calm drinking mood; a big moon with a face; funny line \"INDOORS IS BETTER\".",
+   "kind": "cover",
+   "source": "master",
+   "auto": false,
+   "file": "high-voltage-ska-punk.png",
+   "width": 900,
+   "height": 900,
+   "style": "sauna",
+   "style_score": 0.8079,
+   "bubble_check": {
+    "ok": true,
+    "count": 3,
+    "issues": []
+   },
+   "bubble_owner_check": {
+    "ok": true,
+    "count": 3,
+    "issues": [],
+    "owners": [
+     "cat",
+     "husky",
+     "husky"
+    ]
+   },
+   "bubbles": [
+    {
+     "text": "MEOW!",
+     "owner": "cat"
+    },
+    {
+     "text": "HIC!",
+     "owner": "husky"
+    },
+    {
+     "text": "HIC!",
+     "owner": "husky"
+    }
+   ],
+   "scene": "inside the sauna",
+   "scene_key": "sauna_inside",
+   "cast": [
+    "husky",
+    "cat"
+   ],
+   "funny": "INDOORS IS BETTER",
+   "recipe": "scene2:sauna_inside",
+   "mood": "calm",
+   "face": "smug",
+   "drinking": 1,
+   "caption": "HIGH-VOLTAGE SKA-PUNK ",
+   "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/high-voltage-ska-punk.png"
   }
  ]
 }
