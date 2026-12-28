@@ -1,6 +1,6 @@
 {
  "format": "slave-art-gallery-1",
- "updated": "2026-12-28T06:22:02",
+ "updated": "2026-12-28T22:50:41",
  "arts": [
   {
    "title": "NIGHT SAUNA",
@@ -2568,6 +2568,69 @@
    "drinking": 3,
    "caption": "DAWN RAIDER",
    "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/dawn-raider.png"
+  },
+  {
+   "title": "TURBO SKANK",
+   "prompt": "Night Sauna Radio-style pixel cover art for Turbo Skank: crowded sauna bench skank pit with steam and flying beer cans scene; with white husky and grey cat; wasted drinking mood; a big moon with a face; funny line \"SKANK NOW, SWEAT LATER\".",
+   "date": "2026-12-28",
+   "created": "2026-12-28T22:50:40",
+   "seed": 7261,
+   "description": "Night Sauna Radio-style pixel cover art for Turbo Skank: last call at the bar scene; with white husky, grey cat; wasted drinking mood; a big moon with a face; funny line \"SKANK NOW, SWEAT LATER\".",
+   "kind": "cover",
+   "source": "master",
+   "auto": false,
+   "file": "turbo-skank.png",
+   "width": 900,
+   "height": 900,
+   "style": "sauna",
+   "style_score": 0.8409,
+   "bubble_check": {
+    "ok": true,
+    "count": 4,
+    "issues": []
+   },
+   "bubble_owner_check": {
+    "ok": true,
+    "count": 4,
+    "issues": [],
+    "owners": [
+     "cat",
+     "husky",
+     "husky",
+     "husky"
+    ]
+   },
+   "bubbles": [
+    {
+     "text": "MEOW!",
+     "owner": "cat"
+    },
+    {
+     "text": "BURP!",
+     "owner": "husky"
+    },
+    {
+     "text": "HIC!",
+     "owner": "husky"
+    },
+    {
+     "text": "HIC!",
+     "owner": "husky"
+    }
+   ],
+   "scene": "last call at the bar",
+   "scene_key": "last_call_bar",
+   "cast": [
+    "husky",
+    "cat"
+   ],
+   "funny": "SKANK NOW, SWEAT LATER",
+   "recipe": "scene2:last_call_bar",
+   "mood": "wild",
+   "face": "laugh",
+   "drinking": 3,
+   "caption": "TURBO SKANK",
+   "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/turbo-skank.png"
   }
  ]
 }
