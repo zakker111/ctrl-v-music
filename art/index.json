@@ -1,6 +1,6 @@
 {
  "format": "slave-art-gallery-1",
- "updated": "2026-12-29T01:08:01",
+ "updated": "2026-12-29T01:45:29",
  "arts": [
   {
    "title": "NIGHT SAUNA",
@@ -3032,6 +3032,69 @@
    "drinking": 1,
    "caption": "COLD THRONE",
    "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/night-snow-castle-20261229-010759-0507.png"
+  },
+  {
+   "title": "NIGHT HOT TUB",
+   "prompt": "a night hot tub in the sauna yard, white husky and grey cat, snow around, funny: PALJU TIME",
+   "date": "2026-12-29",
+   "created": "2026-12-29T01:45:27",
+   "seed": 526611941,
+   "description": "Night Sauna Radio-style pixel art for Night Hot Tub: steaming wooden hot tub at night scene; with white husky, grey cat; tipsy drinking mood; a big moon with a face; funny line \"PALJU TIME\".",
+   "kind": "art",
+   "source": "master",
+   "auto": true,
+   "file": "night-hot-tub-20261229-014527-1941.png",
+   "width": 512,
+   "height": 512,
+   "style": "sauna",
+   "style_score": 0.839,
+   "bubble_check": {
+    "ok": true,
+    "count": 4,
+    "issues": []
+   },
+   "bubble_owner_check": {
+    "ok": true,
+    "count": 4,
+    "issues": [],
+    "owners": [
+     "cat",
+     "husky",
+     "husky",
+     "husky"
+    ]
+   },
+   "bubbles": [
+    {
+     "text": "MEOW!",
+     "owner": "cat"
+    },
+    {
+     "text": "HIC!",
+     "owner": "husky"
+    },
+    {
+     "text": "HIC!",
+     "owner": "husky"
+    },
+    {
+     "text": "HIC!",
+     "owner": "husky"
+    }
+   ],
+   "scene": "steaming wooden hot tub at night",
+   "scene_key": "night_hot_tub",
+   "cast": [
+    "husky",
+    "cat"
+   ],
+   "funny": "PALJU TIME",
+   "recipe": "scene2:night_hot_tub",
+   "mood": "cat",
+   "face": "laugh",
+   "drinking": 2,
+   "caption": "PALJU TIME",
+   "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/night-hot-tub-20261229-014527-1941.png"
   }
  ]
 }
