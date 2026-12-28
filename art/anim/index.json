@@ -1,7 +1,7 @@
 {
  "format": "slave-art-anim-1",
  "version": 2,
- "updated": "2026-12-29T01:08:01+02:00",
+ "updated": "2026-12-29T01:45:29+02:00",
  "loop_s": 8.0,
  "fps": 15,
  "frames": 120,
@@ -4752,6 +4752,99 @@
     }
    },
    "bytes": 1942903
+  },
+  "night-hot-tub-20261229-014527-1941": {
+   "slug": "night-hot-tub-20261229-014527-1941",
+   "title": "NIGHT HOT TUB",
+   "kind": "art",
+   "style": "sauna",
+   "scene": "steaming wooden hot tub at night",
+   "scene_key": "night_hot_tub",
+   "face": "laugh",
+   "cast": [
+    "husky",
+    "cat"
+   ],
+   "funny": "PALJU TIME",
+   "source": "night-hot-tub-20261229-014527-1941.png",
+   "source_width": 512,
+   "source_sha16": "c77878cda1b7fc5c",
+   "source_size": 22254,
+   "engine": 2,
+   "recipe": 2,
+   "render_rev": 3,
+   "recipe_name": "scene2:night_hot_tub",
+   "loop_s": 8.0,
+   "fps": 15,
+   "frames": 120,
+   "made_at": "2026-12-29T01:45:29+02:00",
+   "seamless": true,
+   "frame0_equals_end": true,
+   "seam_to_step_ratio": 0.39,
+   "seam": {
+    "frames": 120,
+    "frame0_equals_end": true,
+    "seam_diff": 1.1986,
+    "step_diff": 3.0761,
+    "seam_to_step_ratio": 0.39,
+    "seamless": true
+   },
+   "text_count": 9,
+   "texts_loop": true,
+   "sun_moon": "moon",
+   "effects": [
+    "seamless loop",
+    "text pop, bob and fade loop",
+    "moon face blink",
+    "moon glow breathing",
+    "moon slow bob",
+    "moon craters drift",
+    "moon colour breathes",
+    "character bob and breathe",
+    "bottles and cans wobble",
+    "sign text loop",
+    "bubbles pop bob and fade in a loop",
+    "funny line text loop",
+    "hot tub steam",
+    "window lamp flicker",
+    "twinkling stars",
+    "shooting star",
+    "fireflies",
+    "sparkles",
+    "scanline sweep",
+    "vignette"
+   ],
+   "files": {
+    "mp4_900": {
+     "name": "night-hot-tub-20261229-014527-1941-900.mp4",
+     "bytes": 465002,
+     "mime": "video/mp4",
+     "width": 900,
+     "height": 900
+    },
+    "mp4_512": {
+     "name": "night-hot-tub-20261229-014527-1941-512.mp4",
+     "bytes": 271331,
+     "mime": "video/mp4",
+     "width": 512,
+     "height": 512
+    },
+    "webp_512": {
+     "name": "night-hot-tub-20261229-014527-1941-320.webp",
+     "bytes": 680750,
+     "mime": "image/webp",
+     "width": 320,
+     "height": 320
+    },
+    "gif": {
+     "name": "night-hot-tub-20261229-014527-1941.gif",
+     "bytes": 610128,
+     "mime": "image/gif",
+     "width": 280,
+     "height": 280
+    }
+   },
+   "bytes": 2027211
   }
  }
 }
