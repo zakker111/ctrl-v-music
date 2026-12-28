@@ -1,7 +1,7 @@
 {
  "format": "slave-art-anim-1",
  "version": 2,
- "updated": "2026-12-29T01:03:07+02:00",
+ "updated": "2026-12-29T01:08:01+02:00",
  "loop_s": 8.0,
  "fps": 15,
  "frames": 120,
@@ -4663,6 +4663,95 @@
     }
    },
    "bytes": 1948390
+  },
+  "night-snow-castle-20261229-010759-0507": {
+   "slug": "night-snow-castle-20261229-010759-0507",
+   "title": "NIGHT SNOW CASTLE",
+   "kind": "art",
+   "style": "sauna",
+   "scene": "snow castle in the moonlight",
+   "scene_key": "snow_castle",
+   "face": "smug",
+   "cast": [
+    "owl",
+    "puppies"
+   ],
+   "funny": "COLD THRONE",
+   "source": "night-snow-castle-20261229-010759-0507.png",
+   "source_width": 512,
+   "source_sha16": "d01d8767c6e7fc4d",
+   "source_size": 20850,
+   "engine": 2,
+   "recipe": 2,
+   "render_rev": 3,
+   "recipe_name": "scene2:snow_castle",
+   "loop_s": 8.0,
+   "fps": 15,
+   "frames": 120,
+   "made_at": "2026-12-29T01:08:01+02:00",
+   "seamless": true,
+   "frame0_equals_end": true,
+   "seam_to_step_ratio": 0.092,
+   "seam": {
+    "frames": 120,
+    "frame0_equals_end": true,
+    "seam_diff": 0.1686,
+    "step_diff": 1.8231,
+    "seam_to_step_ratio": 0.092,
+    "seamless": true
+   },
+   "text_count": 7,
+   "texts_loop": true,
+   "sun_moon": "moon",
+   "effects": [
+    "seamless loop",
+    "text pop, bob and fade loop",
+    "moon face blink",
+    "moon glow breathing",
+    "moon slow bob",
+    "moon craters drift",
+    "moon colour breathes",
+    "character bob and breathe",
+    "bottles and cans wobble",
+    "sign text loop",
+    "bubbles pop bob and fade in a loop",
+    "funny line text loop",
+    "sparkles",
+    "notes drift",
+    "scanline sweep",
+    "vignette"
+   ],
+   "files": {
+    "mp4_900": {
+     "name": "night-snow-castle-20261229-010759-0507-900.mp4",
+     "bytes": 461324,
+     "mime": "video/mp4",
+     "width": 900,
+     "height": 900
+    },
+    "mp4_512": {
+     "name": "night-snow-castle-20261229-010759-0507-512.mp4",
+     "bytes": 264517,
+     "mime": "video/mp4",
+     "width": 512,
+     "height": 512
+    },
+    "webp_512": {
+     "name": "night-snow-castle-20261229-010759-0507-320.webp",
+     "bytes": 597264,
+     "mime": "image/webp",
+     "width": 320,
+     "height": 320
+    },
+    "gif": {
+     "name": "night-snow-castle-20261229-010759-0507.gif",
+     "bytes": 619798,
+     "mime": "image/gif",
+     "width": 280,
+     "height": 280
+    }
+   },
+   "bytes": 1942903
   }
  }
 }
