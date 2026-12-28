@@ -1,6 +1,6 @@
 {
  "format": "slave-art-gallery-1",
- "updated": "2026-12-29T00:02:13",
+ "updated": "2026-12-29T00:03:02",
  "arts": [
   {
    "title": "NIGHT SAUNA",
@@ -2805,6 +2805,59 @@
    "drinking": 1,
    "caption": "HIGH-VOLTAGE SKA-PUNK ",
    "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/high-voltage-ska-punk.png"
+  },
+  {
+   "title": "DRUM AND BASS CHIP",
+   "prompt": "cover art for DRUM AND BASS CHIP, DRUM AND BASS CHIP style, rush, slow mood, A sleepy cat on the roof, munching on a carrot, a white husky sitting in the car, a",
+   "date": "2026-12-29",
+   "created": "2026-12-29T00:02:57",
+   "seed": 106049018,
+   "description": "Night Sauna Radio-style pixel cover art for Drum And Bass Chip: cat on the roof scene; with white husky, grey cat; wasted drinking mood; a big moon with a face; funny line \"THE CAT BROKE THE ROOF\".",
+   "kind": "cover",
+   "source": "auto",
+   "auto": true,
+   "file": "drum-and-bass-chip.png",
+   "width": 512,
+   "height": 512,
+   "style": "sauna",
+   "style_score": 0.8911,
+   "bubble_check": {
+    "ok": true,
+    "count": 4,
+    "issues": []
+   },
+   "bubble_owner_check": {
+    "ok": true,
+    "count": 2,
+    "issues": [],
+    "owners": [
+     "cat",
+     "cat"
+    ]
+   },
+   "bubbles": [
+    {
+     "text": "ZZZ...",
+     "owner": "cat"
+    },
+    {
+     "text": "ZZZ",
+     "owner": "cat"
+    }
+   ],
+   "scene": "cat on the roof",
+   "scene_key": "cat_roof",
+   "cast": [
+    "husky",
+    "cat"
+   ],
+   "funny": "THE CAT BROKE THE ROOF",
+   "recipe": "scene2:cat_roof",
+   "mood": "happy",
+   "face": "laugh",
+   "drinking": 3,
+   "caption": "DRUM AND BASS CHIP",
+   "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/drum-and-bass-chip.png"
   }
  ]
 }
