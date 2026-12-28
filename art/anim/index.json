@@ -1,7 +1,7 @@
 {
  "format": "slave-art-anim-1",
  "version": 2,
- "updated": "2026-12-29T01:45:29+02:00",
+ "updated": "2026-12-29T01:54:40+02:00",
  "loop_s": 8.0,
  "fps": 15,
  "frames": 120,
@@ -4753,6 +4753,99 @@
     }
    },
    "bytes": 2027211
+  },
+  "platformer-happy": {
+   "slug": "platformer-happy",
+   "title": "PLATFORMER HAPPY",
+   "kind": "cover",
+   "style": "sauna",
+   "scene": "steaming wooden hot tub at night",
+   "scene_key": "night_hot_tub",
+   "face": "laugh",
+   "cast": [
+    "puppies",
+    "owl"
+   ],
+   "funny": "HOT TUB, COLD BEER",
+   "source": "platformer-happy.png",
+   "source_width": 512,
+   "source_sha16": "7fd5582583d431aa",
+   "source_size": 20868,
+   "engine": 2,
+   "recipe": 2,
+   "render_rev": 3,
+   "recipe_name": "scene2:night_hot_tub",
+   "loop_s": 8.0,
+   "fps": 15,
+   "frames": 120,
+   "made_at": "2026-12-29T01:54:40+02:00",
+   "seamless": true,
+   "frame0_equals_end": true,
+   "seam_to_step_ratio": 0.43,
+   "seam": {
+    "frames": 120,
+    "frame0_equals_end": true,
+    "seam_diff": 0.4256,
+    "step_diff": 0.9887,
+    "seam_to_step_ratio": 0.43,
+    "seamless": true
+   },
+   "text_count": 8,
+   "texts_loop": true,
+   "sun_moon": "moon",
+   "effects": [
+    "seamless loop",
+    "text pop, bob and fade loop",
+    "moon face blink",
+    "moon glow breathing",
+    "moon slow bob",
+    "moon craters drift",
+    "moon colour breathes",
+    "character bob and breathe",
+    "bottles and cans wobble",
+    "sign text loop",
+    "bubbles pop bob and fade in a loop",
+    "funny line text loop",
+    "hot tub steam",
+    "window lamp flicker",
+    "twinkling stars",
+    "shooting star",
+    "fireflies",
+    "sparkles",
+    "scanline sweep",
+    "vignette"
+   ],
+   "files": {
+    "mp4_900": {
+     "name": "platformer-happy-900.mp4",
+     "bytes": 450781,
+     "mime": "video/mp4",
+     "width": 900,
+     "height": 900
+    },
+    "mp4_512": {
+     "name": "platformer-happy-512.mp4",
+     "bytes": 249596,
+     "mime": "video/mp4",
+     "width": 512,
+     "height": 512
+    },
+    "webp_512": {
+     "name": "platformer-happy-320.webp",
+     "bytes": 627578,
+     "mime": "image/webp",
+     "width": 320,
+     "height": 320
+    },
+    "gif": {
+     "name": "platformer-happy.gif",
+     "bytes": 561136,
+     "mime": "image/gif",
+     "width": 280,
+     "height": 280
+    }
+   },
+   "bytes": 1889091
   }
  }
 }
