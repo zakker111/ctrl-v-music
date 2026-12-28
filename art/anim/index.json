@@ -1,7 +1,7 @@
 {
  "format": "slave-art-anim-1",
  "version": 2,
- "updated": "2026-12-28T02:28:18+02:00",
+ "updated": "2026-12-28T03:17:50+02:00",
  "loop_s": 8.0,
  "fps": 15,
  "frames": 120,
@@ -13,7 +13,7 @@
    "style": "sauna",
    "scene": "night sauna",
    "scene_key": "night_sauna",
-   "face": "smug",
+   "face": "grin",
    "cast": [
     "husky",
     "puppies"
@@ -21,8 +21,8 @@
    "funny": "HOT STEAM, COLD BEER",
    "source": "night-sauna-20261226-172554-0101.png",
    "source_width": 900,
-   "source_sha16": "ea6a38cfa677ab03",
-   "source_size": 29906,
+   "source_sha16": "bdfc0824e2cf6ef9",
+   "source_size": 36787,
    "engine": 2,
    "recipe": 2,
    "render_rev": 3,
@@ -30,19 +30,19 @@
    "loop_s": 8.0,
    "fps": 15,
    "frames": 120,
-   "made_at": "2026-12-27T07:40:11+02:00",
+   "made_at": "2026-12-28T03:17:50+02:00",
    "seamless": true,
    "frame0_equals_end": true,
-   "seam_to_step_ratio": 0.09,
+   "seam_to_step_ratio": 0.052,
    "seam": {
     "frames": 120,
     "frame0_equals_end": true,
-    "seam_diff": 0.3693,
-    "step_diff": 4.0988,
-    "seam_to_step_ratio": 0.09,
+    "seam_diff": 0.2474,
+    "step_diff": 4.7438,
+    "seam_to_step_ratio": 0.052,
     "seamless": true
    },
-   "text_count": 8,
+   "text_count": 7,
    "texts_loop": true,
    "sun_moon": "moon",
    "effects": [
@@ -72,126 +72,34 @@
    "files": {
     "mp4_900": {
      "name": "night-sauna-20261226-172554-0101-900.mp4",
-     "bytes": 457920,
+     "bytes": 516879,
      "mime": "video/mp4",
      "width": 900,
      "height": 900
     },
     "mp4_512": {
      "name": "night-sauna-20261226-172554-0101-512.mp4",
-     "bytes": 265819,
+     "bytes": 300067,
      "mime": "video/mp4",
      "width": 512,
      "height": 512
     },
     "webp_512": {
      "name": "night-sauna-20261226-172554-0101-320.webp",
-     "bytes": 712008,
+     "bytes": 786984,
      "mime": "image/webp",
      "width": 320,
      "height": 320
     },
     "gif": {
      "name": "night-sauna-20261226-172554-0101.gif",
-     "bytes": 714669,
+     "bytes": 757861,
      "mime": "image/gif",
      "width": 280,
      "height": 280
     }
    },
-   "bytes": 2150416
-  },
-  "drunk-pack-party-20261226-172554-0303": {
-   "slug": "drunk-pack-party-20261226-172554-0303",
-   "title": "DRUNK PACK PARTY",
-   "kind": "art",
-   "style": "sauna",
-   "scene": "snow fight",
-   "scene_key": "snow_fight",
-   "face": "laugh",
-   "cast": [
-    "puppies",
-    "cat"
-   ],
-   "funny": "SNOWBALLS AND BEER",
-   "source": "drunk-pack-party-20261226-172554-0303.png",
-   "source_width": 900,
-   "source_sha16": "015a72439fd0a460",
-   "source_size": 20814,
-   "engine": 2,
-   "recipe": 2,
-   "render_rev": 3,
-   "recipe_name": "scene2:snow_fight",
-   "loop_s": 8.0,
-   "fps": 15,
-   "frames": 120,
-   "made_at": "2026-12-27T07:40:22+02:00",
-   "seamless": true,
-   "frame0_equals_end": true,
-   "seam_to_step_ratio": 0.721,
-   "seam": {
-    "frames": 120,
-    "frame0_equals_end": true,
-    "seam_diff": 1.4113,
-    "step_diff": 1.9574,
-    "seam_to_step_ratio": 0.721,
-    "seamless": true
-   },
-   "text_count": 9,
-   "texts_loop": true,
-   "sun_moon": "sun",
-   "effects": [
-    "seamless loop",
-    "text pop, bob and fade loop",
-    "sun face blink",
-    "sun glow breathing",
-    "sun slow bob",
-    "sun rays turn",
-    "sun colour breathes",
-    "character bob and breathe",
-    "bottles and cans wobble",
-    "sign text loop",
-    "bubbles pop bob and fade in a loop",
-    "funny line text loop",
-    "flying snowballs",
-    "falling snow",
-    "snow splats",
-    "sparkles",
-    "fast snow sway",
-    "scanline sweep",
-    "vignette"
-   ],
-   "files": {
-    "mp4_900": {
-     "name": "drunk-pack-party-20261226-172554-0303-900.mp4",
-     "bytes": 538132,
-     "mime": "video/mp4",
-     "width": 900,
-     "height": 900
-    },
-    "mp4_512": {
-     "name": "drunk-pack-party-20261226-172554-0303-512.mp4",
-     "bytes": 305344,
-     "mime": "video/mp4",
-     "width": 512,
-     "height": 512
-    },
-    "webp_512": {
-     "name": "drunk-pack-party-20261226-172554-0303-320.webp",
-     "bytes": 809722,
-     "mime": "image/webp",
-     "width": 320,
-     "height": 320
-    },
-    "gif": {
-     "name": "drunk-pack-party-20261226-172554-0303.gif",
-     "bytes": 718710,
-     "mime": "image/gif",
-     "width": 280,
-     "height": 280
-    }
-   },
-   "bytes": 2371908
+   "bytes": 2361791
   },
   "cat-astrophe-20261226-172555-0404": {
    "slug": "cat-astrophe-20261226-172555-0404",

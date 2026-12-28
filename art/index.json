@@ -1,14 +1,14 @@
 {
  "format": "slave-art-gallery-1",
- "updated": "2026-12-28T02:28:17",
+ "updated": "2026-12-28T03:17:24",
  "arts": [
   {
    "title": "NIGHT SAUNA",
    "prompt": "a night sauna, white husky mascot and dog pack, beer and HIC! bubbles, full moon",
    "date": "2026-12-26",
    "created": "2026-12-26T17:25:54",
-   "seed": 101,
-   "description": "Night Sauna Radio-style pixel art for Night Sauna: night sauna scene; with white husky, little dog pack; calm drinking mood; a big moon with a face; funny line \"HOT STEAM, COLD BEER\".",
+   "seed": 3168249339,
+   "description": "Night Sauna Radio-style pixel art for Night Sauna: night sauna scene; with white husky, little dog pack; tipsy drinking mood; a big moon with a face; funny line \"HOT STEAM, COLD BEER\".",
    "kind": "art",
    "source": "master",
    "auto": true,
@@ -16,18 +16,17 @@
    "width": 900,
    "height": 900,
    "style": "sauna",
-   "style_score": 0.8446,
+   "style_score": 0.8426,
    "bubble_check": {
     "ok": true,
-    "count": 20,
+    "count": 7,
     "issues": []
    },
    "bubble_owner_check": {
     "ok": true,
-    "count": 3,
+    "count": 2,
     "issues": [],
     "owners": [
-     "husky",
      "husky",
      "husky"
     ]
@@ -35,10 +34,6 @@
    "bubbles": [
     {
      "text": "HIC!",
-     "owner": "husky"
-    },
-    {
-     "text": "CHEERS!",
      "owner": "husky"
     },
     {
@@ -54,19 +49,19 @@
    ],
    "funny": "HOT STEAM, COLD BEER",
    "recipe": "scene2:night_sauna",
-   "mood": "calm",
-   "face": "smug",
-   "drinking": 1,
-   "caption": "SLOW NIGHT",
+   "mood": "wild",
+   "face": "grin",
+   "drinking": 2,
+   "caption": "ALL NIGHT LONG",
    "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/night-sauna-20261226-172554-0101.png",
-   "rerendered": "2026-12-27T07:33:17"
+   "rerendered": "2026-12-28T03:16:38"
   },
   {
    "title": "DRUNK PACK PARTY",
    "prompt": "snow fight in the snow, wild dog pack and cat, drunk, BURP! HIC! bubbles, funny: \"SNOWBALLS AND BEER\"",
    "date": "2026-12-26",
    "created": "2026-12-26T23:02:38",
-   "seed": 26023,
+   "seed": 160684185,
    "description": "Day Sauna Radio-style pixel art for Drunk Pack Party: snow fight scene; with little dog pack, grey cat; wasted drinking mood; a big sun with a face; funny line \"SNOWBALLS AND BEER\".",
    "kind": "art",
    "source": "master",
@@ -75,10 +70,10 @@
    "width": 900,
    "height": 900,
    "style": "sauna",
-   "style_score": 0.5514,
+   "style_score": 0.5413,
    "bubble_check": {
     "ok": true,
-    "count": 22,
+    "count": 0,
     "issues": []
    },
    "bubble_owner_check": {
@@ -123,7 +118,7 @@
    "drinking": 3,
    "caption": "SNOWBALLS AND BEER",
    "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/drunk-pack-party-20261226-172554-0303.png",
-   "rerendered": "2026-12-27T07:33:18"
+   "rerendered": "2026-12-28T03:17:24"
   },
   {
    "title": "CAT-ASTROPHE",
