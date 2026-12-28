@@ -1,7 +1,7 @@
 {
  "format": "slave-art-anim-1",
  "version": 2,
- "updated": "2026-12-28T03:29:14+02:00",
+ "updated": "2026-12-28T03:33:08+02:00",
  "loop_s": 8.0,
  "fps": 15,
  "frames": 120,
@@ -284,98 +284,6 @@
     }
    },
    "bytes": 1936723
-  },
-  "keep-5-best-20261226-173042-3646": {
-   "slug": "keep-5-best-20261226-173042-3646",
-   "title": "KEEP 5 BEST",
-   "kind": "art",
-   "style": "sauna",
-   "scene": "aurora sky",
-   "scene_key": "aurora_sky",
-   "face": "laugh",
-   "cast": [
-    "husky",
-    "owl"
-   ],
-   "funny": "THE SKY IS DRUNK TOO",
-   "source": "keep-5-best-20261226-173042-3646.png",
-   "source_width": 900,
-   "source_sha16": "5302bb547f696ac1",
-   "source_size": 28216,
-   "engine": 2,
-   "recipe": 2,
-   "render_rev": 3,
-   "recipe_name": "scene2:aurora_sky",
-   "loop_s": 8.0,
-   "fps": 15,
-   "frames": 120,
-   "made_at": "2026-12-28T03:24:05+02:00",
-   "seamless": true,
-   "frame0_equals_end": true,
-   "seam_to_step_ratio": 0.384,
-   "seam": {
-    "frames": 120,
-    "frame0_equals_end": true,
-    "seam_diff": 1.3936,
-    "step_diff": 3.6278,
-    "seam_to_step_ratio": 0.384,
-    "seamless": true
-   },
-   "text_count": 9,
-   "texts_loop": true,
-   "sun_moon": "moon",
-   "effects": [
-    "seamless loop",
-    "text pop, bob and fade loop",
-    "moon face blink",
-    "moon glow breathing",
-    "moon slow bob",
-    "moon craters drift",
-    "moon colour breathes",
-    "character bob and breathe",
-    "bottles and cans wobble",
-    "sign text loop",
-    "bubbles pop bob and fade in a loop",
-    "funny line text loop",
-    "aurora waves moving",
-    "falling snow",
-    "shooting star",
-    "sparkles",
-    "slow sway",
-    "scanline sweep",
-    "vignette"
-   ],
-   "files": {
-    "mp4_900": {
-     "name": "keep-5-best-20261226-173042-3646-900.mp4",
-     "bytes": 634091,
-     "mime": "video/mp4",
-     "width": 900,
-     "height": 900
-    },
-    "mp4_512": {
-     "name": "keep-5-best-20261226-173042-3646-512.mp4",
-     "bytes": 369233,
-     "mime": "video/mp4",
-     "width": 512,
-     "height": 512
-    },
-    "webp_512": {
-     "name": "keep-5-best-20261226-173042-3646-320.webp",
-     "bytes": 999656,
-     "mime": "image/webp",
-     "width": 320,
-     "height": 320
-    },
-    "gif": {
-     "name": "keep-5-best-20261226-173042-3646.gif",
-     "bytes": 706278,
-     "mime": "image/gif",
-     "width": 280,
-     "height": 280
-    }
-   },
-   "bytes": 2709258
   },
   "funk-chip": {
    "slug": "funk-chip",
@@ -2829,6 +2737,664 @@
     }
    },
    "bytes": 1456047
+  },
+  "latin-chip": {
+   "slug": "latin-chip",
+   "title": "LATIN CHIP",
+   "kind": "cover",
+   "style": "sauna",
+   "scene": "day sauna by the lake",
+   "scene_key": "day_lake",
+   "face": "happy",
+   "cast": [
+    "owl",
+    "puppies"
+   ],
+   "funny": "FIESTA ON THE BLANKET",
+   "source": "latin-chip.png",
+   "source_width": 900,
+   "source_sha16": "3701fb80d79ce9af",
+   "source_size": 20657,
+   "engine": 2,
+   "recipe": 2,
+   "render_rev": 3,
+   "recipe_name": "scene2:day_lake",
+   "loop_s": 8.0,
+   "fps": 15,
+   "frames": 120,
+   "made_at": "2026-12-28T03:29:25+02:00",
+   "seamless": true,
+   "frame0_equals_end": true,
+   "seam_to_step_ratio": 0.246,
+   "seam": {
+    "frames": 120,
+    "frame0_equals_end": true,
+    "seam_diff": 0.4163,
+    "step_diff": 1.6932,
+    "seam_to_step_ratio": 0.246,
+    "seamless": true
+   },
+   "text_count": 9,
+   "texts_loop": true,
+   "sun_moon": "sun",
+   "effects": [
+    "seamless loop",
+    "text pop, bob and fade loop",
+    "sun face blink",
+    "sun glow breathing",
+    "sun slow bob",
+    "sun rays turn",
+    "sun colour breathes",
+    "character bob and breathe",
+    "bottles and cans wobble",
+    "sign text loop",
+    "bubbles pop bob and fade in a loop",
+    "funny line text loop",
+    "lake ripples",
+    "dock bob",
+    "sparkles",
+    "notes drift",
+    "soft day sway",
+    "scanline sweep",
+    "vignette"
+   ],
+   "files": {
+    "mp4_900": {
+     "name": "latin-chip-900.mp4",
+     "bytes": 496306,
+     "mime": "video/mp4",
+     "width": 900,
+     "height": 900
+    },
+    "mp4_512": {
+     "name": "latin-chip-512.mp4",
+     "bytes": 260508,
+     "mime": "video/mp4",
+     "width": 512,
+     "height": 512
+    },
+    "webp_512": {
+     "name": "latin-chip-320.webp",
+     "bytes": 654550,
+     "mime": "image/webp",
+     "width": 320,
+     "height": 320
+    },
+    "gif": {
+     "name": "latin-chip.gif",
+     "bytes": 501304,
+     "mime": "image/gif",
+     "width": 280,
+     "height": 280
+    }
+   },
+   "bytes": 1912668
+  },
+  "drill-chip": {
+   "slug": "drill-chip",
+   "title": "DRILL CHIP",
+   "kind": "cover",
+   "style": "sauna",
+   "scene": "aurora sky",
+   "scene_key": "aurora_sky",
+   "face": "happy",
+   "cast": [
+    "owl",
+    "puppies"
+   ],
+   "funny": "DRILL ON THE DECK",
+   "source": "drill-chip.png",
+   "source_width": 900,
+   "source_sha16": "5afb948c889f389f",
+   "source_size": 25656,
+   "engine": 2,
+   "recipe": 2,
+   "render_rev": 3,
+   "recipe_name": "scene2:aurora_sky",
+   "loop_s": 8.0,
+   "fps": 15,
+   "frames": 120,
+   "made_at": "2026-12-28T03:29:35+02:00",
+   "seamless": true,
+   "frame0_equals_end": true,
+   "seam_to_step_ratio": 0.506,
+   "seam": {
+    "frames": 120,
+    "frame0_equals_end": true,
+    "seam_diff": 1.3719,
+    "step_diff": 2.7126,
+    "seam_to_step_ratio": 0.506,
+    "seamless": true
+   },
+   "text_count": 8,
+   "texts_loop": true,
+   "sun_moon": "moon",
+   "effects": [
+    "seamless loop",
+    "text pop, bob and fade loop",
+    "moon face blink",
+    "moon glow breathing",
+    "moon slow bob",
+    "moon craters drift",
+    "moon colour breathes",
+    "character bob and breathe",
+    "bottles and cans wobble",
+    "sign text loop",
+    "bubbles pop bob and fade in a loop",
+    "funny line text loop",
+    "aurora waves moving",
+    "falling snow",
+    "shooting star",
+    "sparkles",
+    "slow sway",
+    "scanline sweep",
+    "vignette"
+   ],
+   "files": {
+    "mp4_900": {
+     "name": "drill-chip-900.mp4",
+     "bytes": 617159,
+     "mime": "video/mp4",
+     "width": 900,
+     "height": 900
+    },
+    "mp4_512": {
+     "name": "drill-chip-512.mp4",
+     "bytes": 347490,
+     "mime": "video/mp4",
+     "width": 512,
+     "height": 512
+    },
+    "webp_512": {
+     "name": "drill-chip-320.webp",
+     "bytes": 951258,
+     "mime": "image/webp",
+     "width": 320,
+     "height": 320
+    },
+    "gif": {
+     "name": "drill-chip.gif",
+     "bytes": 742940,
+     "mime": "image/gif",
+     "width": 280,
+     "height": 280
+    }
+   },
+   "bytes": 2658847
+  },
+  "jalka-kylby": {
+   "slug": "jalka-kylby",
+   "title": "JALKA KYLBY",
+   "kind": "cover",
+   "style": "sauna",
+   "scene": "owl leg bath in the sauna with a puking moon",
+   "scene_key": "jalka_kylpy",
+   "face": "smug",
+   "cast": [
+    "owl",
+    "cat"
+   ],
+   "funny": "LEGS IN, BEER UP",
+   "source": "jalka-kylby.png",
+   "source_width": 900,
+   "source_sha16": "26360a62ea8ff2fc",
+   "source_size": 19439,
+   "engine": 2,
+   "recipe": 2,
+   "render_rev": 3,
+   "recipe_name": "scene2:jalka_kylpy",
+   "loop_s": 8.0,
+   "fps": 15,
+   "frames": 120,
+   "made_at": "2026-12-28T03:29:45+02:00",
+   "seamless": true,
+   "frame0_equals_end": true,
+   "seam_to_step_ratio": 0.401,
+   "seam": {
+    "frames": 120,
+    "frame0_equals_end": true,
+    "seam_diff": 0.5716,
+    "step_diff": 1.4243,
+    "seam_to_step_ratio": 0.401,
+    "seamless": true
+   },
+   "text_count": 11,
+   "texts_loop": true,
+   "sun_moon": "moon",
+   "effects": [
+    "seamless loop",
+    "text pop, bob and fade loop",
+    "moon face blink",
+    "moon glow breathing",
+    "moon slow bob",
+    "moon craters drift",
+    "moon colour breathes",
+    "character bob and breathe",
+    "bottles and cans wobble",
+    "sign text loop",
+    "bubbles pop bob and fade in a loop",
+    "funny line text loop",
+    "steam puffs from hot sauna rocks",
+    "rock embers",
+    "moon puke drip and blink",
+    "tub water ripples",
+    "warm sauna sway",
+    "scanline sweep",
+    "vignette"
+   ],
+   "files": {
+    "mp4_900": {
+     "name": "jalka-kylby-900.mp4",
+     "bytes": 403912,
+     "mime": "video/mp4",
+     "width": 900,
+     "height": 900
+    },
+    "mp4_512": {
+     "name": "jalka-kylby-512.mp4",
+     "bytes": 234336,
+     "mime": "video/mp4",
+     "width": 512,
+     "height": 512
+    },
+    "webp_512": {
+     "name": "jalka-kylby-320.webp",
+     "bytes": 585482,
+     "mime": "image/webp",
+     "width": 320,
+     "height": 320
+    },
+    "gif": {
+     "name": "jalka-kylby.gif",
+     "bytes": 553258,
+     "mime": "image/gif",
+     "width": 280,
+     "height": 280
+    }
+   },
+   "bytes": 1776988
+  },
+  "pixel-paradise": {
+   "slug": "pixel-paradise",
+   "title": "PIXEL PARADISE",
+   "kind": "cover",
+   "style": "sauna",
+   "scene": "pixel dance floor under the disco moon",
+   "scene_key": "pixel_paradise",
+   "face": "happy",
+   "cast": [
+    "husky",
+    "owl"
+   ],
+   "funny": "ONE MORE DROP",
+   "source": "pixel-paradise.png",
+   "source_width": 900,
+   "source_sha16": "886b6dfcc3c6f270",
+   "source_size": 28909,
+   "engine": 2,
+   "recipe": 2,
+   "render_rev": 3,
+   "recipe_name": "scene2:pixel_paradise",
+   "loop_s": 8.0,
+   "fps": 15,
+   "frames": 120,
+   "made_at": "2026-12-28T03:29:53+02:00",
+   "seamless": true,
+   "frame0_equals_end": true,
+   "seam_to_step_ratio": 0.676,
+   "seam": {
+    "frames": 120,
+    "frame0_equals_end": true,
+    "seam_diff": 1.8141,
+    "step_diff": 2.6825,
+    "seam_to_step_ratio": 0.676,
+    "seamless": true
+   },
+   "text_count": 10,
+   "texts_loop": true,
+   "sun_moon": "moon",
+   "effects": [
+    "seamless loop",
+    "text pop, bob and fade loop",
+    "moon face blink",
+    "moon glow breathing",
+    "moon slow bob",
+    "moon craters drift",
+    "moon colour breathes",
+    "character bob and breathe",
+    "bottles and cans wobble",
+    "sign text loop",
+    "bubbles pop bob and fade in a loop",
+    "funny line text loop",
+    "disco ball glints",
+    "laser sweep",
+    "dance floor light pulses",
+    "speaker thump",
+    "notes drift",
+    "party hip sway",
+    "scanline sweep",
+    "vignette"
+   ],
+   "files": {
+    "mp4_900": {
+     "name": "pixel-paradise-900.mp4",
+     "bytes": 517358,
+     "mime": "video/mp4",
+     "width": 900,
+     "height": 900
+    },
+    "mp4_512": {
+     "name": "pixel-paradise-512.mp4",
+     "bytes": 308449,
+     "mime": "video/mp4",
+     "width": 512,
+     "height": 512
+    },
+    "webp_512": {
+     "name": "pixel-paradise-320.webp",
+     "bytes": 782300,
+     "mime": "image/webp",
+     "width": 320,
+     "height": 320
+    },
+    "gif": {
+     "name": "pixel-paradise.gif",
+     "bytes": 624292,
+     "mime": "image/gif",
+     "width": 280,
+     "height": 280
+    }
+   },
+   "bytes": 2232399
+  },
+  "space-shooter": {
+   "slug": "space-shooter",
+   "title": "SPACE SHOOTER",
+   "kind": "cover",
+   "style": "sauna",
+   "scene": "aurora sky",
+   "scene_key": "aurora_sky",
+   "face": "smug",
+   "cast": [
+    "husky",
+    "puppies"
+   ],
+   "funny": "SHOOT THE STARS, SIP THE BEER",
+   "source": "space-shooter.png",
+   "source_width": 900,
+   "source_sha16": "13e19a4dba6187e5",
+   "source_size": 27077,
+   "engine": 2,
+   "recipe": 2,
+   "render_rev": 3,
+   "recipe_name": "scene2:aurora_sky",
+   "loop_s": 8.0,
+   "fps": 15,
+   "frames": 120,
+   "made_at": "2026-12-28T03:30:02+02:00",
+   "seamless": true,
+   "frame0_equals_end": true,
+   "seam_to_step_ratio": 0.31,
+   "seam": {
+    "frames": 120,
+    "frame0_equals_end": true,
+    "seam_diff": 1.0561,
+    "step_diff": 3.4102,
+    "seam_to_step_ratio": 0.31,
+    "seamless": true
+   },
+   "text_count": 8,
+   "texts_loop": true,
+   "sun_moon": "moon",
+   "effects": [
+    "seamless loop",
+    "text pop, bob and fade loop",
+    "moon face blink",
+    "moon glow breathing",
+    "moon slow bob",
+    "moon craters drift",
+    "moon colour breathes",
+    "character bob and breathe",
+    "bottles and cans wobble",
+    "sign text loop",
+    "bubbles pop bob and fade in a loop",
+    "funny line text loop",
+    "aurora waves moving",
+    "falling snow",
+    "shooting star",
+    "sparkles",
+    "slow sway",
+    "scanline sweep",
+    "vignette"
+   ],
+   "files": {
+    "mp4_900": {
+     "name": "space-shooter-900.mp4",
+     "bytes": 624513,
+     "mime": "video/mp4",
+     "width": 900,
+     "height": 900
+    },
+    "mp4_512": {
+     "name": "space-shooter-512.mp4",
+     "bytes": 353180,
+     "mime": "video/mp4",
+     "width": 512,
+     "height": 512
+    },
+    "webp_512": {
+     "name": "space-shooter-320.webp",
+     "bytes": 962734,
+     "mime": "image/webp",
+     "width": 320,
+     "height": 320
+    },
+    "gif": {
+     "name": "space-shooter.gif",
+     "bytes": 728038,
+     "mime": "image/gif",
+     "width": 280,
+     "height": 280
+    }
+   },
+   "bytes": 2668465
+  },
+  "pentium-punk": {
+   "slug": "pentium-punk",
+   "title": "PENTIUM PUNK",
+   "kind": "cover",
+   "style": "sauna",
+   "scene": "DOS punk PC stage under the red doom moon",
+   "scene_key": "doom_punk",
+   "face": "wink",
+   "cast": [
+    "husky",
+    "owl"
+   ],
+   "funny": "C: RUN PUNK.BAT",
+   "source": "pentium-punk.png",
+   "source_width": 900,
+   "source_sha16": "5f2181c522773a97",
+   "source_size": 23994,
+   "engine": 2,
+   "recipe": 2,
+   "render_rev": 3,
+   "recipe_name": "scene2:doom_punk",
+   "loop_s": 8.0,
+   "fps": 15,
+   "frames": 120,
+   "made_at": "2026-12-28T03:30:13+02:00",
+   "seamless": true,
+   "frame0_equals_end": true,
+   "seam_to_step_ratio": 0.449,
+   "seam": {
+    "frames": 120,
+    "frame0_equals_end": true,
+    "seam_diff": 1.2984,
+    "step_diff": 2.892,
+    "seam_to_step_ratio": 0.449,
+    "seamless": true
+   },
+   "text_count": 9,
+   "texts_loop": true,
+   "sun_moon": "moon",
+   "effects": [
+    "seamless loop",
+    "text pop, bob and fade loop",
+    "moon face blink",
+    "moon glow breathing",
+    "moon slow bob",
+    "moon craters drift",
+    "moon colour breathes",
+    "character bob and breathe",
+    "bottles and cans wobble",
+    "sign text loop",
+    "bubbles pop bob and fade in a loop",
+    "funny line text loop",
+    "CRT screen glow and scan sweep",
+    "PC speaker sound waves",
+    "falling snow",
+    "twinkling stars",
+    "chimney smoke",
+    "notes drift",
+    "punk pogo sway",
+    "scanline sweep",
+    "vignette"
+   ],
+   "files": {
+    "mp4_900": {
+     "name": "pentium-punk-900.mp4",
+     "bytes": 537759,
+     "mime": "video/mp4",
+     "width": 900,
+     "height": 900
+    },
+    "mp4_512": {
+     "name": "pentium-punk-512.mp4",
+     "bytes": 299217,
+     "mime": "video/mp4",
+     "width": 512,
+     "height": 512
+    },
+    "webp_512": {
+     "name": "pentium-punk-320.webp",
+     "bytes": 813826,
+     "mime": "image/webp",
+     "width": 320,
+     "height": 320
+    },
+    "gif": {
+     "name": "pentium-punk.gif",
+     "bytes": 667947,
+     "mime": "image/gif",
+     "width": 280,
+     "height": 280
+    }
+   },
+   "bytes": 2318749
+  },
+  "comet-sauna-20261227-085910-1227": {
+   "slug": "comet-sauna-20261227-085910-1227",
+   "title": "COMET SAUNA",
+   "kind": "art",
+   "style": "sauna",
+   "scene": "comet sauna riding through deep space",
+   "scene_key": "comet_sauna",
+   "face": "laugh",
+   "cast": [
+    "husky",
+    "owl"
+   ],
+   "funny": "ZERO G, FULL STEAM",
+   "source": "comet-sauna-20261227-085910-1227.png",
+   "source_width": 900,
+   "source_sha16": "96193b977dd4d030",
+   "source_size": 29117,
+   "engine": 2,
+   "recipe": 2,
+   "render_rev": 3,
+   "recipe_name": "scene2:comet_sauna",
+   "loop_s": 8.0,
+   "fps": 15,
+   "frames": 120,
+   "made_at": "2026-12-28T03:30:23+02:00",
+   "seamless": true,
+   "frame0_equals_end": true,
+   "seam_to_step_ratio": 0.758,
+   "seam": {
+    "frames": 120,
+    "frame0_equals_end": true,
+    "seam_diff": 2.8746,
+    "step_diff": 3.7906,
+    "seam_to_step_ratio": 0.758,
+    "seamless": true
+   },
+   "text_count": 8,
+   "texts_loop": true,
+   "sun_moon": "moon",
+   "effects": [
+    "seamless loop",
+    "text pop, bob and fade loop",
+    "moon face blink",
+    "moon glow breathing",
+    "moon slow bob",
+    "moon craters drift",
+    "moon colour breathes",
+    "character bob and breathe",
+    "bottles and cans wobble",
+    "sign text loop",
+    "bubbles pop bob and fade in a loop",
+    "funny line text loop",
+    "nebula drift parallax",
+    "drifting ice chunks",
+    "far dust parallax",
+    "spiral galaxy glints",
+    "planet ring glints",
+    "comet tail particles",
+    "lightning strikes",
+    "zero-g floating sauna gear",
+    "glowing hot spring pool",
+    "rising pool bubbles",
+    "chimney smoke",
+    "pool steam",
+    "space motes",
+    "twinkling stars",
+    "shooting star",
+    "notes drift",
+    "scanline sweep",
+    "vignette"
+   ],
+   "files": {
+    "mp4_900": {
+     "name": "comet-sauna-20261227-085910-1227-900.mp4",
+     "bytes": 596555,
+     "mime": "video/mp4",
+     "width": 900,
+     "height": 900
+    },
+    "mp4_512": {
+     "name": "comet-sauna-20261227-085910-1227-512.mp4",
+     "bytes": 351771,
+     "mime": "video/mp4",
+     "width": 512,
+     "height": 512
+    },
+    "webp_512": {
+     "name": "comet-sauna-20261227-085910-1227-320.webp",
+     "bytes": 896202,
+     "mime": "image/webp",
+     "width": 320,
+     "height": 320
+    },
+    "gif": {
+     "name": "comet-sauna-20261227-085910-1227.gif",
+     "bytes": 735834,
+     "mime": "image/gif",
+     "width": 280,
+     "height": 280
+    }
+   },
+   "bytes": 2580362
   },
   "fatbike-snowy-trail-20261228-020716-5786": {
    "slug": "fatbike-snowy-trail-20261228-020716-5786",
