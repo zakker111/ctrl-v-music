@@ -1,6 +1,6 @@
 {
  "format": "slave-art-gallery-1",
- "updated": "2026-12-28T03:34:49",
+ "updated": "2026-12-28T06:12:11",
  "arts": [
   {
    "title": "NIGHT SAUNA",
@@ -2411,6 +2411,159 @@
    "drinking": 2,
    "caption": "MIND THE STEAM",
    "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/mind-the-steam-20261228-022816-1408.png"
+  },
+  {
+   "title": "DAWN RAIDER",
+   "prompt": "Golden sunrise over the water, playful puppies and a brown owl on a wooden swing, bright adventure mood, warm stripes and vivid colors, funny: \"SWING INTO THE SUN\", amber light, bold shapes",
+   "date": "2026-12-28",
+   "created": "2026-12-28T06:12:07",
+   "seed": 943955199,
+   "description": "Night Sauna Radio-style pixel cover art for Dawn Raider: lakeside swing under the midnight sun scene; with brown owl, little dog pack; wasted drinking mood; a big sun with a face; funny line \"SWING INTO THE SUN\".",
+   "kind": "cover",
+   "source": "master",
+   "auto": false,
+   "file": "dawn-raider.png",
+   "width": 512,
+   "height": 512,
+   "style": "sauna",
+   "style_score": 0.6383,
+   "bubble_check": {
+    "ok": true,
+    "count": 4,
+    "issues": []
+   },
+   "bubble_owner_check": {
+    "ok": true,
+    "count": 2,
+    "issues": [],
+    "owners": [
+     "owl",
+     "puppies"
+    ]
+   },
+   "bubbles": [
+    {
+     "text": "HOOT!",
+     "owner": "owl"
+    },
+    {
+     "text": "BURP!",
+     "owner": "puppies"
+    }
+   ],
+   "scene": "lakeside swing under the midnight sun",
+   "scene_key": "lake_swing",
+   "cast": [
+    "owl",
+    "puppies"
+   ],
+   "funny": "SWING INTO THE SUN",
+   "recipe": "scene2:lake_swing",
+   "mood": "wild",
+   "face": "laugh",
+   "drinking": 3,
+   "caption": "DAWN RAIDER",
+   "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/dawn-raider.png"
+  },
+  {
+   "title": "BUBBLEGUM BOLT",
+   "prompt": "Bubblegum pink and blue string lights over a skating rink, playful puppies in tiny skates, bubbly pop energy, funny: \"SKATE OR POP\", violet dusk",
+   "date": "2026-12-28",
+   "created": "2026-12-28T06:12:08",
+   "seed": 1975936270,
+   "description": "Night Sauna Radio-style pixel cover art for Bubblegum Bolt: frozen lake ice rink with string lights scene; with little dog pack; calm drinking mood; a big moon with a face; funny line \"SKATE OR POP\".",
+   "kind": "cover",
+   "source": "master",
+   "auto": false,
+   "file": "bubblegum-bolt.png",
+   "width": 512,
+   "height": 512,
+   "style": "sauna",
+   "style_score": 0.6695,
+   "bubble_check": {
+    "ok": true,
+    "count": 1,
+    "issues": []
+   },
+   "bubble_owner_check": {
+    "ok": true,
+    "count": 1,
+    "issues": [],
+    "owners": [
+     "puppies"
+    ]
+   },
+   "bubbles": [
+    {
+     "text": "WHOA!",
+     "owner": "puppies"
+    }
+   ],
+   "scene": "frozen lake ice rink with string lights",
+   "scene_key": "ice_rink",
+   "cast": [
+    "puppies"
+   ],
+   "funny": "SKATE OR POP",
+   "recipe": "scene2:ice_rink",
+   "mood": "calm",
+   "face": "smug",
+   "drinking": 1,
+   "caption": "BUBBLEGUM BOLT",
+   "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/bubblegum-bolt.png"
+  },
+  {
+   "title": "STEEL SERPENT",
+   "prompt": "last call at the bar scene, dog pack, grey cat, summer golden hour, wild mood, pixel art, funny: \"PEDAL NOW, BEER LATER\"",
+   "date": "2026-12-28",
+   "created": "2026-12-28T06:12:09",
+   "seed": 930022127,
+   "description": "Night Sauna Radio-style pixel cover art for Steel Serpent: last call at the bar scene; with little dog pack, grey cat; wasted drinking mood; a big moon with a face; funny line \"PEDAL NOW, BEER LATER\".",
+   "kind": "cover",
+   "source": "master",
+   "auto": true,
+   "file": "steel-serpent.png",
+   "width": 512,
+   "height": 512,
+   "style": "sauna",
+   "style_score": 0.8995,
+   "bubble_check": {
+    "ok": true,
+    "count": 4,
+    "issues": []
+   },
+   "bubble_owner_check": {
+    "ok": true,
+    "count": 2,
+    "issues": [],
+    "owners": [
+     "cat",
+     "cat"
+    ]
+   },
+   "bubbles": [
+    {
+     "text": "ZZZ...",
+     "owner": "cat"
+    },
+    {
+     "text": "ZZZ",
+     "owner": "cat"
+    }
+   ],
+   "scene": "last call at the bar",
+   "scene_key": "last_call_bar",
+   "cast": [
+    "puppies",
+    "cat"
+   ],
+   "funny": "PEDAL NOW, BEER LATER",
+   "recipe": "scene2:last_call_bar",
+   "mood": "happy",
+   "face": "laugh",
+   "drinking": 3,
+   "caption": "STEEL SERPENT",
+   "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/steel-serpent.png"
   }
  ]
 }
