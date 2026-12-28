@@ -1,6 +1,6 @@
 {
  "format": "slave-art-gallery-1",
- "updated": "2026-12-28T22:50:41",
+ "updated": "2026-12-28T22:53:21",
  "arts": [
   {
    "title": "NIGHT SAUNA",
@@ -2571,11 +2571,11 @@
   },
   {
    "title": "TURBO SKANK",
-   "prompt": "Night Sauna Radio-style pixel cover art for Turbo Skank: crowded sauna bench skank pit with steam and flying beer cans scene; with white husky and grey cat; wasted drinking mood; a big moon with a face; funny line \"SKANK NOW, SWEAT LATER\".",
+   "prompt": "Night Sauna Radio-style pixel cover art for Turbo Skank: sauna stove stage with flying beer cans and a skank pit on the benches scene; with white husky and brown owl; wild drinking mood; a big moon with a face; funny line \"KIUAS IS COOKING\".",
    "date": "2026-12-28",
-   "created": "2026-12-28T22:50:40",
+   "created": "2026-12-28T22:53:19",
    "seed": 7261,
-   "description": "Night Sauna Radio-style pixel cover art for Turbo Skank: last call at the bar scene; with white husky, grey cat; wasted drinking mood; a big moon with a face; funny line \"SKANK NOW, SWEAT LATER\".",
+   "description": "Night Sauna Radio-style pixel cover art for Turbo Skank: sauna stove scene; with white husky, brown owl; tipsy drinking mood; a big moon with a face; funny line \"KIUAS IS COOKING\".",
    "kind": "cover",
    "source": "master",
    "auto": false,
@@ -2583,10 +2583,10 @@
    "width": 900,
    "height": 900,
    "style": "sauna",
-   "style_score": 0.8409,
+   "style_score": 0.8474,
    "bubble_check": {
     "ok": true,
-    "count": 4,
+    "count": 5,
     "issues": []
    },
    "bubble_owner_check": {
@@ -2594,7 +2594,7 @@
     "count": 4,
     "issues": [],
     "owners": [
-     "cat",
+     "owl",
      "husky",
      "husky",
      "husky"
@@ -2602,11 +2602,11 @@
    },
    "bubbles": [
     {
-     "text": "MEOW!",
-     "owner": "cat"
+     "text": "HOOT!",
+     "owner": "owl"
     },
     {
-     "text": "BURP!",
+     "text": "HIC!",
      "owner": "husky"
     },
     {
@@ -2618,17 +2618,17 @@
      "owner": "husky"
     }
    ],
-   "scene": "last call at the bar",
-   "scene_key": "last_call_bar",
+   "scene": "sauna stove",
+   "scene_key": "sauna_stove",
    "cast": [
     "husky",
-    "cat"
+    "owl"
    ],
-   "funny": "SKANK NOW, SWEAT LATER",
-   "recipe": "scene2:last_call_bar",
-   "mood": "wild",
-   "face": "laugh",
-   "drinking": 3,
+   "funny": "KIUAS IS COOKING",
+   "recipe": "scene2:sauna_stove",
+   "mood": "happy",
+   "face": "happy",
+   "drinking": 2,
    "caption": "TURBO SKANK",
    "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/turbo-skank.png"
   }
