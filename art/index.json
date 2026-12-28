@@ -1,6 +1,6 @@
 {
  "format": "slave-art-gallery-1",
- "updated": "2026-12-28T22:54:09",
+ "updated": "2026-12-28T22:54:18",
  "arts": [
   {
    "title": "NIGHT SAUNA",
@@ -2684,6 +2684,69 @@
    "drinking": 3,
    "caption": "SURF BOMBER",
    "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/surf-bomber.png"
+  },
+  {
+   "title": "PSYCHOBILLY REACTOR",
+   "prompt": "Night Sauna Radio-style pixel cover art for Psychobilly Reactor: sauna tram stage with a rockabilly trio and glowing reactor lamps scene; with grey feline and brown owl; wild drinking mood; a big moon with a face; funny line \"NEXT STOP: SAUNA\".",
+   "date": "2026-12-28",
+   "created": "2026-12-28T22:54:16",
+   "seed": 9481,
+   "description": "Night Sauna Radio-style pixel cover art for Psychobilly Reactor: ice swimming hole at night scene; with brown owl, grey cat; wasted drinking mood; a big moon with a face; funny line \"NEXT STOP: SAUNA\".",
+   "kind": "cover",
+   "source": "master",
+   "auto": false,
+   "file": "psychobilly-reactor.png",
+   "width": 900,
+   "height": 900,
+   "style": "sauna",
+   "style_score": 0.7234,
+   "bubble_check": {
+    "ok": true,
+    "count": 1,
+    "issues": []
+   },
+   "bubble_owner_check": {
+    "ok": true,
+    "count": 4,
+    "issues": [],
+    "owners": [
+     "cat",
+     "owl",
+     "owl",
+     "owl"
+    ]
+   },
+   "bubbles": [
+    {
+     "text": "MEOW!",
+     "owner": "cat"
+    },
+    {
+     "text": "HOOT!",
+     "owner": "owl"
+    },
+    {
+     "text": "BURP!",
+     "owner": "owl"
+    },
+    {
+     "text": "HIC!",
+     "owner": "owl"
+    }
+   ],
+   "scene": "ice swimming hole at night",
+   "scene_key": "ice_swim",
+   "cast": [
+    "owl",
+    "cat"
+   ],
+   "funny": "NEXT STOP: SAUNA",
+   "recipe": "scene2:ice_swim",
+   "mood": "happy",
+   "face": "laugh",
+   "drinking": 3,
+   "caption": "PSYCHOBILLY REACTOR",
+   "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/psychobilly-reactor.png"
   }
  ]
 }
