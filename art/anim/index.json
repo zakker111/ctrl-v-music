@@ -1,7 +1,7 @@
 {
  "format": "slave-art-anim-1",
  "version": 2,
- "updated": "2026-12-28T02:07:41+02:00",
+ "updated": "2026-12-28T02:08:31+02:00",
  "loop_s": 8.0,
  "fps": 15,
  "frames": 120,
@@ -3528,16 +3528,16 @@
    "loop_s": 8.0,
    "fps": 15,
    "frames": 120,
-   "made_at": "2026-12-28T02:07:41+02:00",
+   "made_at": "2026-12-28T02:08:31+02:00",
    "seamless": true,
    "frame0_equals_end": true,
-   "seam_to_step_ratio": 0.148,
+   "seam_to_step_ratio": 0.142,
    "seam": {
     "frames": 120,
     "frame0_equals_end": true,
-    "seam_diff": 0.2672,
-    "step_diff": 1.8085,
-    "seam_to_step_ratio": 0.148,
+    "seam_diff": 0.2664,
+    "step_diff": 1.8733,
+    "seam_to_step_ratio": 0.142,
     "seamless": true
    },
    "text_count": 8,
@@ -3564,34 +3564,34 @@
    "files": {
     "mp4_900": {
      "name": "fatbike-snowy-trail-20261228-020716-5786-900.mp4",
-     "bytes": 496608,
+     "bytes": 499340,
      "mime": "video/mp4",
      "width": 900,
      "height": 900
     },
     "mp4_512": {
      "name": "fatbike-snowy-trail-20261228-020716-5786-512.mp4",
-     "bytes": 295695,
+     "bytes": 299259,
      "mime": "video/mp4",
      "width": 512,
      "height": 512
     },
     "webp_512": {
      "name": "fatbike-snowy-trail-20261228-020716-5786-320.webp",
-     "bytes": 650036,
+     "bytes": 653572,
      "mime": "image/webp",
      "width": 320,
      "height": 320
     },
     "gif": {
      "name": "fatbike-snowy-trail-20261228-020716-5786.gif",
-     "bytes": 616381,
+     "bytes": 590251,
      "mime": "image/gif",
      "width": 280,
      "height": 280
     }
    },
-   "bytes": 2058720
+   "bytes": 2042422
   }
  }
 }
