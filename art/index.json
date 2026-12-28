@@ -1,6 +1,6 @@
 {
  "format": "slave-art-gallery-1",
- "updated": "2026-12-29T00:03:02",
+ "updated": "2026-12-29T00:23:11",
  "arts": [
   {
    "title": "NIGHT SAUNA",
@@ -2858,6 +2858,69 @@
    "drinking": 3,
    "caption": "DRUM AND BASS CHIP",
    "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/drum-and-bass-chip.png"
+  },
+  {
+   "title": "LAST NIGHT I",
+   "prompt": "Last night, I discovered the legendary Western Chip, a classic Western classic with a dusty edge",
+   "date": "2026-12-29",
+   "created": "2026-12-29T00:23:09",
+   "seed": 1119065901,
+   "description": "Night Sauna Radio-style pixel art for Last Night I: pixel dance floor under the disco moon scene; with little dog pack, grey cat; tipsy drinking mood; a big moon with a face; funny line \"THE FLOOR IS A SPEAKER\".",
+   "kind": "art",
+   "source": "idle-auto",
+   "auto": true,
+   "file": "last-night-i-20261229-002309-5901.png",
+   "width": 512,
+   "height": 512,
+   "style": "sauna",
+   "style_score": 0.8525,
+   "bubble_check": {
+    "ok": true,
+    "count": 4,
+    "issues": []
+   },
+   "bubble_owner_check": {
+    "ok": true,
+    "count": 4,
+    "issues": [],
+    "owners": [
+     "puppies",
+     "puppies",
+     "cat",
+     "puppies"
+    ]
+   },
+   "bubbles": [
+    {
+     "text": "HANDS UP!",
+     "owner": "puppies"
+    },
+    {
+     "text": "DROP IT!",
+     "owner": "puppies"
+    },
+    {
+     "text": "SCRATCH!",
+     "owner": "cat"
+    },
+    {
+     "text": "WHEE!",
+     "owner": "puppies"
+    }
+   ],
+   "scene": "pixel dance floor under the disco moon",
+   "scene_key": "pixel_paradise",
+   "cast": [
+    "puppies",
+    "cat"
+   ],
+   "funny": "THE FLOOR IS A SPEAKER",
+   "recipe": "scene2:pixel_paradise",
+   "mood": "happy",
+   "face": "happy",
+   "drinking": 2,
+   "caption": "THE FLOOR IS A SPEAKER",
+   "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/last-night-i-20261229-002309-5901.png"
   }
  ]
 }
