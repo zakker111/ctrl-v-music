@@ -1,7 +1,7 @@
 {
  "format": "slave-art-anim-1",
  "version": 2,
- "updated": "2026-12-28T03:33:08+02:00",
+ "updated": "2026-12-28T03:34:50+02:00",
  "loop_s": 8.0,
  "fps": 15,
  "frames": 120,
@@ -285,6 +285,98 @@
    },
    "bytes": 1936723
   },
+  "keep-5-best-20261226-173042-3646": {
+   "slug": "keep-5-best-20261226-173042-3646",
+   "title": "KEEP 5 BEST",
+   "kind": "art",
+   "style": "sauna",
+   "scene": "aurora sky",
+   "scene_key": "aurora_sky",
+   "face": "laugh",
+   "cast": [
+    "owl",
+    "cat"
+   ],
+   "funny": "THE SKY IS DRUNK TOO",
+   "source": "keep-5-best-20261226-173042-3646.png",
+   "source_width": 900,
+   "source_sha16": "659e670ba07914fc",
+   "source_size": 27502,
+   "engine": 2,
+   "recipe": 2,
+   "render_rev": 3,
+   "recipe_name": "scene2:aurora_sky",
+   "loop_s": 8.0,
+   "fps": 15,
+   "frames": 120,
+   "made_at": "2026-12-28T03:33:56+02:00",
+   "seamless": true,
+   "frame0_equals_end": true,
+   "seam_to_step_ratio": 1.084,
+   "seam": {
+    "frames": 120,
+    "frame0_equals_end": true,
+    "seam_diff": 2.3522,
+    "step_diff": 2.1695,
+    "seam_to_step_ratio": 1.084,
+    "seamless": true
+   },
+   "text_count": 8,
+   "texts_loop": true,
+   "sun_moon": "moon",
+   "effects": [
+    "seamless loop",
+    "text pop, bob and fade loop",
+    "moon face blink",
+    "moon glow breathing",
+    "moon slow bob",
+    "moon craters drift",
+    "moon colour breathes",
+    "character bob and breathe",
+    "bottles and cans wobble",
+    "sign text loop",
+    "bubbles pop bob and fade in a loop",
+    "funny line text loop",
+    "aurora waves moving",
+    "falling snow",
+    "shooting star",
+    "sparkles",
+    "slow sway",
+    "scanline sweep",
+    "vignette"
+   ],
+   "files": {
+    "mp4_900": {
+     "name": "keep-5-best-20261226-173042-3646-900.mp4",
+     "bytes": 658674,
+     "mime": "video/mp4",
+     "width": 900,
+     "height": 900
+    },
+    "mp4_512": {
+     "name": "keep-5-best-20261226-173042-3646-512.mp4",
+     "bytes": 375955,
+     "mime": "video/mp4",
+     "width": 512,
+     "height": 512
+    },
+    "webp_512": {
+     "name": "keep-5-best-20261226-173042-3646-320.webp",
+     "bytes": 994406,
+     "mime": "image/webp",
+     "width": 320,
+     "height": 320
+    },
+    "gif": {
+     "name": "keep-5-best-20261226-173042-3646.gif",
+     "bytes": 744117,
+     "mime": "image/gif",
+     "width": 280,
+     "height": 280
+    }
+   },
+   "bytes": 2773152
+  },
   "funk-chip": {
    "slug": "funk-chip",
    "title": "FUNK CHIP",
@@ -384,16 +476,16 @@
    "style": "sauna",
    "scene": "sauna stove",
    "scene_key": "sauna_stove",
-   "face": "happy",
+   "face": "laugh",
    "cast": [
-    "husky",
-    "owl"
+    "puppies",
+    "cat"
    ],
    "funny": "THE STOVE IS ANGRY AGAIN",
    "source": "metal-chip.png",
    "source_width": 900,
-   "source_sha16": "aa7364e776b32440",
-   "source_size": 16879,
+   "source_sha16": "787bd0bb936b2b9f",
+   "source_size": 16345,
    "engine": 2,
    "recipe": 2,
    "render_rev": 3,
@@ -401,19 +493,19 @@
    "loop_s": 8.0,
    "fps": 15,
    "frames": 120,
-   "made_at": "2026-12-28T03:24:28+02:00",
+   "made_at": "2026-12-28T03:34:05+02:00",
    "seamless": true,
    "frame0_equals_end": true,
-   "seam_to_step_ratio": 0.218,
+   "seam_to_step_ratio": 0.807,
    "seam": {
     "frames": 120,
     "frame0_equals_end": true,
-    "seam_diff": 0.5035,
-    "step_diff": 2.3068,
-    "seam_to_step_ratio": 0.218,
+    "seam_diff": 1.1446,
+    "step_diff": 1.4184,
+    "seam_to_step_ratio": 0.807,
     "seamless": true
    },
-   "text_count": 8,
+   "text_count": 9,
    "texts_loop": true,
    "sun_moon": "moon",
    "effects": [
@@ -439,34 +531,34 @@
    "files": {
     "mp4_900": {
      "name": "metal-chip-900.mp4",
-     "bytes": 348753,
+     "bytes": 353119,
      "mime": "video/mp4",
      "width": 900,
      "height": 900
     },
     "mp4_512": {
      "name": "metal-chip-512.mp4",
-     "bytes": 206350,
+     "bytes": 213905,
      "mime": "video/mp4",
      "width": 512,
      "height": 512
     },
     "webp_512": {
      "name": "metal-chip-320.webp",
-     "bytes": 505268,
+     "bytes": 508840,
      "mime": "image/webp",
      "width": 320,
      "height": 320
     },
     "gif": {
      "name": "metal-chip.gif",
-     "bytes": 607132,
+     "bytes": 664823,
      "mime": "image/gif",
      "width": 280,
      "height": 280
     }
    },
-   "bytes": 1667503
+   "bytes": 1740687
   },
   "reggae-chip": {
    "slug": "reggae-chip",
@@ -3500,8 +3592,8 @@
    "funny": "WARM FEET",
    "source": "warm-feet-warmer-beer-20261228-020718-1403.png",
    "source_width": 900,
-   "source_sha16": "63935e01d5047af6",
-   "source_size": 23973,
+   "source_sha16": "3659a0517ecb78e9",
+   "source_size": 23868,
    "engine": 2,
    "recipe": 2,
    "render_rev": 3,
@@ -3509,16 +3601,16 @@
    "loop_s": 8.0,
    "fps": 15,
    "frames": 120,
-   "made_at": "2026-12-28T02:10:32+02:00",
+   "made_at": "2026-12-28T03:34:50+02:00",
    "seamless": true,
    "frame0_equals_end": true,
-   "seam_to_step_ratio": 0.176,
+   "seam_to_step_ratio": 0.175,
    "seam": {
     "frames": 120,
     "frame0_equals_end": true,
-    "seam_diff": 0.5039,
-    "step_diff": 2.8638,
-    "seam_to_step_ratio": 0.176,
+    "seam_diff": 0.5029,
+    "step_diff": 2.8717,
+    "seam_to_step_ratio": 0.175,
     "seamless": true
    },
    "text_count": 8,
@@ -3548,34 +3640,34 @@
    "files": {
     "mp4_900": {
      "name": "warm-feet-warmer-beer-20261228-020718-1403-900.mp4",
-     "bytes": 432793,
+     "bytes": 437403,
      "mime": "video/mp4",
      "width": 900,
      "height": 900
     },
     "mp4_512": {
      "name": "warm-feet-warmer-beer-20261228-020718-1403-512.mp4",
-     "bytes": 238485,
+     "bytes": 241983,
      "mime": "video/mp4",
      "width": 512,
      "height": 512
     },
     "webp_512": {
      "name": "warm-feet-warmer-beer-20261228-020718-1403-320.webp",
-     "bytes": 569564,
+     "bytes": 574768,
      "mime": "image/webp",
      "width": 320,
      "height": 320
     },
     "gif": {
      "name": "warm-feet-warmer-beer-20261228-020718-1403.gif",
-     "bytes": 563225,
+     "bytes": 571372,
      "mime": "image/gif",
      "width": 280,
      "height": 280
     }
    },
-   "bytes": 1804067
+   "bytes": 1825526
   },
   "mind-the-steam-20261228-022816-1408": {
    "slug": "mind-the-steam-20261228-022816-1408",

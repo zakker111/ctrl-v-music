@@ -1,6 +1,6 @@
 {
  "format": "slave-art-gallery-1",
- "updated": "2026-12-28T03:33:21",
+ "updated": "2026-12-28T03:34:49",
  "arts": [
   {
    "title": "NIGHT SAUNA",
@@ -176,11 +176,11 @@
   },
   {
    "title": "KEEP 5 BEST",
-   "prompt": "aurora sky over the snow hill, owl, husky and cat watching, calm, funny: \"THE SKY IS DRUNK TOO\"",
+   "prompt": "aurora sky over the snow hill, owl and cat watching, calm, funny: \"THE SKY IS DRUNK TOO\"",
    "date": "2026-12-26",
    "created": "2026-12-26T23:02:38",
-   "seed": 1594838,
-   "description": "Night Sauna Radio-style pixel art for Keep 5 Best: aurora sky scene; with white husky, brown owl; wasted drinking mood; a big moon with a face; funny line \"THE SKY IS DRUNK TOO\".",
+   "seed": 4201111,
+   "description": "Night Sauna Radio-style pixel art for Keep 5 Best: aurora sky scene; with brown owl, grey cat; wasted drinking mood; a big moon with a face; funny line \"THE SKY IS DRUNK TOO\".",
    "kind": "art",
    "source": "idle-auto",
    "auto": true,
@@ -188,46 +188,41 @@
    "width": 900,
    "height": 900,
    "style": "sauna",
-   "style_score": 0.6968,
+   "style_score": 0.7375,
    "bubble_check": {
     "ok": true,
-    "count": 3,
+    "count": 4,
     "issues": []
    },
    "bubble_owner_check": {
     "ok": true,
-    "count": 4,
+    "count": 3,
     "issues": [],
     "owners": [
+     "cat",
      "owl",
-     "husky",
-     "husky",
-     "husky"
+     "owl"
     ]
    },
    "bubbles": [
+    {
+     "text": "MEOW!",
+     "owner": "cat"
+    },
     {
      "text": "HOOT!",
      "owner": "owl"
     },
     {
      "text": "BURP!",
-     "owner": "husky"
-    },
-    {
-     "text": "HIC!",
-     "owner": "husky"
-    },
-    {
-     "text": "HIC!",
-     "owner": "husky"
+     "owner": "owl"
     }
    ],
    "scene": "aurora sky",
    "scene_key": "aurora_sky",
    "cast": [
-    "husky",
-    "owl"
+    "owl",
+    "cat"
    ],
    "funny": "THE SKY IS DRUNK TOO",
    "recipe": "scene2:aurora_sky",
@@ -235,8 +230,8 @@
    "face": "laugh",
    "drinking": 3,
    "caption": "THE SKY IS DRUNK TOO",
-   "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/keep-5-best-20261226-173042-3646.png",
-   "rerendered": "2026-12-28T03:33:21"
+   "path": "hardcoded-music/gallery/keep-5-best-20261226-173042-3646.png",
+   "rerendered": "2026-12-28T03:33:51"
   },
   {
    "title": "FUNK CHIP",
@@ -294,11 +289,11 @@
   },
   {
    "title": "METAL CHIP",
-   "prompt": "cover art for METAL CHIP, metal style, sauna stove hot stones, husky and owl, wild, funny: \"THE STOVE IS ANGRY AGAIN\"",
+   "prompt": "cover art for METAL CHIP, metal style, sauna stove hot stones, puppies and cat, wild, funny: \"THE STOVE IS ANGRY AGAIN\"",
    "date": "2026-12-26",
    "created": "2026-12-26T23:02:38",
-   "seed": 947544779,
-   "description": "Night Sauna Radio-style pixel cover art for Metal Chip: sauna stove scene; with white husky, brown owl; calm drinking mood; a big moon with a face; funny line \"THE STOVE IS ANGRY AGAIN\".",
+   "seed": 4201010,
+   "description": "Night Sauna Radio-style pixel cover art for Metal Chip: sauna stove scene; with little dog pack, grey cat; wasted drinking mood; a big moon with a face; funny line \"THE STOVE IS ANGRY AGAIN\".",
    "kind": "cover",
    "source": "master",
    "auto": true,
@@ -306,45 +301,50 @@
    "width": 900,
    "height": 900,
    "style": "sauna",
-   "style_score": 0.8574,
+   "style_score": 0.9011,
    "bubble_check": {
     "ok": true,
-    "count": 1,
+    "count": 4,
     "issues": []
    },
    "bubble_owner_check": {
     "ok": true,
-    "count": 2,
+    "count": 3,
     "issues": [],
     "owners": [
-     "owl",
-     "husky"
+     "cat",
+     "puppies",
+     "puppies"
     ]
    },
    "bubbles": [
     {
-     "text": "HOOT!",
-     "owner": "owl"
+     "text": "MEOW!",
+     "owner": "cat"
+    },
+    {
+     "text": "BURP!",
+     "owner": "puppies"
     },
     {
      "text": "HIC!",
-     "owner": "husky"
+     "owner": "puppies"
     }
    ],
    "scene": "sauna stove",
    "scene_key": "sauna_stove",
    "cast": [
-    "husky",
-    "owl"
+    "puppies",
+    "cat"
    ],
    "funny": "THE STOVE IS ANGRY AGAIN",
    "recipe": "scene2:sauna_stove",
-   "mood": "happy",
-   "face": "happy",
-   "drinking": 1,
+   "mood": "wild",
+   "face": "laugh",
+   "drinking": 3,
    "caption": "METAL CHIP",
-   "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/metal-chip.png",
-   "rerendered": "2026-12-28T03:18:47"
+   "path": "hardcoded-music/gallery/metal-chip.png",
+   "rerendered": "2026-12-28T03:33:54"
   },
   {
    "title": "REGGAE CHIP",
@@ -2301,19 +2301,19 @@
    "prompt": "campfire in the pines, husky and owl, funny: WARM FEET, WARMER BEER",
    "date": "2026-12-28",
    "created": "2026-12-28T02:07:18",
-   "seed": 31403,
+   "seed": 5271271,
    "description": "Night Sauna Radio-style pixel art for Warm Feet Warmer Beer: campfire scene; with white husky, brown owl; calm drinking mood; a big moon with a face; funny line \"WARM FEET\".",
    "kind": "art",
    "source": "master",
-   "auto": false,
+   "auto": true,
    "file": "warm-feet-warmer-beer-20261228-020718-1403.png",
    "width": 900,
    "height": 900,
    "style": "sauna",
-   "style_score": 0.8645,
+   "style_score": 0.8642,
    "bubble_check": {
     "ok": true,
-    "count": 5,
+    "count": 6,
     "issues": []
    },
    "bubble_owner_check": {
@@ -2352,7 +2352,8 @@
    "face": "smug",
    "drinking": 1,
    "caption": "WARM FEET",
-   "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/warm-feet-warmer-beer-20261228-020718-1403.png"
+   "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/warm-feet-warmer-beer-20261228-020718-1403.png",
+   "rerendered": "2026-12-28T03:34:49"
   },
   {
    "title": "MIND THE STEAM",
