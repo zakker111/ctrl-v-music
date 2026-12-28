@@ -1,6 +1,6 @@
 {
  "format": "slave-art-gallery-1",
- "updated": "2026-12-29T01:45:29",
+ "updated": "2026-12-29T01:54:40",
  "arts": [
   {
    "title": "NIGHT SAUNA",
@@ -1590,60 +1590,6 @@
    "rerendered": "2026-12-28T03:20:00"
   },
   {
-   "title": "PLATFORMER HAPPY",
-   "prompt": "inside the sauna cover, dog pack and brown owl, steam and benches, funny: \"JUMP FIRST, DRINK LATER\"",
-   "date": "2026-12-27",
-   "created": "2026-12-27T02:15:08",
-   "seed": 4151454768,
-   "description": "Night Sauna Radio-style pixel cover art for Platformer Happy: inside the sauna scene; with brown owl, little dog pack; wasted drinking mood; a big moon with a face; funny line \"JUMP FIRST, DRINK LATER\".",
-   "kind": "cover",
-   "source": "master",
-   "auto": true,
-   "file": "platformer-happy.png",
-   "width": 900,
-   "height": 900,
-   "style": "sauna",
-   "style_score": 0.8592,
-   "bubble_check": {
-    "ok": true,
-    "count": 3,
-    "issues": []
-   },
-   "bubble_owner_check": {
-    "ok": true,
-    "count": 2,
-    "issues": [],
-    "owners": [
-     "owl",
-     "puppies"
-    ]
-   },
-   "bubbles": [
-    {
-     "text": "HOOT!",
-     "owner": "owl"
-    },
-    {
-     "text": "BURP!",
-     "owner": "puppies"
-    }
-   ],
-   "scene": "inside the sauna",
-   "scene_key": "sauna_inside",
-   "cast": [
-    "owl",
-    "puppies"
-   ],
-   "funny": "JUMP FIRST, DRINK LATER",
-   "recipe": "scene2:sauna_inside",
-   "mood": "wild",
-   "face": "laugh",
-   "drinking": 3,
-   "caption": "PLATFORMER HAPPY",
-   "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/platformer-happy.png",
-   "rerendered": "2026-12-28T03:20:02"
-  },
-  {
    "title": "HORROR CHIP",
    "prompt": "campfire cover, white husky and grey cat, dark woods, funny: \"THE FIRE IS WATCHING\"",
    "date": "2026-12-27",
@@ -3095,6 +3041,59 @@
    "drinking": 2,
    "caption": "PALJU TIME",
    "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/night-hot-tub-20261229-014527-1941.png"
+  },
+  {
+   "title": "PLATFORMER HAPPY",
+   "prompt": "PLATFORMER HAPPY",
+   "date": "2026-12-29",
+   "created": "2026-12-29T01:54:38",
+   "seed": 54770527,
+   "description": "Night Sauna Radio-style pixel cover art for Platformer Happy: steaming wooden hot tub at night scene; with little dog pack, brown owl; wasted drinking mood; a big moon with a face; funny line \"HOT TUB, COLD BEER\".",
+   "kind": "cover",
+   "source": "master",
+   "auto": false,
+   "file": "platformer-happy.png",
+   "width": 512,
+   "height": 512,
+   "style": "sauna",
+   "style_score": 0.8799,
+   "bubble_check": {
+    "ok": true,
+    "count": 3,
+    "issues": []
+   },
+   "bubble_owner_check": {
+    "ok": true,
+    "count": 2,
+    "issues": [],
+    "owners": [
+     "owl",
+     "puppies"
+    ]
+   },
+   "bubbles": [
+    {
+     "text": "HOOT!",
+     "owner": "owl"
+    },
+    {
+     "text": "BURP!",
+     "owner": "puppies"
+    }
+   ],
+   "scene": "steaming wooden hot tub at night",
+   "scene_key": "night_hot_tub",
+   "cast": [
+    "puppies",
+    "owl"
+   ],
+   "funny": "HOT TUB, COLD BEER",
+   "recipe": "scene2:night_hot_tub",
+   "mood": "happy",
+   "face": "laugh",
+   "drinking": 3,
+   "caption": "PLATFORMER HAPPY",
+   "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/platformer-happy.png"
   }
  ]
 }
