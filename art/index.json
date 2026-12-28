@@ -1,6 +1,6 @@
 {
  "format": "slave-art-gallery-1",
- "updated": "2026-12-28T02:07:50",
+ "updated": "2026-12-28T02:28:17",
  "arts": [
   {
    "title": "NIGHT SAUNA",
@@ -2409,23 +2409,23 @@
    "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/warm-feet-warmer-beer-20261228-020718-1403.png"
   },
   {
-   "title": "MOON CANOE",
-   "prompt": "moonlight canoe on the lake, husky and owl, funny: ROW ROW ONE MORE ROUND",
+   "title": "MIND THE STEAM",
+   "prompt": "sauna tram on snowy rails at night, husky, funny: MIND THE STEAM",
    "date": "2026-12-28",
-   "created": "2026-12-28T02:07:50",
-   "seed": 31406,
-   "description": "Night Sauna Radio-style pixel art for Moon Canoe: moonlight canoe on the lake scene; with white husky, brown owl; tipsy drinking mood; a big moon with a face; funny line \"ROW ROW ONE MORE ROUND\".",
+   "created": "2026-12-28T02:28:16",
+   "seed": 31408,
+   "description": "Night Sauna Radio-style pixel art for Mind The Steam: old tram sauna on snowy rails at night scene; with white husky; tipsy drinking mood; a big moon with a face; funny line \"MIND THE STEAM\".",
    "kind": "art",
    "source": "master",
    "auto": false,
-   "file": "moon-canoe-20261228-020750-1406.png",
+   "file": "mind-the-steam-20261228-022816-1408.png",
    "width": 900,
    "height": 900,
    "style": "sauna",
-   "style_score": 0.794,
+   "style_score": 0.7042,
    "bubble_check": {
     "ok": true,
-    "count": 2,
+    "count": 5,
     "issues": []
    },
    "bubble_owner_check": {
@@ -2433,15 +2433,15 @@
     "count": 3,
     "issues": [],
     "owners": [
-     "owl",
+     "husky",
      "husky",
      "husky"
     ]
    },
    "bubbles": [
     {
-     "text": "HOOT!",
-     "owner": "owl"
+     "text": "HIC!",
+     "owner": "husky"
     },
     {
      "text": "HIC!",
@@ -2452,19 +2452,18 @@
      "owner": "husky"
     }
    ],
-   "scene": "moonlight canoe on the lake",
-   "scene_key": "moon_canoe",
+   "scene": "old tram sauna on snowy rails at night",
+   "scene_key": "sauna_tram",
    "cast": [
-    "husky",
-    "owl"
+    "husky"
    ],
-   "funny": "ROW ROW ONE MORE ROUND",
-   "recipe": "scene2:moon_canoe",
+   "funny": "MIND THE STEAM",
+   "recipe": "scene2:sauna_tram",
    "mood": "happy",
    "face": "happy",
    "drinking": 2,
-   "caption": "ROW ROW ONE MORE ROUND",
-   "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/moon-canoe-20261228-020750-1406.png"
+   "caption": "MIND THE STEAM",
+   "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/mind-the-steam-20261228-022816-1408.png"
   }
  ]
 }

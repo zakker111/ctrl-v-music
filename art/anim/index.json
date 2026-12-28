@@ -1,7 +1,7 @@
 {
  "format": "slave-art-anim-1",
  "version": 2,
- "updated": "2026-12-28T02:10:50+02:00",
+ "updated": "2026-12-28T02:28:18+02:00",
  "loop_s": 8.0,
  "fps": 15,
  "frames": 120,
@@ -3685,40 +3685,39 @@
    },
    "bytes": 1804067
   },
-  "moon-canoe-20261228-020750-1406": {
-   "slug": "moon-canoe-20261228-020750-1406",
-   "title": "MOON CANOE",
+  "mind-the-steam-20261228-022816-1408": {
+   "slug": "mind-the-steam-20261228-022816-1408",
+   "title": "MIND THE STEAM",
    "kind": "art",
    "style": "sauna",
-   "scene": "moonlight canoe on the lake",
-   "scene_key": "moon_canoe",
+   "scene": "old tram sauna on snowy rails at night",
+   "scene_key": "sauna_tram",
    "face": "happy",
    "cast": [
-    "husky",
-    "owl"
+    "husky"
    ],
-   "funny": "ROW ROW ONE MORE ROUND",
-   "source": "moon-canoe-20261228-020750-1406.png",
+   "funny": "MIND THE STEAM",
+   "source": "mind-the-steam-20261228-022816-1408.png",
    "source_width": 900,
-   "source_sha16": "1edf61e538b18458",
-   "source_size": 21396,
+   "source_sha16": "13f8d3128a44c919",
+   "source_size": 23616,
    "engine": 2,
    "recipe": 2,
    "render_rev": 3,
-   "recipe_name": "scene2:moon_canoe",
+   "recipe_name": "scene2:sauna_tram",
    "loop_s": 8.0,
    "fps": 15,
    "frames": 120,
-   "made_at": "2026-12-28T02:10:50+02:00",
+   "made_at": "2026-12-28T02:28:18+02:00",
    "seamless": true,
    "frame0_equals_end": true,
-   "seam_to_step_ratio": 0.171,
+   "seam_to_step_ratio": 0.099,
    "seam": {
     "frames": 120,
     "frame0_equals_end": true,
-    "seam_diff": 0.327,
-    "step_diff": 1.9163,
-    "seam_to_step_ratio": 0.171,
+    "seam_diff": 0.2658,
+    "step_diff": 2.6931,
+    "seam_to_step_ratio": 0.099,
     "seamless": true
    },
    "text_count": 8,
@@ -3737,10 +3736,6 @@
     "sign text loop",
     "bubbles pop bob and fade in a loop",
     "funny line text loop",
-    "lake ripples",
-    "dock and canoe bob",
-    "fireflies",
-    "shooting star",
     "sparkles",
     "notes drift",
     "scanline sweep",
@@ -3748,35 +3743,35 @@
    ],
    "files": {
     "mp4_900": {
-     "name": "moon-canoe-20261228-020750-1406-900.mp4",
-     "bytes": 458295,
+     "name": "mind-the-steam-20261228-022816-1408-900.mp4",
+     "bytes": 478190,
      "mime": "video/mp4",
      "width": 900,
      "height": 900
     },
     "mp4_512": {
-     "name": "moon-canoe-20261228-020750-1406-512.mp4",
-     "bytes": 249786,
+     "name": "mind-the-steam-20261228-022816-1408-512.mp4",
+     "bytes": 287855,
      "mime": "video/mp4",
      "width": 512,
      "height": 512
     },
     "webp_512": {
-     "name": "moon-canoe-20261228-020750-1406-320.webp",
-     "bytes": 643394,
+     "name": "mind-the-steam-20261228-022816-1408-320.webp",
+     "bytes": 699802,
      "mime": "image/webp",
      "width": 320,
      "height": 320
     },
     "gif": {
-     "name": "moon-canoe-20261228-020750-1406.gif",
-     "bytes": 549314,
+     "name": "mind-the-steam-20261228-022816-1408.gif",
+     "bytes": 546543,
      "mime": "image/gif",
      "width": 280,
      "height": 280
     }
    },
-   "bytes": 1900789
+   "bytes": 2012390
   }
  }
 }
