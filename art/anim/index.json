@@ -1,7 +1,7 @@
 {
  "format": "slave-art-anim-1",
  "version": 2,
- "updated": "2026-12-28T22:55:14+02:00",
+ "updated": "2026-12-29T00:02:20+02:00",
  "loop_s": 8.0,
  "fps": 15,
  "frames": 120,
@@ -4293,6 +4293,98 @@
     }
    },
    "bytes": 2008186
+  },
+  "high-voltage-ska-punk": {
+   "slug": "high-voltage-ska-punk",
+   "title": "HIGH-VOLTAGE SKA-PUNK ",
+   "kind": "cover",
+   "style": "sauna",
+   "scene": "inside the sauna",
+   "scene_key": "sauna_inside",
+   "face": "smug",
+   "cast": [
+    "husky",
+    "cat"
+   ],
+   "funny": "INDOORS IS BETTER",
+   "source": "high-voltage-ska-punk.png",
+   "source_width": 900,
+   "source_sha16": "bc301f48a024ed4d",
+   "source_size": 18042,
+   "engine": 2,
+   "recipe": 2,
+   "render_rev": 3,
+   "recipe_name": "scene2:sauna_inside",
+   "loop_s": 8.0,
+   "fps": 15,
+   "frames": 120,
+   "made_at": "2026-12-29T00:02:20+02:00",
+   "seamless": true,
+   "frame0_equals_end": true,
+   "seam_to_step_ratio": 0.385,
+   "seam": {
+    "frames": 120,
+    "frame0_equals_end": true,
+    "seam_diff": 1.0005,
+    "step_diff": 2.597,
+    "seam_to_step_ratio": 0.385,
+    "seamless": true
+   },
+   "text_count": 9,
+   "texts_loop": true,
+   "sun_moon": "moon",
+   "effects": [
+    "seamless loop",
+    "text pop, bob and fade loop",
+    "moon face blink",
+    "moon glow breathing",
+    "moon slow bob",
+    "moon craters drift",
+    "moon colour breathes",
+    "character bob and breathe",
+    "bottles and cans wobble",
+    "sign text loop",
+    "bubbles pop bob and fade in a loop",
+    "funny line text loop",
+    "steam puffs",
+    "stove embers",
+    "window light breath",
+    "sparkles",
+    "warm sway",
+    "scanline sweep",
+    "vignette"
+   ],
+   "files": {
+    "mp4_900": {
+     "name": "high-voltage-ska-punk-900.mp4",
+     "bytes": 402515,
+     "mime": "video/mp4",
+     "width": 900,
+     "height": 900
+    },
+    "mp4_512": {
+     "name": "high-voltage-ska-punk-512.mp4",
+     "bytes": 241511,
+     "mime": "video/mp4",
+     "width": 512,
+     "height": 512
+    },
+    "webp_512": {
+     "name": "high-voltage-ska-punk-320.webp",
+     "bytes": 555070,
+     "mime": "image/webp",
+     "width": 320,
+     "height": 320
+    },
+    "gif": {
+     "name": "high-voltage-ska-punk.gif",
+     "bytes": 598918,
+     "mime": "image/gif",
+     "width": 280,
+     "height": 280
+    }
+   },
+   "bytes": 1798014
   }
  }
 }
