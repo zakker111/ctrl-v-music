@@ -1,6 +1,6 @@
 {
  "format": "slave-art-gallery-1",
- "updated": "2026-12-28T03:20:05",
+ "updated": "2026-12-28T03:22:12",
  "arts": [
   {
    "title": "NIGHT SAUNA",
@@ -1712,19 +1712,19 @@
    "prompt": "bus stop snow, brown owl and white husky, saddle and beer, funny: \"SADDLE UP, SIP UP\"",
    "date": "2026-12-27",
    "created": "2026-12-27T02:15:08",
-   "seed": 9217,
+   "seed": 532245793,
    "description": "Night Sauna Radio-style pixel cover art for Western Chip: bus stop in snow scene; with white husky, brown owl; wasted drinking mood; a big sun with a face; funny line \"SADDLE UP, SIP UP\".",
    "kind": "cover",
    "source": "master",
    "auto": true,
    "file": "western-chip.png",
-   "width": 512,
-   "height": 512,
+   "width": 900,
+   "height": 900,
    "style": "sauna",
-   "style_score": 0.735,
+   "style_score": 0.7345,
    "bubble_check": {
     "ok": true,
-    "count": 27,
+    "count": 3,
     "issues": []
    },
    "bubble_owner_check": {
@@ -1769,26 +1769,26 @@
    "drinking": 3,
    "caption": "WESTERN CHIP",
    "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/western-chip.png",
-   "rerendered": "2026-12-27T07:33:26"
+   "rerendered": "2026-12-28T03:20:20"
   },
   {
    "title": "BREAKBEAT CHIP",
    "prompt": "last call at the bar, white husky and dog pack, funny: \"BREAK THE ICE, NOT THE BEAT\"",
    "date": "2026-12-27",
    "created": "2026-12-27T02:15:09",
-   "seed": 9218,
+   "seed": 2433931312,
    "description": "Night Sauna Radio-style pixel cover art for Breakbeat Chip: last call at the bar scene; with white husky, little dog pack; wasted drinking mood; a big moon with a face; funny line \"BREAK THE ICE, NOT THE BEAT\".",
    "kind": "cover",
    "source": "master",
    "auto": true,
    "file": "breakbeat-chip.png",
-   "width": 512,
-   "height": 512,
+   "width": 900,
+   "height": 900,
    "style": "sauna",
-   "style_score": 0.8847,
+   "style_score": 0.8851,
    "bubble_check": {
     "ok": true,
-    "count": 24,
+    "count": 3,
     "issues": []
    },
    "bubble_owner_check": {
@@ -1823,26 +1823,26 @@
    "drinking": 3,
    "caption": "BREAKBEAT CHIP",
    "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/breakbeat-chip.png",
-   "rerendered": "2026-12-27T07:33:26"
+   "rerendered": "2026-12-28T03:20:22"
   },
   {
    "title": "LATIN CHIP",
    "prompt": "day sauna by the lake, brown owl and puppy pack, sausages, funny: \"FIESTA ON THE BLANKET\"",
    "date": "2026-12-27",
    "created": "2026-12-27T02:15:26",
-   "seed": 9220,
+   "seed": 3301704942,
    "description": "Night Sauna Radio-style pixel cover art for Latin Chip: day sauna by the lake scene; with brown owl, little dog pack; tipsy drinking mood; a big sun with a face; funny line \"FIESTA ON THE BLANKET\".",
    "kind": "cover",
    "source": "master",
    "auto": true,
    "file": "latin-chip.png",
-   "width": 512,
-   "height": 512,
+   "width": 900,
+   "height": 900,
    "style": "sauna",
-   "style_score": 0.6225,
+   "style_score": 0.6182,
    "bubble_check": {
     "ok": true,
-    "count": 22,
+    "count": 3,
     "issues": []
    },
    "bubble_owner_check": {
@@ -1882,36 +1882,35 @@
    "drinking": 2,
    "caption": "LATIN CHIP",
    "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/latin-chip.png",
-   "rerendered": "2026-12-27T07:33:26"
+   "rerendered": "2026-12-28T03:20:25"
   },
   {
    "title": "DRILL CHIP",
    "prompt": "northern lights aurora cover, brown owl and dog pack, snow and beer, funny: \"DRILL ON THE DECK\"",
    "date": "2026-12-27",
    "created": "2026-12-27T02:28:41",
-   "seed": 9226,
+   "seed": 3888519770,
    "description": "Night Sauna Radio-style pixel cover art for Drill Chip: aurora sky scene; with brown owl, little dog pack; calm drinking mood; a big moon with a face; funny line \"DRILL ON THE DECK\".",
    "kind": "cover",
    "source": "master",
    "auto": true,
    "file": "drill-chip.png",
-   "width": 512,
-   "height": 512,
+   "width": 900,
+   "height": 900,
    "style": "sauna",
-   "style_score": 0.7685,
+   "style_score": 0.7568,
    "bubble_check": {
     "ok": true,
-    "count": 9,
+    "count": 3,
     "issues": []
    },
    "bubble_owner_check": {
     "ok": true,
-    "count": 3,
+    "count": 2,
     "issues": [],
     "owners": [
      "owl",
-     "owl",
-     "puppies"
+     "owl"
     ]
    },
    "bubbles": [
@@ -1922,10 +1921,6 @@
     {
      "text": "WOW!",
      "owner": "owl"
-    },
-    {
-     "text": "HIC!",
-     "owner": "puppies"
     }
    ],
    "scene": "aurora sky",
@@ -1941,26 +1936,26 @@
    "drinking": 1,
    "caption": "DRILL CHIP",
    "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/drill-chip.png",
-   "rerendered": "2026-12-27T07:33:27"
+   "rerendered": "2026-12-28T03:20:27"
   },
   {
    "title": "JALKA KYLBY",
    "prompt": "inside the sauna, owl drinking beer in a wooden leg bath bucket, grey cat napping on the lauteet benches, moon puking in the window, steam rising off the sauna rocks, funny: \"LEGS IN, BEER UP\"",
    "date": "2026-12-27",
    "created": "2026-12-27T02:47:38",
-   "seed": 9201,
+   "seed": 1331537115,
    "description": "Night Sauna Radio-style pixel cover art for Jalka Kylby: owl leg bath in the sauna with a puking moon scene; with brown owl, grey cat; calm drinking mood; a big moon with a face; funny line \"LEGS IN, BEER UP\".",
    "kind": "cover",
    "source": "master",
    "auto": true,
    "file": "jalka-kylby.png",
-   "width": 512,
-   "height": 512,
+   "width": 900,
+   "height": 900,
    "style": "sauna",
-   "style_score": 0.8382,
+   "style_score": 0.8399,
    "bubble_check": {
     "ok": true,
-    "count": 29,
+    "count": 10,
     "issues": []
    },
    "bubble_owner_check": {
@@ -2001,30 +1996,30 @@
    "funny": "LEGS IN, BEER UP",
    "recipe": "scene2:jalka_kylpy",
    "mood": "calm",
-   "face": "happy",
+   "face": "smug",
    "drinking": 1,
    "caption": "JALKA KYLBY",
    "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/jalka-kylby.png",
-   "rerendered": "2026-12-27T07:33:27"
+   "rerendered": "2026-12-28T03:20:29"
   },
   {
    "title": "PIXEL PARADISE",
    "prompt": "pixel paradise dance floor at night, owl DJ scratching two turntables in the DJ booth with pink headphones, white husky and grey cat and the dog pack dancing with paws up, giant speaker stacks, disco ball, laser beams, pixel checkered dance floor, neon sign, moon with sunglasses, confetti, sauna cabin",
    "date": "2026-12-27",
    "created": "2026-12-27T03:28:54",
-   "seed": 424242,
-   "description": "Night Sauna Radio-style pixel cover art for Pixel Paradise: pixel dance floor under the disco moon scene; with white husky, brown owl, little dog pack, grey cat; tipsy drinking mood; a big moon with a face; funny line \"ROCK THE SAUNA HOU...",
+   "seed": 2721541864,
+   "description": "Night Sauna Radio-style pixel cover art for Pixel Paradise: pixel dance floor under the disco moon scene; with white husky, brown owl; tipsy drinking mood; a big moon with a face; funny line \"ONE MORE DROP\".",
    "kind": "cover",
    "source": "master",
    "auto": true,
    "file": "pixel-paradise.png",
-   "width": 512,
-   "height": 512,
+   "width": 900,
+   "height": 900,
    "style": "sauna",
-   "style_score": 0.7985,
+   "style_score": 0.8201,
    "bubble_check": {
     "ok": true,
-    "count": 29,
+    "count": 6,
     "issues": []
    },
    "bubble_owner_check": {
@@ -2035,7 +2030,7 @@
      "husky",
      "husky",
      "owl",
-     "puppies"
+     "husky"
     ]
    },
    "bubbles": [
@@ -2053,52 +2048,49 @@
     },
     {
      "text": "WHEE!",
-     "owner": "puppies"
+     "owner": "husky"
     }
    ],
    "scene": "pixel dance floor under the disco moon",
    "scene_key": "pixel_paradise",
    "cast": [
     "husky",
-    "owl",
-    "puppies",
-    "cat"
+    "owl"
    ],
-   "funny": "ROCK THE SAUNA HOUSE",
+   "funny": "ONE MORE DROP",
    "recipe": "scene2:pixel_paradise",
    "mood": "happy",
    "face": "happy",
    "drinking": 2,
    "caption": "PIXEL PARADISE",
    "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/pixel-paradise.png",
-   "rerendered": "2026-12-27T07:33:27"
+   "rerendered": "2026-12-28T03:20:35"
   },
   {
    "title": "SPACE SHOOTER",
    "prompt": "cover art for Space Shooter: night sauna cabin on a frozen lake, bright green aurora and shooting stars shaped like tiny rockets over the snowy roof, steam from the chimney, white husky and little dog pack on the cabin steps with cold beers, a big smiling moon, funny line \"SHOOT THE STARS, SIP THE BEER\", sauna cabin, snow, cozy glow",
    "date": "2026-12-27",
    "created": "2026-12-27T05:09:04",
-   "seed": 270514,
+   "seed": 2640416579,
    "description": "Night Sauna Radio-style pixel cover art for Space Shooter: aurora sky scene; with white husky, little dog pack; calm drinking mood; a big moon with a face; funny line \"SHOOT THE STARS, SIP THE BEER\".",
    "kind": "cover",
    "source": "master",
    "auto": true,
    "file": "space-shooter.png",
-   "width": 512,
-   "height": 512,
+   "width": 900,
+   "height": 900,
    "style": "sauna",
-   "style_score": 0.7312,
+   "style_score": 0.7321,
    "bubble_check": {
     "ok": true,
-    "count": 12,
+    "count": 2,
     "issues": []
    },
    "bubble_owner_check": {
     "ok": true,
-    "count": 3,
+    "count": 2,
     "issues": [],
     "owners": [
-     "husky",
      "husky",
      "husky"
     ]
@@ -2110,10 +2102,6 @@
     },
     {
      "text": "WOW!",
-     "owner": "husky"
-    },
-    {
-     "text": "HIC!",
      "owner": "husky"
     }
    ],
@@ -2130,26 +2118,26 @@
    "drinking": 1,
    "caption": "SPACE SHOOTER",
    "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/space-shooter.png",
-   "rerendered": "2026-12-27T07:33:27"
+   "rerendered": "2026-12-28T03:21:57"
   },
   {
    "title": "PENTIUM PUNK",
    "prompt": "pentium punk DOS PC punk night at the sauna, beige CRT computer and big speaker by the log cabin, husky and dog pack pogo, owl and cat, beer cans, funny line \"C: RUN PUNK.BAT\"",
    "date": "2026-12-27",
    "created": "2026-12-27T08:41:20",
-   "seed": 20261227,
-   "description": "Night Sauna Radio-style pixel cover art for Pentium Punk: DOS punk PC stage under the red doom moon scene; with white husky, brown owl, little dog pack, grey cat; wasted drinking mood; a big moon with a face; funny line \"C: RUN PUNK.BAT\".",
+   "seed": 1189994113,
+   "description": "Night Sauna Radio-style pixel cover art for Pentium Punk: DOS punk PC stage under the red doom moon scene; with white husky, brown owl; wasted drinking mood; a big moon with a face; funny line \"C: RUN PUNK.BAT\".",
    "kind": "cover",
    "source": "master",
-   "auto": false,
+   "auto": true,
    "file": "pentium-punk.png",
-   "width": 512,
-   "height": 512,
+   "width": 900,
+   "height": 900,
    "style": "sauna",
-   "style_score": 0.7421,
+   "style_score": 0.7468,
    "bubble_check": {
     "ok": true,
-    "count": 28,
+    "count": 2,
     "issues": []
    },
    "bubble_owner_check": {
@@ -2180,9 +2168,7 @@
    "scene_key": "doom_punk",
    "cast": [
     "husky",
-    "owl",
-    "puppies",
-    "cat"
+    "owl"
    ],
    "funny": "C: RUN PUNK.BAT",
    "recipe": "scene2:doom_punk",
@@ -2190,37 +2176,37 @@
    "face": "wink",
    "drinking": 3,
    "caption": "PENTIUM PUNK",
-   "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/pentium-punk.png"
+   "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/pentium-punk.png",
+   "rerendered": "2026-12-28T03:22:10"
   },
   {
    "title": "COMET SAUNA",
    "prompt": "comet sauna, wild out of this world space sauna cabin riding a comet, ringed planet with a face, glowing cosmic hot spring pool, floating bucket ladle log and beer cans in zero gravity, lightning in space storm clouds, husky owl dog pack cat, funny line \"ZERO G, FULL STEAM\"",
    "date": "2026-12-27",
    "created": "2026-12-27T08:59:10",
-   "seed": 271227,
-   "description": "Night Sauna Radio-style pixel art for Comet Sauna: comet sauna riding through deep space scene; with white husky, brown owl, little dog pack, grey cat; wasted drinking mood; a big moon with a face; funny line \"ZERO G, FULL STEAM\".",
+   "seed": 2994086026,
+   "description": "Night Sauna Radio-style pixel art for Comet Sauna: comet sauna riding through deep space scene; with white husky, brown owl; wasted drinking mood; a big moon with a face; funny line \"ZERO G, FULL STEAM\".",
    "kind": "art",
    "source": "master",
-   "auto": false,
+   "auto": true,
    "file": "comet-sauna-20261227-085910-1227.png",
-   "width": 512,
-   "height": 512,
+   "width": 900,
+   "height": 900,
    "style": "sauna",
-   "style_score": 0.7794,
+   "style_score": 0.7807,
    "bubble_check": {
     "ok": true,
-    "count": 29,
+    "count": 4,
     "issues": []
    },
    "bubble_owner_check": {
     "ok": true,
-    "count": 4,
+    "count": 3,
     "issues": [],
     "owners": [
      "husky",
-     "puppies",
-     "owl",
-     "cat"
+     "husky",
+     "owl"
     ]
    },
    "bubbles": [
@@ -2230,24 +2216,18 @@
     },
     {
      "text": "WHEE!",
-     "owner": "puppies"
+     "owner": "husky"
     },
     {
      "text": "HOOT!",
      "owner": "owl"
-    },
-    {
-     "text": "MEOW!",
-     "owner": "cat"
     }
    ],
    "scene": "comet sauna riding through deep space",
    "scene_key": "comet_sauna",
    "cast": [
     "husky",
-    "owl",
-    "puppies",
-    "cat"
+    "owl"
    ],
    "funny": "ZERO G, FULL STEAM",
    "recipe": "scene2:comet_sauna",
@@ -2255,7 +2235,8 @@
    "face": "laugh",
    "drinking": 3,
    "caption": "ZERO G, FULL STEAM",
-   "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/comet-sauna-20261227-085910-1227.png"
+   "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/comet-sauna-20261227-085910-1227.png",
+   "rerendered": "2026-12-28T03:22:12"
   },
   {
    "title": "FATBIKE SNOWY TRAIL",
