@@ -1,6 +1,6 @@
 {
  "format": "slave-art-gallery-1",
- "updated": "2026-12-28T06:12:11",
+ "updated": "2026-12-28T06:13:04",
  "arts": [
   {
    "title": "NIGHT SAUNA",
@@ -2514,52 +2514,56 @@
   },
   {
    "title": "STEEL SERPENT",
-   "prompt": "last call at the bar scene, dog pack, grey cat, summer golden hour, wild mood, pixel art, funny: \"PEDAL NOW, BEER LATER\"",
+   "prompt": "A dark steel-blue sauna ferry on black water at night, a lone owl in a thick cloak on the cold deck, red lantern glow, misty air, mysterious mood, funny: \"THE STEAM HAS TEETH\", deep shadows",
    "date": "2026-12-28",
-   "created": "2026-12-28T06:12:09",
-   "seed": 930022127,
-   "description": "Night Sauna Radio-style pixel cover art for Steel Serpent: last call at the bar scene; with little dog pack, grey cat; wasted drinking mood; a big moon with a face; funny line \"PEDAL NOW, BEER LATER\".",
+   "created": "2026-12-28T06:13:03",
+   "seed": 420691,
+   "description": "Night Sauna Radio-style pixel cover art for Steel Serpent: sauna ferry boat on the lake at night scene; with brown owl; wasted drinking mood; a big moon with a face; funny line \"THE STEAM HAS TEETH\".",
    "kind": "cover",
    "source": "master",
-   "auto": true,
+   "auto": false,
    "file": "steel-serpent.png",
    "width": 512,
    "height": 512,
    "style": "sauna",
-   "style_score": 0.8995,
+   "style_score": 0.8635,
    "bubble_check": {
     "ok": true,
-    "count": 4,
+    "count": 7,
     "issues": []
    },
    "bubble_owner_check": {
     "ok": true,
-    "count": 2,
+    "count": 3,
     "issues": [],
     "owners": [
-     "cat",
-     "cat"
+     "owl",
+     "owl",
+     "owl"
     ]
    },
    "bubbles": [
     {
-     "text": "ZZZ...",
-     "owner": "cat"
+     "text": "HOOT!",
+     "owner": "owl"
     },
     {
-     "text": "ZZZ",
-     "owner": "cat"
+     "text": "BURP!",
+     "owner": "owl"
+    },
+    {
+     "text": "HIC!",
+     "owner": "owl"
     }
    ],
-   "scene": "last call at the bar",
-   "scene_key": "last_call_bar",
+   "scene": "sauna ferry boat on the lake at night",
+   "scene_key": "sauna_ferry",
    "cast": [
-    "puppies",
-    "cat"
+    "owl"
    ],
-   "funny": "PEDAL NOW, BEER LATER",
-   "recipe": "scene2:last_call_bar",
-   "mood": "happy",
+   "funny": "THE STEAM HAS TEETH",
+   "recipe": "scene2:sauna_ferry",
+   "mood": "wild",
    "face": "laugh",
    "drinking": 3,
    "caption": "STEEL SERPENT",
