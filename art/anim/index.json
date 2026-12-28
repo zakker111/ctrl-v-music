@@ -1,7 +1,7 @@
 {
  "format": "slave-art-anim-1",
  "version": 2,
- "updated": "2026-12-28T22:50:42+02:00",
+ "updated": "2026-12-28T22:53:21+02:00",
  "loop_s": 8.0,
  "fps": 15,
  "frames": 120,
@@ -4021,6 +4021,97 @@
     }
    },
    "bytes": 1796138
+  },
+  "turbo-skank": {
+   "slug": "turbo-skank",
+   "title": "TURBO SKANK",
+   "kind": "cover",
+   "style": "sauna",
+   "scene": "sauna stove",
+   "scene_key": "sauna_stove",
+   "face": "happy",
+   "cast": [
+    "husky",
+    "owl"
+   ],
+   "funny": "KIUAS IS COOKING",
+   "source": "turbo-skank.png",
+   "source_width": 900,
+   "source_sha16": "435bf9480ff3add0",
+   "source_size": 17284,
+   "engine": 2,
+   "recipe": 2,
+   "render_rev": 3,
+   "recipe_name": "scene2:sauna_stove",
+   "loop_s": 8.0,
+   "fps": 15,
+   "frames": 120,
+   "made_at": "2026-12-28T22:53:21+02:00",
+   "seamless": true,
+   "frame0_equals_end": true,
+   "seam_to_step_ratio": 0.256,
+   "seam": {
+    "frames": 120,
+    "frame0_equals_end": true,
+    "seam_diff": 0.6707,
+    "step_diff": 2.6158,
+    "seam_to_step_ratio": 0.256,
+    "seamless": true
+   },
+   "text_count": 10,
+   "texts_loop": true,
+   "sun_moon": "moon",
+   "effects": [
+    "seamless loop",
+    "text pop, bob and fade loop",
+    "moon face blink",
+    "moon glow breathing",
+    "moon slow bob",
+    "moon craters drift",
+    "moon colour breathes",
+    "character bob and breathe",
+    "bottles and cans wobble",
+    "sign text loop",
+    "bubbles pop bob and fade in a loop",
+    "funny line text loop",
+    "stove glow and steam",
+    "hot stone embers",
+    "sparkles",
+    "warm sway",
+    "scanline sweep",
+    "vignette"
+   ],
+   "files": {
+    "mp4_900": {
+     "name": "turbo-skank-900.mp4",
+     "bytes": 375472,
+     "mime": "video/mp4",
+     "width": 900,
+     "height": 900
+    },
+    "mp4_512": {
+     "name": "turbo-skank-512.mp4",
+     "bytes": 222109,
+     "mime": "video/mp4",
+     "width": 512,
+     "height": 512
+    },
+    "webp_512": {
+     "name": "turbo-skank-320.webp",
+     "bytes": 542468,
+     "mime": "image/webp",
+     "width": 320,
+     "height": 320
+    },
+    "gif": {
+     "name": "turbo-skank.gif",
+     "bytes": 607096,
+     "mime": "image/gif",
+     "width": 280,
+     "height": 280
+    }
+   },
+   "bytes": 1747145
   }
  }
 }

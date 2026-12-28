@@ -1,6 +1,6 @@
 {
  "format": "slave-art-gallery-1",
- "updated": "2026-12-28T22:53:21",
+ "updated": "2026-12-28T22:54:09",
  "arts": [
   {
    "title": "NIGHT SAUNA",
@@ -2631,6 +2631,59 @@
    "drinking": 2,
    "caption": "TURBO SKANK",
    "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/turbo-skank.png"
+  },
+  {
+   "title": "SURF BOMBER",
+   "prompt": "Night Sauna Radio-style pixel cover art for Surf Bomber: frozen waterfall surf session with a board and spray on the ice scene; with little dog pack and grey feline; tipsy drinking mood; a big moon with a face; funny line \"SURF THE STEAM\".",
+   "date": "2026-12-28",
+   "created": "2026-12-28T22:54:08",
+   "seed": 8899,
+   "description": "Night Sauna Radio-style pixel cover art for Surf Bomber: aurora sky scene; with little dog pack, grey cat; wasted drinking mood; a big moon with a face; funny line \"SURF THE STEAM\".",
+   "kind": "cover",
+   "source": "master",
+   "auto": false,
+   "file": "surf-bomber.png",
+   "width": 900,
+   "height": 900,
+   "style": "sauna",
+   "style_score": 0.7646,
+   "bubble_check": {
+    "ok": true,
+    "count": 2,
+    "issues": []
+   },
+   "bubble_owner_check": {
+    "ok": true,
+    "count": 2,
+    "issues": [],
+    "owners": [
+     "cat",
+     "puppies"
+    ]
+   },
+   "bubbles": [
+    {
+     "text": "MEOW!",
+     "owner": "cat"
+    },
+    {
+     "text": "BURP!",
+     "owner": "puppies"
+    }
+   ],
+   "scene": "aurora sky",
+   "scene_key": "aurora_sky",
+   "cast": [
+    "puppies",
+    "cat"
+   ],
+   "funny": "SURF THE STEAM",
+   "recipe": "scene2:aurora_sky",
+   "mood": "wild",
+   "face": "laugh",
+   "drinking": 3,
+   "caption": "SURF BOMBER",
+   "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/surf-bomber.png"
   }
  ]
 }
