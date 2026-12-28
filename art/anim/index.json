@@ -1,7 +1,7 @@
 {
  "format": "slave-art-anim-1",
  "version": 2,
- "updated": "2026-12-28T06:13:35+02:00",
+ "updated": "2026-12-28T06:22:02+02:00",
  "loop_s": 8.0,
  "fps": 15,
  "frames": 120,
@@ -3757,95 +3757,6 @@
    },
    "bytes": 2012390
   },
-  "dawn-raider": {
-   "slug": "dawn-raider",
-   "title": "DAWN RAIDER",
-   "kind": "cover",
-   "style": "sauna",
-   "scene": "lakeside swing under the midnight sun",
-   "scene_key": "lake_swing",
-   "face": "laugh",
-   "cast": [
-    "owl",
-    "puppies"
-   ],
-   "funny": "SWING INTO THE SUN",
-   "source": "dawn-raider.png",
-   "source_width": 512,
-   "source_sha16": "736ad62f46f4bf28",
-   "source_size": 18581,
-   "engine": 2,
-   "recipe": 2,
-   "render_rev": 3,
-   "recipe_name": "scene2:lake_swing",
-   "loop_s": 8.0,
-   "fps": 15,
-   "frames": 120,
-   "made_at": "2026-12-28T06:13:20+02:00",
-   "seamless": true,
-   "frame0_equals_end": true,
-   "seam_to_step_ratio": 0.172,
-   "seam": {
-    "frames": 120,
-    "frame0_equals_end": true,
-    "seam_diff": 0.3542,
-    "step_diff": 2.0564,
-    "seam_to_step_ratio": 0.172,
-    "seamless": true
-   },
-   "text_count": 8,
-   "texts_loop": true,
-   "sun_moon": "sun",
-   "effects": [
-    "seamless loop",
-    "text pop, bob and fade loop",
-    "sun face blink",
-    "sun glow breathing",
-    "sun slow bob",
-    "sun rays turn",
-    "sun colour breathes",
-    "character bob and breathe",
-    "bottles and cans wobble",
-    "sign text loop",
-    "bubbles pop bob and fade in a loop",
-    "funny line text loop",
-    "sparkles",
-    "notes drift",
-    "scanline sweep",
-    "vignette"
-   ],
-   "files": {
-    "mp4_900": {
-     "name": "dawn-raider-900.mp4",
-     "bytes": 466264,
-     "mime": "video/mp4",
-     "width": 900,
-     "height": 900
-    },
-    "mp4_512": {
-     "name": "dawn-raider-512.mp4",
-     "bytes": 239182,
-     "mime": "video/mp4",
-     "width": 512,
-     "height": 512
-    },
-    "webp_512": {
-     "name": "dawn-raider-320.webp",
-     "bytes": 583188,
-     "mime": "image/webp",
-     "width": 320,
-     "height": 320
-    },
-    "gif": {
-     "name": "dawn-raider.gif",
-     "bytes": 507504,
-     "mime": "image/gif",
-     "width": 280,
-     "height": 280
-    }
-   },
-   "bytes": 1796138
-  },
   "bubblegum-bolt": {
    "slug": "bubblegum-bolt",
    "title": "BUBBLEGUM BOLT",
@@ -3859,9 +3770,9 @@
    ],
    "funny": "SKATE OR POP",
    "source": "bubblegum-bolt.png",
-   "source_width": 512,
-   "source_sha16": "edbdc86fdec8b235",
-   "source_size": 18324,
+   "source_width": 900,
+   "source_sha16": "b081aa21e5b60a3a",
+   "source_size": 20218,
    "engine": 2,
    "recipe": 2,
    "render_rev": 3,
@@ -3869,7 +3780,7 @@
    "loop_s": 8.0,
    "fps": 15,
    "frames": 120,
-   "made_at": "2026-12-28T06:13:28+02:00",
+   "made_at": "2026-12-28T06:21:37+02:00",
    "seamless": true,
    "frame0_equals_end": true,
    "seam_to_step_ratio": 0.08,
@@ -3947,9 +3858,9 @@
    ],
    "funny": "THE STEAM HAS TEETH",
    "source": "steel-serpent.png",
-   "source_width": 512,
-   "source_sha16": "8df32d6c894d5dcd",
-   "source_size": 16819,
+   "source_width": 900,
+   "source_sha16": "a430cebb3c98b195",
+   "source_size": 19332,
    "engine": 2,
    "recipe": 2,
    "render_rev": 3,
@@ -3957,7 +3868,7 @@
    "loop_s": 8.0,
    "fps": 15,
    "frames": 120,
-   "made_at": "2026-12-28T06:13:35+02:00",
+   "made_at": "2026-12-28T06:22:00+02:00",
    "seamless": true,
    "frame0_equals_end": true,
    "seam_to_step_ratio": 0.371,
@@ -4021,6 +3932,95 @@
     }
    },
    "bytes": 1594436
+  },
+  "dawn-raider": {
+   "slug": "dawn-raider",
+   "title": "DAWN RAIDER",
+   "kind": "cover",
+   "style": "sauna",
+   "scene": "lakeside swing under the midnight sun",
+   "scene_key": "lake_swing",
+   "face": "laugh",
+   "cast": [
+    "owl",
+    "puppies"
+   ],
+   "funny": "SWING INTO THE SUN",
+   "source": "dawn-raider.png",
+   "source_width": 900,
+   "source_sha16": "069bd1c717527c8c",
+   "source_size": 20599,
+   "engine": 2,
+   "recipe": 2,
+   "render_rev": 3,
+   "recipe_name": "scene2:lake_swing",
+   "loop_s": 8.0,
+   "fps": 15,
+   "frames": 120,
+   "made_at": "2026-12-28T06:22:02+02:00",
+   "seamless": true,
+   "frame0_equals_end": true,
+   "seam_to_step_ratio": 0.172,
+   "seam": {
+    "frames": 120,
+    "frame0_equals_end": true,
+    "seam_diff": 0.3542,
+    "step_diff": 2.0564,
+    "seam_to_step_ratio": 0.172,
+    "seamless": true
+   },
+   "text_count": 8,
+   "texts_loop": true,
+   "sun_moon": "sun",
+   "effects": [
+    "seamless loop",
+    "text pop, bob and fade loop",
+    "sun face blink",
+    "sun glow breathing",
+    "sun slow bob",
+    "sun rays turn",
+    "sun colour breathes",
+    "character bob and breathe",
+    "bottles and cans wobble",
+    "sign text loop",
+    "bubbles pop bob and fade in a loop",
+    "funny line text loop",
+    "sparkles",
+    "notes drift",
+    "scanline sweep",
+    "vignette"
+   ],
+   "files": {
+    "mp4_900": {
+     "name": "dawn-raider-900.mp4",
+     "bytes": 466264,
+     "mime": "video/mp4",
+     "width": 900,
+     "height": 900
+    },
+    "mp4_512": {
+     "name": "dawn-raider-512.mp4",
+     "bytes": 239182,
+     "mime": "video/mp4",
+     "width": 512,
+     "height": 512
+    },
+    "webp_512": {
+     "name": "dawn-raider-320.webp",
+     "bytes": 583188,
+     "mime": "image/webp",
+     "width": 320,
+     "height": 320
+    },
+    "gif": {
+     "name": "dawn-raider.gif",
+     "bytes": 507504,
+     "mime": "image/gif",
+     "width": 280,
+     "height": 280
+    }
+   },
+   "bytes": 1796138
   }
  }
 }

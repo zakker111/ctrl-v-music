@@ -1,6 +1,6 @@
 {
  "format": "slave-art-gallery-1",
- "updated": "2026-12-28T06:13:04",
+ "updated": "2026-12-28T06:22:02",
  "arts": [
   {
    "title": "NIGHT SAUNA",
@@ -2413,76 +2413,23 @@
    "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/mind-the-steam-20261228-022816-1408.png"
   },
   {
-   "title": "DAWN RAIDER",
-   "prompt": "Golden sunrise over the water, playful puppies and a brown owl on a wooden swing, bright adventure mood, warm stripes and vivid colors, funny: \"SWING INTO THE SUN\", amber light, bold shapes",
-   "date": "2026-12-28",
-   "created": "2026-12-28T06:12:07",
-   "seed": 943955199,
-   "description": "Night Sauna Radio-style pixel cover art for Dawn Raider: lakeside swing under the midnight sun scene; with brown owl, little dog pack; wasted drinking mood; a big sun with a face; funny line \"SWING INTO THE SUN\".",
-   "kind": "cover",
-   "source": "master",
-   "auto": false,
-   "file": "dawn-raider.png",
-   "width": 512,
-   "height": 512,
-   "style": "sauna",
-   "style_score": 0.6383,
-   "bubble_check": {
-    "ok": true,
-    "count": 4,
-    "issues": []
-   },
-   "bubble_owner_check": {
-    "ok": true,
-    "count": 2,
-    "issues": [],
-    "owners": [
-     "owl",
-     "puppies"
-    ]
-   },
-   "bubbles": [
-    {
-     "text": "HOOT!",
-     "owner": "owl"
-    },
-    {
-     "text": "BURP!",
-     "owner": "puppies"
-    }
-   ],
-   "scene": "lakeside swing under the midnight sun",
-   "scene_key": "lake_swing",
-   "cast": [
-    "owl",
-    "puppies"
-   ],
-   "funny": "SWING INTO THE SUN",
-   "recipe": "scene2:lake_swing",
-   "mood": "wild",
-   "face": "laugh",
-   "drinking": 3,
-   "caption": "DAWN RAIDER",
-   "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/dawn-raider.png"
-  },
-  {
    "title": "BUBBLEGUM BOLT",
    "prompt": "Bubblegum pink and blue string lights over a skating rink, playful puppies in tiny skates, bubbly pop energy, funny: \"SKATE OR POP\", violet dusk",
    "date": "2026-12-28",
-   "created": "2026-12-28T06:12:08",
+   "created": "2026-12-28T06:21:24",
    "seed": 1975936270,
    "description": "Night Sauna Radio-style pixel cover art for Bubblegum Bolt: frozen lake ice rink with string lights scene; with little dog pack; calm drinking mood; a big moon with a face; funny line \"SKATE OR POP\".",
    "kind": "cover",
    "source": "master",
    "auto": false,
    "file": "bubblegum-bolt.png",
-   "width": 512,
-   "height": 512,
+   "width": 900,
+   "height": 900,
    "style": "sauna",
-   "style_score": 0.6695,
+   "style_score": 0.6675,
    "bubble_check": {
     "ok": true,
-    "count": 1,
+    "count": 0,
     "issues": []
    },
    "bubble_owner_check": {
@@ -2516,20 +2463,20 @@
    "title": "STEEL SERPENT",
    "prompt": "A dark steel-blue sauna ferry on black water at night, a lone owl in a thick cloak on the cold deck, red lantern glow, misty air, mysterious mood, funny: \"THE STEAM HAS TEETH\", deep shadows",
    "date": "2026-12-28",
-   "created": "2026-12-28T06:13:03",
+   "created": "2026-12-28T06:21:49",
    "seed": 420691,
    "description": "Night Sauna Radio-style pixel cover art for Steel Serpent: sauna ferry boat on the lake at night scene; with brown owl; wasted drinking mood; a big moon with a face; funny line \"THE STEAM HAS TEETH\".",
    "kind": "cover",
    "source": "master",
    "auto": false,
    "file": "steel-serpent.png",
-   "width": 512,
-   "height": 512,
+   "width": 900,
+   "height": 900,
    "style": "sauna",
-   "style_score": 0.8635,
+   "style_score": 0.8637,
    "bubble_check": {
     "ok": true,
-    "count": 7,
+    "count": 6,
     "issues": []
    },
    "bubble_owner_check": {
@@ -2568,6 +2515,59 @@
    "drinking": 3,
    "caption": "STEEL SERPENT",
    "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/steel-serpent.png"
+  },
+  {
+   "title": "DAWN RAIDER",
+   "prompt": "Golden sunrise over the water, playful puppies and a brown owl on a wooden swing, bright adventure mood, warm stripes and vivid colors, funny: \"SWING INTO THE SUN\", amber light, bold shapes",
+   "date": "2026-12-28",
+   "created": "2026-12-28T06:22:01",
+   "seed": 943955199,
+   "description": "Night Sauna Radio-style pixel cover art for Dawn Raider: lakeside swing under the midnight sun scene; with brown owl, little dog pack; wasted drinking mood; a big sun with a face; funny line \"SWING INTO THE SUN\".",
+   "kind": "cover",
+   "source": "master",
+   "auto": false,
+   "file": "dawn-raider.png",
+   "width": 900,
+   "height": 900,
+   "style": "sauna",
+   "style_score": 0.6353,
+   "bubble_check": {
+    "ok": true,
+    "count": 3,
+    "issues": []
+   },
+   "bubble_owner_check": {
+    "ok": true,
+    "count": 2,
+    "issues": [],
+    "owners": [
+     "owl",
+     "puppies"
+    ]
+   },
+   "bubbles": [
+    {
+     "text": "HOOT!",
+     "owner": "owl"
+    },
+    {
+     "text": "BURP!",
+     "owner": "puppies"
+    }
+   ],
+   "scene": "lakeside swing under the midnight sun",
+   "scene_key": "lake_swing",
+   "cast": [
+    "owl",
+    "puppies"
+   ],
+   "funny": "SWING INTO THE SUN",
+   "recipe": "scene2:lake_swing",
+   "mood": "wild",
+   "face": "laugh",
+   "drinking": 3,
+   "caption": "DAWN RAIDER",
+   "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/dawn-raider.png"
   }
  ]
 }
