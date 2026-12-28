@@ -1,7 +1,7 @@
 {
  "format": "slave-art-anim-1",
  "version": 2,
- "updated": "2026-12-29T00:02:20+02:00",
+ "updated": "2026-12-29T00:03:03+02:00",
  "loop_s": 8.0,
  "fps": 15,
  "frames": 120,
@@ -4385,6 +4385,99 @@
     }
    },
    "bytes": 1798014
+  },
+  "drum-and-bass-chip": {
+   "slug": "drum-and-bass-chip",
+   "title": "DRUM AND BASS CHIP",
+   "kind": "cover",
+   "style": "sauna",
+   "scene": "cat on the roof",
+   "scene_key": "cat_roof",
+   "face": "laugh",
+   "cast": [
+    "husky",
+    "cat"
+   ],
+   "funny": "THE CAT BROKE THE ROOF",
+   "source": "drum-and-bass-chip.png",
+   "source_width": 512,
+   "source_sha16": "b1e9b265f94b2036",
+   "source_size": 21257,
+   "engine": 2,
+   "recipe": 2,
+   "render_rev": 3,
+   "recipe_name": "scene2:cat_roof",
+   "loop_s": 8.0,
+   "fps": 15,
+   "frames": 120,
+   "made_at": "2026-12-29T00:03:03+02:00",
+   "seamless": true,
+   "frame0_equals_end": true,
+   "seam_to_step_ratio": 0.416,
+   "seam": {
+    "frames": 120,
+    "frame0_equals_end": true,
+    "seam_diff": 0.9795,
+    "step_diff": 2.3563,
+    "seam_to_step_ratio": 0.416,
+    "seamless": true
+   },
+   "text_count": 8,
+   "texts_loop": true,
+   "sun_moon": "moon",
+   "effects": [
+    "seamless loop",
+    "text pop, bob and fade loop",
+    "moon face blink",
+    "moon glow breathing",
+    "moon slow bob",
+    "moon craters drift",
+    "moon colour breathes",
+    "character bob and breathe",
+    "bottles and cans wobble",
+    "sign text loop",
+    "bubbles pop bob and fade in a loop",
+    "funny line text loop",
+    "sleepy breathing and rising Zzz",
+    "chimney smoke",
+    "lantern glow",
+    "cat and owl bob",
+    "sparkles",
+    "roof sway",
+    "scanline sweep",
+    "vignette"
+   ],
+   "files": {
+    "mp4_900": {
+     "name": "drum-and-bass-chip-900.mp4",
+     "bytes": 445261,
+     "mime": "video/mp4",
+     "width": 900,
+     "height": 900
+    },
+    "mp4_512": {
+     "name": "drum-and-bass-chip-512.mp4",
+     "bytes": 250190,
+     "mime": "video/mp4",
+     "width": 512,
+     "height": 512
+    },
+    "webp_512": {
+     "name": "drum-and-bass-chip-320.webp",
+     "bytes": 600518,
+     "mime": "image/webp",
+     "width": 320,
+     "height": 320
+    },
+    "gif": {
+     "name": "drum-and-bass-chip.gif",
+     "bytes": 636214,
+     "mime": "image/gif",
+     "width": 280,
+     "height": 280
+    }
+   },
+   "bytes": 1932183
   }
  }
 }
