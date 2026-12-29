@@ -1,6 +1,6 @@
 {
  "format": "slave-art-gallery-1",
- "updated": "2026-12-29T02:37:43",
+ "updated": "2026-12-29T21:45:34",
  "arts": [
   {
    "title": "NIGHT SAUNA",
@@ -3556,6 +3556,65 @@
    "drinking": 2,
    "caption": "HINDSIGHT",
    "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/night-desert-camp-20261229-023742-4625.png"
+  },
+  {
+   "title": "BOILER ROOM BOP",
+   "prompt": "BOILER ROOM BOP: inside the sauna scene, a hot steaming boiler and copper pipes, a brass trumpet and a double bass on the bench, white husky and brown owl jamming, tipsy drinking mood, a big moon with a face, funny line \"STOKE THE BOILER\"",
+   "date": "2026-12-29",
+   "created": "2026-12-29T21:45:33",
+   "seed": 1927018898,
+   "description": "Night Sauna Radio-style pixel cover art for Boiler Room Bop: inside the sauna scene; with white husky, brown owl; wasted drinking mood; a big moon with a face; funny line \"STOKE THE BOILER\".",
+   "kind": "cover",
+   "source": "slave",
+   "auto": true,
+   "file": "boiler-room-bop.png",
+   "width": 512,
+   "height": 512,
+   "style": "sauna",
+   "style_score": 0.8238,
+   "bubble_check": {
+    "ok": true,
+    "count": 4,
+    "issues": []
+   },
+   "bubble_owner_check": {
+    "ok": true,
+    "count": 3,
+    "issues": [],
+    "owners": [
+     "owl",
+     "husky",
+     "husky"
+    ]
+   },
+   "bubbles": [
+    {
+     "text": "HOOT!",
+     "owner": "owl"
+    },
+    {
+     "text": "BURP!",
+     "owner": "husky"
+    },
+    {
+     "text": "HIC!",
+     "owner": "husky"
+    }
+   ],
+   "scene": "inside the sauna",
+   "scene_key": "sauna_inside",
+   "layout": "mirror:20:-24:1.06",
+   "cast": [
+    "husky",
+    "owl"
+   ],
+   "funny": "STOKE THE BOILER",
+   "recipe": "scene2:sauna_inside",
+   "mood": "wild",
+   "face": "laugh",
+   "drinking": 3,
+   "caption": "BOILER ROOM BOP",
+   "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/boiler-room-bop.png"
   }
  ]
 }
