@@ -1,0 +1,67 @@
+name: Repair CTRL-C page
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - ".github/workflows/repair-page.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  repair:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Restore index.html and drop duplicate cards
+        run: |
+          set -euo pipefail
+          git checkout fb44e86cd26a09e213b4a0a8d1e80cf4b0855918 -- index.html
+          python3 - <<'PY'
+          import re
+          p = "index.html"
+          h = open(p, encoding="utf-8").read()
+          slugs = [
+              "slave-latin-chip-20261227-015757",
+              "slave-march-chip-20261227-003418",
+              "slave-march-chip-20261227-061501",
+              "slave-platformer-happy-20261227-015532",
+              "slave-racing-fast-20261227-000911",
+              "slave-reggae-chip-20261229-010108",
+              "slave-techno-chip-20261227-005457",
+          ]
+          for s in slugs:
+              h = re.sub(r'[ \t]*<section class="song" data-slug="' + re.escape(s) + r'".*?</section>\s*\n?', '', h, flags=re.S)
+              h = re.sub(r'<li style="margin:6px 0"><a href="#song-' + re.escape(s) + r'".*?</li>', '', h, flags=re.S)
+          cards = h.count('data-slug="')
+          assert len(h) > 200000, "page too small"
+          assert "PLACEHOLDER" not in h, "placeholder text"
+          assert cards > 20, "too few cards"
+          open(p, "w", encoding="utf-8").write(h)
+          print("cards", cards, "size", len(h))
+          PY
+
+      - name: Remove test junk
+        run: |
+          set -euo pipefail
+          git rm -q --ignore-unmatch tmp/test-empty.txt || true
+
+      - name: Commit and push
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add index.html
+          git commit -m "Restore CTRL-C page and remove duplicate song cards" || echo "nothing to commit"
+          pushed=0
+          for try in 1 2 3 4 5; do
+            if git push origin HEAD:main; then pushed=1; break; fi
+            echo "push retry $try"
+            git pull --rebase --autostash origin main
+            sleep 5
+          done
+          test "$pushed" = 1
