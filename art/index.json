@@ -1,6 +1,6 @@
 {
  "format": "slave-art-gallery-1",
- "updated": "2026-12-29T02:19:21",
+ "updated": "2026-12-29T02:19:28",
  "arts": [
   {
    "title": "NIGHT SAUNA",
@@ -3327,6 +3327,59 @@
    "drinking": 1,
    "caption": "LAST CARROT",
    "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/night-winter-market-20261229-021920-0345.png"
+  },
+  {
+   "title": "NIGHT FROZEN WATERFALL",
+   "prompt": "a night frozen waterfall on a black cliff, one husky pup and a lantern, funny: HOLD TIGHT",
+   "date": "2026-12-29",
+   "created": "2026-12-29T02:19:27",
+   "seed": 1623067103,
+   "description": "Night Sauna Radio-style pixel art for Night Frozen Waterfall: frozen waterfall in the snow scene; with white husky; tipsy drinking mood; a big moon with a face; funny line \"HOLD TIGHT\".",
+   "kind": "art",
+   "source": "master",
+   "auto": false,
+   "file": "night-frozen-waterfall-20261229-021927-7103.png",
+   "width": 512,
+   "height": 512,
+   "style": "sauna",
+   "style_score": 0.6796,
+   "bubble_check": {
+    "ok": true,
+    "count": 1,
+    "issues": []
+   },
+   "bubble_owner_check": {
+    "ok": true,
+    "count": 2,
+    "issues": [],
+    "owners": [
+     "husky",
+     "husky"
+    ]
+   },
+   "bubbles": [
+    {
+     "text": "HIC!",
+     "owner": "husky"
+    },
+    {
+     "text": "HIC!",
+     "owner": "husky"
+    }
+   ],
+   "scene": "frozen waterfall in the snow",
+   "scene_key": "frozen_falls",
+   "layout": "plain:20:24:1.22",
+   "cast": [
+    "husky"
+   ],
+   "funny": "HOLD TIGHT",
+   "recipe": "scene2:frozen_falls",
+   "mood": "happy",
+   "face": "happy",
+   "drinking": 2,
+   "caption": "HOLD TIGHT",
+   "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/night-frozen-waterfall-20261229-021927-7103.png"
   }
  ]
 }

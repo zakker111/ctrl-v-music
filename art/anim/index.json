@@ -1,7 +1,7 @@
 {
  "format": "slave-art-anim-1",
  "version": 2,
- "updated": "2026-12-29T02:18:34+02:00",
+ "updated": "2026-12-29T02:19:21+02:00",
  "loop_s": 8.0,
  "fps": 15,
  "frames": 120,
@@ -4940,6 +4940,94 @@
     }
    },
    "bytes": 2189781
+  },
+  "night-winter-market-20261229-021920-0345": {
+   "slug": "night-winter-market-20261229-021920-0345",
+   "title": "NIGHT WINTER MARKET",
+   "kind": "art",
+   "style": "sauna",
+   "scene": "winter market stalls by the sauna at night",
+   "scene_key": "winter_market",
+   "face": "smug",
+   "cast": [
+    "owl"
+   ],
+   "funny": "LAST CARROT",
+   "source": "night-winter-market-20261229-021920-0345.png",
+   "source_width": 512,
+   "source_sha16": "a92b33a7167b7bca",
+   "source_size": 17150,
+   "engine": 2,
+   "recipe": 2,
+   "render_rev": 3,
+   "recipe_name": "scene2:winter_market",
+   "loop_s": 8.0,
+   "fps": 15,
+   "frames": 120,
+   "made_at": "2026-12-29T02:19:21+02:00",
+   "seamless": true,
+   "frame0_equals_end": true,
+   "seam_to_step_ratio": 0.237,
+   "seam": {
+    "frames": 120,
+    "frame0_equals_end": true,
+    "seam_diff": 0.3063,
+    "step_diff": 1.2921,
+    "seam_to_step_ratio": 0.237,
+    "seamless": true
+   },
+   "text_count": 8,
+   "texts_loop": true,
+   "sun_moon": "moon",
+   "effects": [
+    "seamless loop",
+    "text pop, bob and fade loop",
+    "moon face blink",
+    "moon glow breathing",
+    "moon slow bob",
+    "moon craters drift",
+    "moon colour breathes",
+    "character bob and breathe",
+    "bottles and cans wobble",
+    "sign text loop",
+    "bubbles pop bob and fade in a loop",
+    "funny line text loop",
+    "sparkles",
+    "notes drift",
+    "scanline sweep",
+    "vignette"
+   ],
+   "files": {
+    "mp4_900": {
+     "name": "night-winter-market-20261229-021920-0345-900.mp4",
+     "bytes": 409779,
+     "mime": "video/mp4",
+     "width": 900,
+     "height": 900
+    },
+    "mp4_512": {
+     "name": "night-winter-market-20261229-021920-0345-512.mp4",
+     "bytes": 237248,
+     "mime": "video/mp4",
+     "width": 512,
+     "height": 512
+    },
+    "webp_512": {
+     "name": "night-winter-market-20261229-021920-0345-320.webp",
+     "bytes": 548964,
+     "mime": "image/webp",
+     "width": 320,
+     "height": 320
+    },
+    "gif": {
+     "name": "night-winter-market-20261229-021920-0345.gif",
+     "bytes": 547248,
+     "mime": "image/gif",
+     "width": 280,
+     "height": 280
+    }
+   },
+   "bytes": 1743239
   }
  }
 }
