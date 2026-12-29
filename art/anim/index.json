@@ -1,7 +1,7 @@
 {
  "format": "slave-art-anim-1",
  "version": 2,
- "updated": "2026-12-29T02:20:10+02:00",
+ "updated": "2026-12-29T02:22:07+02:00",
  "loop_s": 8.0,
  "fps": 15,
  "frames": 120,
@@ -5034,6 +5034,98 @@
     }
    },
    "bytes": 2155455
+  },
+  "night-campfire-pines-20261229-021854-9445": {
+   "slug": "night-campfire-pines-20261229-021854-9445",
+   "title": "NIGHT CAMPFIRE PINES",
+   "kind": "art",
+   "style": "sauna",
+   "scene": "campfire",
+   "scene_key": "campfire",
+   "face": "happy",
+   "cast": [
+    "husky",
+    "owl"
+   ],
+   "funny": "ONE MORE LOG",
+   "source": "night-campfire-pines-20261229-021854-9445.png",
+   "source_width": 512,
+   "source_sha16": "7a248c18a94a7853",
+   "source_size": 21060,
+   "engine": 2,
+   "recipe": 2,
+   "render_rev": 3,
+   "recipe_name": "scene2:campfire",
+   "loop_s": 8.0,
+   "fps": 15,
+   "frames": 120,
+   "made_at": "2026-12-29T02:22:07+02:00",
+   "seamless": true,
+   "frame0_equals_end": true,
+   "seam_to_step_ratio": 0.185,
+   "seam": {
+    "frames": 120,
+    "frame0_equals_end": true,
+    "seam_diff": 0.5838,
+    "step_diff": 3.1549,
+    "seam_to_step_ratio": 0.185,
+    "seamless": true
+   },
+   "text_count": 9,
+   "texts_loop": true,
+   "sun_moon": "moon",
+   "effects": [
+    "seamless loop",
+    "text pop, bob and fade loop",
+    "moon face blink",
+    "moon glow breathing",
+    "moon slow bob",
+    "moon craters drift",
+    "moon colour breathes",
+    "character bob and breathe",
+    "bottles and cans wobble",
+    "sign text loop",
+    "bubbles pop bob and fade in a loop",
+    "funny line text loop",
+    "campfire flames and sparks",
+    "fire smoke drift",
+    "fireflies",
+    "sparkles",
+    "soft sway",
+    "scanline sweep",
+    "vignette"
+   ],
+   "files": {
+    "mp4_900": {
+     "name": "night-campfire-pines-20261229-021854-9445-900.mp4",
+     "bytes": 455364,
+     "mime": "video/mp4",
+     "width": 900,
+     "height": 900
+    },
+    "mp4_512": {
+     "name": "night-campfire-pines-20261229-021854-9445-512.mp4",
+     "bytes": 258247,
+     "mime": "video/mp4",
+     "width": 512,
+     "height": 512
+    },
+    "webp_512": {
+     "name": "night-campfire-pines-20261229-021854-9445-320.webp",
+     "bytes": 635910,
+     "mime": "image/webp",
+     "width": 320,
+     "height": 320
+    },
+    "gif": {
+     "name": "night-campfire-pines-20261229-021854-9445.gif",
+     "bytes": 576422,
+     "mime": "image/gif",
+     "width": 280,
+     "height": 280
+    }
+   },
+   "bytes": 1925943
   },
   "night-winter-market-20261229-021920-0345": {
    "slug": "night-winter-market-20261229-021920-0345",
