@@ -1,6 +1,6 @@
 {
  "format": "slave-art-gallery-1",
- "updated": "2026-12-29T22:22:28",
+ "updated": "2026-12-29T22:23:50",
  "arts": [
   {
    "title": "NIGHT SAUNA",
@@ -3743,6 +3743,70 @@
    "drinking": 2,
    "caption": "PIXEL HANDS UP",
    "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/pixel-hands-up.png"
+  },
+  {
+   "title": "SCRATCH THE NIGHT",
+   "prompt": "SCRATCH THE NIGHT: pixel dance floor under the disco moon scene, turntables and a vinyl scratch, brown owl and white husky, tipsy drinking mood, a big moon with a face, funny line \"SCRATCH THE NIGHT\"",
+   "date": "2026-12-29",
+   "created": "2026-12-29T22:23:48",
+   "seed": 184176405,
+   "description": "Night Sauna Radio-style pixel cover art for Scratch The Night: pixel dance floor under the disco moon scene; with white husky, brown owl; calm drinking mood; a big moon with a face; funny line \"SCRATCH THE NIGHT\".",
+   "kind": "cover",
+   "source": "slave",
+   "auto": true,
+   "file": "scratch-the-night.png",
+   "width": 512,
+   "height": 512,
+   "style": "sauna",
+   "style_score": 0.858,
+   "bubble_check": {
+    "ok": true,
+    "count": 6,
+    "issues": []
+   },
+   "bubble_owner_check": {
+    "ok": true,
+    "count": 4,
+    "issues": [],
+    "owners": [
+     "husky",
+     "husky",
+     "owl",
+     "husky"
+    ]
+   },
+   "bubbles": [
+    {
+     "text": "HANDS UP!",
+     "owner": "husky"
+    },
+    {
+     "text": "DROP IT!",
+     "owner": "husky"
+    },
+    {
+     "text": "SCRATCH!",
+     "owner": "owl"
+    },
+    {
+     "text": "WHEE!",
+     "owner": "husky"
+    }
+   ],
+   "scene": "pixel dance floor under the disco moon",
+   "scene_key": "pixel_paradise",
+   "layout": "mirror:-12:-14:0.8",
+   "cast": [
+    "husky",
+    "owl"
+   ],
+   "funny": "SCRATCH THE NIGHT",
+   "recipe": "scene2:pixel_paradise",
+   "mood": "happy",
+   "face": "happy",
+   "drinking": 1,
+   "caption": "SCRATCH THE NIGHT",
+   "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/scratch-the-night.png"
   }
  ]
 }
