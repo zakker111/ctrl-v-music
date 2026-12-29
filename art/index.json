@@ -1,6 +1,6 @@
 {
  "format": "slave-art-gallery-1",
- "updated": "2026-12-29T02:18:47",
+ "updated": "2026-12-29T02:19:01",
  "arts": [
   {
    "title": "NIGHT SAUNA",
@@ -3205,6 +3205,70 @@
    "drinking": 1,
    "caption": "SLOW NIGHT",
    "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/night-polar-sky-20261229-021844-0242.png"
+  },
+  {
+   "title": "NIGHT CAMPFIRE PINES",
+   "prompt": "a night campfire in the pines, white husky and brown owl, funny: ONE MORE LOG",
+   "date": "2026-12-29",
+   "created": "2026-12-29T02:18:54",
+   "seed": 261559445,
+   "description": "Night Sauna Radio-style pixel art for Night Campfire Pines: campfire scene; with white husky, brown owl; tipsy drinking mood; a big moon with a face; funny line \"ONE MORE LOG\".",
+   "kind": "art",
+   "source": "master",
+   "auto": true,
+   "file": "night-campfire-pines-20261229-021854-9445.png",
+   "width": 512,
+   "height": 512,
+   "style": "sauna",
+   "style_score": 0.8214,
+   "bubble_check": {
+    "ok": true,
+    "count": 8,
+    "issues": []
+   },
+   "bubble_owner_check": {
+    "ok": true,
+    "count": 4,
+    "issues": [],
+    "owners": [
+     "owl",
+     "husky",
+     "husky",
+     "owl"
+    ]
+   },
+   "bubbles": [
+    {
+     "text": "HOOT!",
+     "owner": "owl"
+    },
+    {
+     "text": "HIC!",
+     "owner": "husky"
+    },
+    {
+     "text": "HIC!",
+     "owner": "husky"
+    },
+    {
+     "text": "TOASTY!",
+     "owner": "owl"
+    }
+   ],
+   "scene": "campfire",
+   "scene_key": "campfire",
+   "layout": "plain:-12:-14:1.22",
+   "cast": [
+    "husky",
+    "owl"
+   ],
+   "funny": "ONE MORE LOG",
+   "recipe": "scene2:campfire",
+   "mood": "happy",
+   "face": "happy",
+   "drinking": 2,
+   "caption": "ONE MORE LOG",
+   "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/night-campfire-pines-20261229-021854-9445.png"
   }
  ]
 }
