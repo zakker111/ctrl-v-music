@@ -1,7 +1,7 @@
 {
  "format": "slave-art-anim-1",
  "version": 2,
- "updated": "2026-12-30T00:04:43+02:00",
+ "updated": "2026-12-30T00:24:51+02:00",
  "loop_s": 8.0,
  "fps": 15,
  "frames": 120,
@@ -6036,6 +6036,100 @@
     }
    },
    "bytes": 1366012
+  },
+  "kept-5-best-20261230-002448-1618": {
+   "slug": "kept-5-best-20261230-002448-1618",
+   "title": "KEPT 5 BEST",
+   "kind": "art",
+   "style": "sauna",
+   "scene": "night sauna",
+   "scene_key": "night_sauna",
+   "face": "happy",
+   "cast": [
+    "husky"
+   ],
+   "funny": "THE CABIN IS FULL, THE BAR IS OPEN",
+   "source": "kept-5-best-20261230-002448-1618.png",
+   "source_width": 512,
+   "source_sha16": "6c5ed413133cc8fa",
+   "source_size": 29602,
+   "engine": 2,
+   "recipe": 2,
+   "render_rev": 3,
+   "recipe_name": "scene2:night_sauna",
+   "loop_s": 8.0,
+   "fps": 15,
+   "frames": 120,
+   "made_at": "2026-12-30T00:24:51+02:00",
+   "seamless": true,
+   "frame0_equals_end": true,
+   "seam_to_step_ratio": 0.079,
+   "seam": {
+    "frames": 120,
+    "frame0_equals_end": true,
+    "seam_diff": 0.2776,
+    "step_diff": 3.5173,
+    "seam_to_step_ratio": 0.079,
+    "seamless": true
+   },
+   "text_count": 7,
+   "texts_loop": true,
+   "sun_moon": "moon",
+   "effects": [
+    "seamless loop",
+    "text pop, bob and fade loop",
+    "moon face blink",
+    "moon glow breathing",
+    "moon slow bob",
+    "moon craters drift",
+    "moon colour breathes",
+    "character bob and breathe",
+    "bottles and cans wobble",
+    "sign text loop",
+    "bubbles pop bob and fade in a loop",
+    "funny line text loop",
+    "chimney smoke",
+    "window lamp flicker",
+    "twinkling stars",
+    "shooting star",
+    "fireflies",
+    "sparkles",
+    "notes drift",
+    "pub sway and hiccup",
+    "scanline sweep",
+    "vignette"
+   ],
+   "files": {
+    "mp4_900": {
+     "name": "kept-5-best-20261230-002448-1618-900.mp4",
+     "bytes": 479704,
+     "mime": "video/mp4",
+     "width": 900,
+     "height": 900
+    },
+    "mp4_512": {
+     "name": "kept-5-best-20261230-002448-1618-512.mp4",
+     "bytes": 279012,
+     "mime": "video/mp4",
+     "width": 512,
+     "height": 512
+    },
+    "webp_512": {
+     "name": "kept-5-best-20261230-002448-1618-320.webp",
+     "bytes": 739880,
+     "mime": "image/webp",
+     "width": 320,
+     "height": 320
+    },
+    "gif": {
+     "name": "kept-5-best-20261230-002448-1618.gif",
+     "bytes": 642710,
+     "mime": "image/gif",
+     "width": 280,
+     "height": 280
+    }
+   },
+   "bytes": 2141306
   }
  }
 }
