@@ -1,6 +1,6 @@
 {
  "format": "slave-art-gallery-1",
- "updated": "2026-12-29T02:19:35",
+ "updated": "2026-12-29T02:37:35",
  "arts": [
   {
    "title": "NIGHT SAUNA",
@@ -3433,6 +3433,70 @@
    "drinking": 2,
    "caption": "KIUAS IS HOT",
    "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/night-sauna-stove-20261229-021934-6538.png"
+  },
+  {
+   "title": "NIGHT DANCE FLOOR",
+   "prompt": "a night dance floor by the sauna cabin, laser lights and a snowman, funny: HANDS UP",
+   "date": "2026-12-29",
+   "created": "2026-12-29T02:37:34",
+   "seed": 331910730,
+   "description": "Night Sauna Radio-style pixel art for Night Dance Floor: pixel dance floor under the disco moon scene; with little dog pack, grey cat; tipsy drinking mood; a big moon with a face; funny line \"HANDS UP\".",
+   "kind": "art",
+   "source": "master",
+   "auto": false,
+   "file": "night-dance-floor-20261229-023734-0730.png",
+   "width": 512,
+   "height": 512,
+   "style": "sauna",
+   "style_score": 0.8374,
+   "bubble_check": {
+    "ok": true,
+    "count": 7,
+    "issues": []
+   },
+   "bubble_owner_check": {
+    "ok": true,
+    "count": 4,
+    "issues": [],
+    "owners": [
+     "puppies",
+     "puppies",
+     "cat",
+     "puppies"
+    ]
+   },
+   "bubbles": [
+    {
+     "text": "HANDS UP!",
+     "owner": "puppies"
+    },
+    {
+     "text": "DROP IT!",
+     "owner": "puppies"
+    },
+    {
+     "text": "SCRATCH!",
+     "owner": "cat"
+    },
+    {
+     "text": "WHEE!",
+     "owner": "puppies"
+    }
+   ],
+   "scene": "pixel dance floor under the disco moon",
+   "scene_key": "pixel_paradise",
+   "layout": "mirror:12:-24:1.22",
+   "cast": [
+    "puppies",
+    "cat"
+   ],
+   "funny": "HANDS UP",
+   "recipe": "scene2:pixel_paradise",
+   "mood": "happy",
+   "face": "happy",
+   "drinking": 2,
+   "caption": "HANDS UP",
+   "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/night-dance-floor-20261229-023734-0730.png"
   }
  ]
 }
