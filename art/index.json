@@ -1,6 +1,6 @@
 {
  "format": "slave-art-gallery-1",
- "updated": "2026-12-29T02:19:01",
+ "updated": "2026-12-29T02:19:21",
  "arts": [
   {
    "title": "NIGHT SAUNA",
@@ -3269,6 +3269,64 @@
    "drinking": 2,
    "caption": "ONE MORE LOG",
    "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/night-campfire-pines-20261229-021854-9445.png"
+  },
+  {
+   "title": "NIGHT WINTER MARKET",
+   "prompt": "a night winter market by the sauna, stalls and lanterns, brown owl, funny: LAST CARROT",
+   "date": "2026-12-29",
+   "created": "2026-12-29T02:19:20",
+   "seed": 1553720345,
+   "description": "Night Sauna Radio-style pixel art for Night Winter Market: winter market stalls by the sauna at night scene; with brown owl; calm drinking mood; a big moon with a face; funny line \"LAST CARROT\".",
+   "kind": "art",
+   "source": "master",
+   "auto": false,
+   "file": "night-winter-market-20261229-021920-0345.png",
+   "width": 512,
+   "height": 512,
+   "style": "sauna",
+   "style_score": 0.8076,
+   "bubble_check": {
+    "ok": true,
+    "count": 9,
+    "issues": []
+   },
+   "bubble_owner_check": {
+    "ok": true,
+    "count": 3,
+    "issues": [],
+    "owners": [
+     "owl",
+     "owl",
+     "owl"
+    ]
+   },
+   "bubbles": [
+    {
+     "text": "HOOT!",
+     "owner": "owl"
+    },
+    {
+     "text": "SALE!",
+     "owner": "owl"
+    },
+    {
+     "text": "HIC!",
+     "owner": "owl"
+    }
+   ],
+   "scene": "winter market stalls by the sauna at night",
+   "scene_key": "winter_market",
+   "layout": "plain:-5:24:0.88",
+   "cast": [
+    "owl"
+   ],
+   "funny": "LAST CARROT",
+   "recipe": "scene2:winter_market",
+   "mood": "calm",
+   "face": "smug",
+   "drinking": 1,
+   "caption": "LAST CARROT",
+   "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/night-winter-market-20261229-021920-0345.png"
   }
  ]
 }
