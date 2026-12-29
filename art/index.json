@@ -1,6 +1,6 @@
 {
  "format": "slave-art-gallery-1",
- "updated": "2026-12-29T02:37:35",
+ "updated": "2026-12-29T02:37:43",
  "arts": [
   {
    "title": "NIGHT SAUNA",
@@ -3497,6 +3497,65 @@
    "drinking": 2,
    "caption": "HANDS UP",
    "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/night-dance-floor-20261229-023734-0730.png"
+  },
+  {
+   "title": "NIGHT DESERT CAMP",
+   "prompt": "a night desert camp with a sauna tent, a camel and a lantern, funny: HINDSIGHT",
+   "date": "2026-12-29",
+   "created": "2026-12-29T02:37:42",
+   "seed": 216514625,
+   "description": "Night Sauna Radio-style pixel art for Night Desert Camp: sauna tent in the snow at night scene; with little dog pack, brown owl; tipsy drinking mood; a big moon with a face; funny line \"HINDSIGHT\".",
+   "kind": "art",
+   "source": "master",
+   "auto": false,
+   "file": "night-desert-camp-20261229-023742-4625.png",
+   "width": 512,
+   "height": 512,
+   "style": "sauna",
+   "style_score": 0.7112,
+   "bubble_check": {
+    "ok": true,
+    "count": 2,
+    "issues": []
+   },
+   "bubble_owner_check": {
+    "ok": true,
+    "count": 3,
+    "issues": [],
+    "owners": [
+     "owl",
+     "puppies",
+     "puppies"
+    ]
+   },
+   "bubbles": [
+    {
+     "text": "HOOT!",
+     "owner": "owl"
+    },
+    {
+     "text": "HIC!",
+     "owner": "puppies"
+    },
+    {
+     "text": "HIC!",
+     "owner": "puppies"
+    }
+   ],
+   "scene": "sauna tent in the snow at night",
+   "scene_key": "sauna_tent",
+   "layout": "mirror:-20:-24:1.14",
+   "cast": [
+    "puppies",
+    "owl"
+   ],
+   "funny": "HINDSIGHT",
+   "recipe": "scene2:sauna_tent",
+   "mood": "happy",
+   "face": "happy",
+   "drinking": 2,
+   "caption": "HINDSIGHT",
+   "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/night-desert-camp-20261229-023742-4625.png"
   }
  ]
 }
