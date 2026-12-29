@@ -1,1 +1,1 @@
-hello
+@tmp/test-empty.txt
