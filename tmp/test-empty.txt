@@ -1,1 +1,1 @@
-@tmp/test-empty.txt
+file:///home/jaska/Desktop/Freebu_Buffy_chat/slave-workspace/ctrl-v-music-site/index.html
