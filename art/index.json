@@ -1,6 +1,6 @@
 {
  "format": "slave-art-gallery-1",
- "updated": "2026-12-29T21:45:34",
+ "updated": "2026-12-29T22:21:09",
  "arts": [
   {
    "title": "NIGHT SAUNA",
@@ -3615,6 +3615,70 @@
    "drinking": 3,
    "caption": "BOILER ROOM BOP",
    "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/boiler-room-bop.png"
+  },
+  {
+   "title": "HOOVER SKYLINE",
+   "prompt": "HOOVER SKYLINE: pixel dance floor under the disco moon scene, big speaker stack and a hovering sauna cabin in the sky, white husky and brown owl with hands up, wasted drinking mood, a big moon with a face, funny line \"HANDS IN THE AIR\"",
+   "date": "2026-12-29",
+   "created": "2026-12-29T22:21:07",
+   "seed": 391028507,
+   "description": "Night Sauna Radio-style pixel cover art for Hoover Skyline: pixel dance floor under the disco moon scene; with white husky, brown owl; tipsy drinking mood; a big moon with a face; funny line \"HANDS IN THE AIR\".",
+   "kind": "cover",
+   "source": "slave",
+   "auto": true,
+   "file": "hoover-skyline.png",
+   "width": 512,
+   "height": 512,
+   "style": "sauna",
+   "style_score": 0.8154,
+   "bubble_check": {
+    "ok": true,
+    "count": 7,
+    "issues": []
+   },
+   "bubble_owner_check": {
+    "ok": true,
+    "count": 4,
+    "issues": [],
+    "owners": [
+     "husky",
+     "husky",
+     "owl",
+     "husky"
+    ]
+   },
+   "bubbles": [
+    {
+     "text": "HANDS UP!",
+     "owner": "husky"
+    },
+    {
+     "text": "DROP IT!",
+     "owner": "husky"
+    },
+    {
+     "text": "SCRATCH!",
+     "owner": "owl"
+    },
+    {
+     "text": "WHEE!",
+     "owner": "husky"
+    }
+   ],
+   "scene": "pixel dance floor under the disco moon",
+   "scene_key": "pixel_paradise",
+   "layout": "mirror:-5:14:1.06",
+   "cast": [
+    "husky",
+    "owl"
+   ],
+   "funny": "HANDS IN THE AIR",
+   "recipe": "scene2:pixel_paradise",
+   "mood": "happy",
+   "face": "happy",
+   "drinking": 2,
+   "caption": "HOOVER SKYLINE",
+   "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/hoover-skyline.png"
   }
  ]
 }
