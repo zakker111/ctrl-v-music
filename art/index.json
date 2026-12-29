@@ -1,6 +1,6 @@
 {
  "format": "slave-art-gallery-1",
- "updated": "2026-12-29T22:23:50",
+ "updated": "2026-12-30T00:04:43",
  "arts": [
   {
    "title": "NIGHT SAUNA",
@@ -3807,6 +3807,64 @@
    "drinking": 1,
    "caption": "SCRATCH THE NIGHT",
    "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/scratch-the-night.png"
+  },
+  {
+   "title": "JAZZ CHIP 3",
+   "prompt": "cover art for JAZZ CHIP 3, JAZZ CHIP style, loose mood, Keep the 5 best examples of retro music in 5 different topics",
+   "date": "2026-12-30",
+   "created": "2026-12-30T00:04:36",
+   "seed": 1144279118,
+   "description": "Night Sauna Radio-style pixel cover art for Jazz Chip 3: last call at the bar scene; with little dog pack; wasted drinking mood; a big moon with a face; funny line \"CLOSING TIME IS A RUMOUR\".",
+   "kind": "cover",
+   "source": "auto",
+   "auto": true,
+   "file": "jazz-chip-3.png",
+   "width": 512,
+   "height": 512,
+   "style": "sauna",
+   "style_score": 0.9184,
+   "bubble_check": {
+    "ok": true,
+    "count": 4,
+    "issues": []
+   },
+   "bubble_owner_check": {
+    "ok": true,
+    "count": 3,
+    "issues": [],
+    "owners": [
+     "puppies",
+     "puppies",
+     "puppies"
+    ]
+   },
+   "bubbles": [
+    {
+     "text": "BURP!",
+     "owner": "puppies"
+    },
+    {
+     "text": "ONE MORE!",
+     "owner": "puppies"
+    },
+    {
+     "text": "HIC!",
+     "owner": "puppies"
+    }
+   ],
+   "scene": "last call at the bar",
+   "scene_key": "last_call_bar",
+   "layout": "plain:0:-6:0.88",
+   "cast": [
+    "puppies"
+   ],
+   "funny": "CLOSING TIME IS A RUMOUR",
+   "recipe": "scene2:last_call_bar",
+   "mood": "wild",
+   "face": "laugh",
+   "drinking": 3,
+   "caption": "JAZZ CHIP 3",
+   "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/jazz-chip-3.png"
   }
  ]
 }
