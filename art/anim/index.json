@@ -1,7 +1,7 @@
 {
  "format": "slave-art-anim-1",
  "version": 2,
- "updated": "2026-12-29T02:22:07+02:00",
+ "updated": "2026-12-29T02:24:04+02:00",
  "loop_s": 8.0,
  "fps": 15,
  "frames": 120,
@@ -5214,6 +5214,94 @@
     }
    },
    "bytes": 1743239
+  },
+  "night-frozen-waterfall-20261229-021927-7103": {
+   "slug": "night-frozen-waterfall-20261229-021927-7103",
+   "title": "NIGHT FROZEN WATERFALL",
+   "kind": "art",
+   "style": "sauna",
+   "scene": "frozen waterfall in the snow",
+   "scene_key": "frozen_falls",
+   "face": "happy",
+   "cast": [
+    "husky"
+   ],
+   "funny": "HOLD TIGHT",
+   "source": "night-frozen-waterfall-20261229-021927-7103.png",
+   "source_width": 512,
+   "source_sha16": "2212e02792c8a7a2",
+   "source_size": 16336,
+   "engine": 2,
+   "recipe": 2,
+   "render_rev": 3,
+   "recipe_name": "scene2:frozen_falls",
+   "loop_s": 8.0,
+   "fps": 15,
+   "frames": 120,
+   "made_at": "2026-12-29T02:24:04+02:00",
+   "seamless": true,
+   "frame0_equals_end": true,
+   "seam_to_step_ratio": 0.086,
+   "seam": {
+    "frames": 120,
+    "frame0_equals_end": true,
+    "seam_diff": 0.1662,
+    "step_diff": 1.929,
+    "seam_to_step_ratio": 0.086,
+    "seamless": true
+   },
+   "text_count": 7,
+   "texts_loop": true,
+   "sun_moon": "moon",
+   "effects": [
+    "seamless loop",
+    "text pop, bob and fade loop",
+    "moon face blink",
+    "moon glow breathing",
+    "moon slow bob",
+    "moon craters drift",
+    "moon colour breathes",
+    "character bob and breathe",
+    "bottles and cans wobble",
+    "sign text loop",
+    "bubbles pop bob and fade in a loop",
+    "funny line text loop",
+    "sparkles",
+    "notes drift",
+    "scanline sweep",
+    "vignette"
+   ],
+   "files": {
+    "mp4_900": {
+     "name": "night-frozen-waterfall-20261229-021927-7103-900.mp4",
+     "bytes": 361569,
+     "mime": "video/mp4",
+     "width": 900,
+     "height": 900
+    },
+    "mp4_512": {
+     "name": "night-frozen-waterfall-20261229-021927-7103-512.mp4",
+     "bytes": 194078,
+     "mime": "video/mp4",
+     "width": 512,
+     "height": 512
+    },
+    "webp_512": {
+     "name": "night-frozen-waterfall-20261229-021927-7103-320.webp",
+     "bytes": 471064,
+     "mime": "image/webp",
+     "width": 320,
+     "height": 320
+    },
+    "gif": {
+     "name": "night-frozen-waterfall-20261229-021927-7103.gif",
+     "bytes": 508219,
+     "mime": "image/gif",
+     "width": 280,
+     "height": 280
+    }
+   },
+   "bytes": 1534930
   }
  }
 }
