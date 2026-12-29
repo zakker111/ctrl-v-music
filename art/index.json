@@ -1,6 +1,6 @@
 {
  "format": "slave-art-gallery-1",
- "updated": "2026-12-29T01:54:40",
+ "updated": "2026-12-29T02:18:34",
  "arts": [
   {
    "title": "NIGHT SAUNA",
@@ -3094,6 +3094,59 @@
    "drinking": 3,
    "caption": "PLATFORMER HAPPY",
    "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/platformer-happy.png"
+  },
+  {
+   "title": "NIGHT SAUNA LOG",
+   "prompt": "a night sauna at the log cabin with the white husky, funny: HOT ENOUGH",
+   "date": "2026-12-29",
+   "created": "2026-12-29T02:18:31",
+   "seed": 847591387,
+   "description": "Night Sauna Radio-style pixel art for Night Sauna Log: night sauna scene; with white husky; tipsy drinking mood; a big moon with a face; funny line \"HOT ENOUGH\".",
+   "kind": "art",
+   "source": "master",
+   "auto": false,
+   "file": "night-sauna-log-20261229-021831-1387.png",
+   "width": 512,
+   "height": 512,
+   "style": "sauna",
+   "style_score": 0.8365,
+   "bubble_check": {
+    "ok": true,
+    "count": 5,
+    "issues": []
+   },
+   "bubble_owner_check": {
+    "ok": true,
+    "count": 2,
+    "issues": [],
+    "owners": [
+     "husky",
+     "husky"
+    ]
+   },
+   "bubbles": [
+    {
+     "text": "HIC!",
+     "owner": "husky"
+    },
+    {
+     "text": "HIC!",
+     "owner": "husky"
+    }
+   ],
+   "scene": "night sauna",
+   "scene_key": "night_sauna",
+   "layout": "mirror:20:6:1.14",
+   "cast": [
+    "husky"
+   ],
+   "funny": "HOT ENOUGH",
+   "recipe": "scene2:night_sauna",
+   "mood": "wild",
+   "face": "grin",
+   "drinking": 2,
+   "caption": "ALL NIGHT LONG",
+   "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/night-sauna-log-20261229-021831-1387.png"
   }
  ]
 }
