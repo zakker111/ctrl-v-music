@@ -1,6 +1,6 @@
 {
  "format": "slave-art-gallery-1",
- "updated": "2026-12-29T02:19:28",
+ "updated": "2026-12-29T02:19:35",
  "arts": [
   {
    "title": "NIGHT SAUNA",
@@ -3380,6 +3380,59 @@
    "drinking": 2,
    "caption": "HOLD TIGHT",
    "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/night-frozen-waterfall-20261229-021927-7103.png"
+  },
+  {
+   "title": "NIGHT SAUNA STOVE",
+   "prompt": "a night sauna stove with hot stones and steam, brown owl beside it, one green can, funny: KIUAS IS HOT",
+   "date": "2026-12-29",
+   "created": "2026-12-29T02:19:34",
+   "seed": 1140216538,
+   "description": "Night Sauna Radio-style pixel art for Night Sauna Stove: sauna stove scene; with brown owl; tipsy drinking mood; a big moon with a face; funny line \"KIUAS IS HOT\".",
+   "kind": "art",
+   "source": "master",
+   "auto": false,
+   "file": "night-sauna-stove-20261229-021934-6538.png",
+   "width": 512,
+   "height": 512,
+   "style": "sauna",
+   "style_score": 0.9153,
+   "bubble_check": {
+    "ok": true,
+    "count": 3,
+    "issues": []
+   },
+   "bubble_owner_check": {
+    "ok": true,
+    "count": 2,
+    "issues": [],
+    "owners": [
+     "owl",
+     "owl"
+    ]
+   },
+   "bubbles": [
+    {
+     "text": "HOOT!",
+     "owner": "owl"
+    },
+    {
+     "text": "HIC!",
+     "owner": "owl"
+    }
+   ],
+   "scene": "sauna stove",
+   "scene_key": "sauna_stove",
+   "layout": "mirror:-5:14:1.06",
+   "cast": [
+    "owl"
+   ],
+   "funny": "KIUAS IS HOT",
+   "recipe": "scene2:sauna_stove",
+   "mood": "happy",
+   "face": "happy",
+   "drinking": 2,
+   "caption": "KIUAS IS HOT",
+   "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/night-sauna-stove-20261229-021934-6538.png"
   }
  ]
 }
