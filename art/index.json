@@ -1,6 +1,6 @@
 {
  "format": "slave-art-gallery-1",
- "updated": "2026-12-29T02:18:34",
+ "updated": "2026-12-29T02:18:47",
  "arts": [
   {
    "title": "NIGHT SAUNA",
@@ -3147,6 +3147,64 @@
    "drinking": 2,
    "caption": "ALL NIGHT LONG",
    "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/night-sauna-log-20261229-021831-1387.png"
+  },
+  {
+   "title": "NIGHT POLAR SKY",
+   "prompt": "a night polar sky over the sauna cabin, one green can and a beer bottle in the snow, funny: STILL COLD",
+   "date": "2026-12-29",
+   "created": "2026-12-29T02:18:44",
+   "seed": 2034780242,
+   "description": "Night Sauna Radio-style pixel art for Night Polar Sky: night sauna scene; with brown owl; calm drinking mood; a big moon with a face; funny line \"STILL COLD\".",
+   "kind": "art",
+   "source": "master",
+   "auto": false,
+   "file": "night-polar-sky-20261229-021844-0242.png",
+   "width": 512,
+   "height": 512,
+   "style": "sauna",
+   "style_score": 0.8969,
+   "bubble_check": {
+    "ok": true,
+    "count": 5,
+    "issues": []
+   },
+   "bubble_owner_check": {
+    "ok": true,
+    "count": 3,
+    "issues": [],
+    "owners": [
+     "owl",
+     "owl",
+     "owl"
+    ]
+   },
+   "bubbles": [
+    {
+     "text": "HOOT!",
+     "owner": "owl"
+    },
+    {
+     "text": "CHEERS!",
+     "owner": "owl"
+    },
+    {
+     "text": "HIC!",
+     "owner": "owl"
+    }
+   ],
+   "scene": "night sauna",
+   "scene_key": "night_sauna",
+   "layout": "mirror:20:-24:1.14",
+   "cast": [
+    "owl"
+   ],
+   "funny": "STILL COLD",
+   "recipe": "scene2:night_sauna",
+   "mood": "calm",
+   "face": "smug",
+   "drinking": 1,
+   "caption": "SLOW NIGHT",
+   "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/night-polar-sky-20261229-021844-0242.png"
   }
  ]
 }
