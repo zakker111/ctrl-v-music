@@ -1,0 +1,68 @@
+name: Publish CALM STORM song
+
+on:
+  push:
+    paths:
+      - ".github/workflows/publish-calm-storm.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Fetch the verified files
+        run: |
+          set -euo pipefail
+          mkdir -p dl songs bin
+          fetch() {
+            page="$1"; dest="$2"; want="$3"; mode="${4:-raw}"
+            url=$(curl -fsSL -A "Mozilla/5.0" "https://tmpfiles.org/$page" | grep -oE 'https://tmpfiles\.org/dl/[^"]+' | head -1)
+            test -n "$url"
+            tmp=$(mktemp)
+            curl -fsSL -A "Mozilla/5.0" -o "$tmp.raw" "$url"
+            if [ "$mode" = "gz" ]; then gzip -dc "$tmp.raw" > "$tmp"; else cp "$tmp.raw" "$tmp"; fi
+            got=$(sha256sum "$tmp" | cut -d' ' -f1)
+            if [ "$got" != "$want" ]; then echo "SHA mismatch for $dest: $got != $want"; exit 1; fi
+            mkdir -p "$(dirname "$dest")"
+            cp "$tmp" "$dest"
+            echo "OK $dest $got"
+          }
+          fetch "wWegwNsgSuSo/index.html.gz" "index.html" "21fd5e3c3cc8fe7392691d9284a17bba7e81a7ac3afce91475ea637773af1abe" gz
+          fetch "wLe9wjs4Dbhp/calm-storm.png" "art/calm-storm.png" "86c470d7177950c7fb1d21e175681606165d57ca7ddd177c0e88ca1d28f10fe9"
+          fetch "wzePwxsGDXqL/slave-calm-storm-20261231-014330.mp3" "audio/slave-calm-storm-20261231-014330.mp3" "ec49ff86af23c102efbd4acc1a8969599999b994a9ef8c37f9af9c32bb6a7294"
+          fetch "wGe4w3s542Wc/calm_storm.py" "studio/calm_storm.py" "c635e60fd5215bb133fff2f7b171a8cacccd04bd6570eafb4c009d392751bc9c"
+          fetch "w9emwrsG4p78/make_calm_storm.py" "make_calm_storm.py" "5b19e883110051c34abc6cd2c57210f8c7536519224930604a4cad78a70df144"
+          fetch "w0efwvs54ry9/judge_song.py" "judge_song.py" "12e2af537c58fcff4f343da4abd2aea99b27a1c6f365418232dabedf91d6a69c"
+          fetch "wae9wisp4vXk/calm_storm.md" "CALM_STORM.md" "d93f42fab2d2af4bc2081b827d4c13bd3850b38b9b6d06c41dbf740aafd761c3"
+          fetch "wRewwVsv46bV/calm-storm-judge.json" "calm-storm-judge.json" "4bc1366a40aa849df36cc0d682c9ed5301060f5e43f9afa200a486de74ebe99b"
+          fetch "w8eYwgs74ajT/ctrl-v_calm_storm.mid" "songs/CTRL-V_CALM_STORM.mid" "990e7c2306560a52aaa05bbc17d602a8ede9ca7aba14982da10c2b480571edf7"
+          cat > bin/ctrlv-calm-storm <<'SH'
+          #!/usr/bin/env bash
+          # CTRL-V CALM STORM (happy hardcore, A minor, 175 BPM).
+          #   ./bin/ctrlv-calm-storm [--out DIR] [--no-encode]
+          cd "$(dirname "$0")/.." && exec ./.venv/bin/python make_calm_storm.py "$@"
+          SH
+          chmod +x bin/ctrlv-calm-storm
+          rm -rf dl
+      - name: Guard and commit the new song
+        run: |
+          set -euo pipefail
+          python3 guard_push.py --index index.html --baseline-ref origin/main
+          git config user.name "Slave"
+          git config user.email "slave@localhost"
+          git add index.html art/calm-storm.png audio/slave-calm-storm-20261231-014330.mp3 studio/calm_storm.py make_calm_storm.py judge_song.py CALM_STORM.md calm-storm-judge.json songs/CTRL-V_CALM_STORM.mid bin/ctrlv-calm-storm
+          git commit -m "Add slave song: CALM STORM (happy hardcore) for 2026-12-31"
+          git push origin HEAD:main
+      - name: Remove the one-shot publish workflow
+        run: |
+          set -euo pipefail
+          git pull --rebase origin main
+          git rm -q .github/workflows/publish-calm-storm.yml
+          git commit -m "Remove one-shot publish workflow for CALM STORM"
+          git push origin HEAD:main
