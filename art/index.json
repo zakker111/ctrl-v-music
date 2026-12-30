@@ -1,6 +1,6 @@
 {
  "format": "slave-art-gallery-1",
- "updated": "2026-12-30T00:24:51",
+ "updated": "2026-12-31T00:03:44",
  "arts": [
   {
    "title": "NIGHT SAUNA",
@@ -3918,6 +3918,70 @@
    "drinking": 2,
    "caption": "GOOD VIBES",
    "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/kept-5-best-20261230-002448-1618.png"
+  },
+  {
+   "title": "ARCADE CHASE 3",
+   "prompt": "cover art for ARCADE CHASE 3, ARCADE CHASE style, driving mood, Last CTRL-V song: ARCADE CHASE 3 (ARCADE CHASE, driving mood). Slave's taste: chase music. Slave's interest: retro music.",
+   "date": "2026-12-31",
+   "created": "2026-12-31T00:03:37",
+   "seed": 1597114414,
+   "description": "Night Sauna Radio-style pixel cover art for Arcade Chase 3: campfire scene; with white husky, brown owl; tipsy drinking mood; a big moon with a face; funny line \"WARM FEET, WARMER BEER\".",
+   "kind": "cover",
+   "source": "auto",
+   "auto": true,
+   "file": "arcade-chase-3.png",
+   "width": 512,
+   "height": 512,
+   "style": "sauna",
+   "style_score": 0.8439,
+   "bubble_check": {
+    "ok": true,
+    "count": 4,
+    "issues": []
+   },
+   "bubble_owner_check": {
+    "ok": true,
+    "count": 4,
+    "issues": [],
+    "owners": [
+     "owl",
+     "husky",
+     "husky",
+     "owl"
+    ]
+   },
+   "bubbles": [
+    {
+     "text": "HOOT!",
+     "owner": "owl"
+    },
+    {
+     "text": "HIC!",
+     "owner": "husky"
+    },
+    {
+     "text": "HIC!",
+     "owner": "husky"
+    },
+    {
+     "text": "TOASTY!",
+     "owner": "owl"
+    }
+   ],
+   "scene": "campfire",
+   "scene_key": "campfire",
+   "layout": "plain:20:-14:1.14",
+   "cast": [
+    "husky",
+    "owl"
+   ],
+   "funny": "WARM FEET, WARMER BEER",
+   "recipe": "scene2:campfire",
+   "mood": "happy",
+   "face": "happy",
+   "drinking": 2,
+   "caption": "ARCADE CHASE 3",
+   "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/arcade-chase-3.png"
   }
  ]
 }
