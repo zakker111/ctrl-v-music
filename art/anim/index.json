@@ -1,7 +1,7 @@
 {
  "format": "slave-art-anim-1",
  "version": 2,
- "updated": "2026-12-30T00:24:51+02:00",
+ "updated": "2026-12-31T00:03:45+02:00",
  "loop_s": 8.0,
  "fps": 15,
  "frames": 120,
@@ -6130,6 +6130,98 @@
     }
    },
    "bytes": 2141306
+  },
+  "arcade-chase-3": {
+   "slug": "arcade-chase-3",
+   "title": "ARCADE CHASE 3",
+   "kind": "cover",
+   "style": "sauna",
+   "scene": "campfire",
+   "scene_key": "campfire",
+   "face": "happy",
+   "cast": [
+    "husky",
+    "owl"
+   ],
+   "funny": "WARM FEET, WARMER BEER",
+   "source": "arcade-chase-3.png",
+   "source_width": 512,
+   "source_sha16": "ff5cf989c90ca8ed",
+   "source_size": 20857,
+   "engine": 2,
+   "recipe": 2,
+   "render_rev": 3,
+   "recipe_name": "scene2:campfire",
+   "loop_s": 8.0,
+   "fps": 15,
+   "frames": 120,
+   "made_at": "2026-12-31T00:03:45+02:00",
+   "seamless": true,
+   "frame0_equals_end": true,
+   "seam_to_step_ratio": 0.182,
+   "seam": {
+    "frames": 120,
+    "frame0_equals_end": true,
+    "seam_diff": 0.5896,
+    "step_diff": 3.2311,
+    "seam_to_step_ratio": 0.182,
+    "seamless": true
+   },
+   "text_count": 10,
+   "texts_loop": true,
+   "sun_moon": "moon",
+   "effects": [
+    "seamless loop",
+    "text pop, bob and fade loop",
+    "moon face blink",
+    "moon glow breathing",
+    "moon slow bob",
+    "moon craters drift",
+    "moon colour breathes",
+    "character bob and breathe",
+    "bottles and cans wobble",
+    "sign text loop",
+    "bubbles pop bob and fade in a loop",
+    "funny line text loop",
+    "campfire flames and sparks",
+    "fire smoke drift",
+    "fireflies",
+    "sparkles",
+    "soft sway",
+    "scanline sweep",
+    "vignette"
+   ],
+   "files": {
+    "mp4_900": {
+     "name": "arcade-chase-3-900.mp4",
+     "bytes": 452112,
+     "mime": "video/mp4",
+     "width": 900,
+     "height": 900
+    },
+    "mp4_512": {
+     "name": "arcade-chase-3-512.mp4",
+     "bytes": 251065,
+     "mime": "video/mp4",
+     "width": 512,
+     "height": 512
+    },
+    "webp_512": {
+     "name": "arcade-chase-3-320.webp",
+     "bytes": 615094,
+     "mime": "image/webp",
+     "width": 320,
+     "height": 320
+    },
+    "gif": {
+     "name": "arcade-chase-3.gif",
+     "bytes": 555041,
+     "mime": "image/gif",
+     "width": 280,
+     "height": 280
+    }
+   },
+   "bytes": 1873312
   }
  }
 }
