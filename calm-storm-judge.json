@@ -1,0 +1,200 @@
+{
+  "title": "CALM STORM",
+  "bpm": 175,
+  "key": "A minor",
+  "bars": 116,
+  "length_s": 159.09,
+  "overall_score": 94.6,
+  "melody": 92.1,
+  "harmony": 89.1,
+  "rhythm": 99.5,
+  "arrangement": 100.0,
+  "mix": 100.0,
+  "musicality": 86.7,
+  "originality": 78.1,
+  "clipped_samples": 0,
+  "true_peak_dbfs": -0.6,
+  "loudness_lufs": -11.0,
+  "lra_lu": 5.3,
+  "stereo_correlation": 0.955,
+  "parts": {
+    "melody": {
+      "in_scale": 100.0,
+      "stepwise": 58.2,
+      "long_note_ratio": 70.0,
+      "hook_repeats": 12,
+      "hook_returns": 77,
+      "pitch_span": 19,
+      "distinct_durations": 7,
+      "notes": 290,
+      "clash_notes": 0
+    },
+    "harmony": {
+      "chord_fit": 90.4,
+      "chord_tone_time": 78.7,
+      "scale_tone_time": 21.3,
+      "bass_or_chord_bars": 84.5,
+      "repeated_loop_bars": 36
+    },
+    "rhythm": {
+      "beat_hits_on_grid_pct": 98.3,
+      "beat_hits": 288,
+      "beat_expected": 288,
+      "beat_median_dev_ms": 0.73,
+      "bass_offbeat_on_grid_pct": 100.0,
+      "bass_hits": 288,
+      "bass_expected": 288,
+      "bass_median_dev_ms": 1.43,
+      "kick_lowend_onset_median_ms": 15.74,
+      "hat_on_grid_pct": 100.0,
+      "hat_onsets": 1012,
+      "hat_median_dev_ms": 0.91,
+      "hat_16ths_per_drop_bar": [
+        [
+          "drop1",
+          16.0
+        ],
+        [
+          "lift",
+          16.0
+        ],
+        [
+          "final",
+          16.0
+        ]
+      ],
+      "snare_roll_drop1_onsets": 53,
+      "plain_build_onsets": 21,
+      "snare_roll_drop2_onsets": 61,
+      "plain_build2_onsets": 23,
+      "roll_ok": true,
+      "tempo_bpm_est": 175.19,
+      "tempo_ok": true
+    },
+    "arrangement": {
+      "section_rms_dbfs": {
+        "intro": -18.3,
+        "build1": -14.5,
+        "drop1": -12.6,
+        "break": -17.1,
+        "build2": -13.4,
+        "lift": -12.2,
+        "final": -12.2,
+        "outro": -16.5
+      },
+      "lead_notes_per_bar": {
+        "intro": 2.5,
+        "build1": 0.0,
+        "drop1": 3.0,
+        "break": 2.5,
+        "build2": 0.0,
+        "lift": 3.0,
+        "final": 3.4,
+        "outro": 1.9
+      },
+      "checks": {
+        "calm intro is quieter than drop 1": true,
+        "break is quieter than drop 1": true,
+        "lead is alone in the break": true,
+        "builds lead into drops": true,
+        "second drop is the biggest part": true,
+        "outro resolves quietly": true,
+        "melody plays in every part except the builds": true,
+        "builds hold the lead back": true,
+        "final has the most melody notes per bar": true
+      },
+      "passed": "9/9"
+    },
+    "mix": {
+      "clipped_samples": 0,
+      "true_peak_dbfs": -0.6,
+      "loudness_lufs": -11.0,
+      "stereo_correlation": 0.955,
+      "crest_db": 11.5,
+      "low_250_share_db": -2.25,
+      "sub_90_share_db": -6.26,
+      "mid_share_db": -4.28,
+      "high_5k_share_db": -15.15,
+      "checks": {
+        "0 clipped samples": true,
+        "MP3 true peak <= -0.3 dBFS": true,
+        "loudness -12.5 .. -10.0 LUFS": true,
+        "stereo correlation >= 0.5": true,
+        "big bass 20-250 Hz >= -2.5 dB rel": true,
+        "highs present (>= 5 kHz above -20 dB rel)": true,
+        "crest 8 .. 15 dB": true,
+        "no DC offset (< 0.002)": true
+      },
+      "passed": "8/8"
+    },
+    "musicality": {
+      "distinct_pitches": 14,
+      "distinct_durations": 7,
+      "melody_rest_ratio": 0.175,
+      "distinct_chord_loops": 5,
+      "chord_loops": [
+        [
+          "A",
+          "D",
+          "E",
+          "A"
+        ],
+        [
+          "Am",
+          "Dm",
+          "Em",
+          "Am"
+        ],
+        [
+          "Am",
+          "Dm",
+          "G",
+          "Em"
+        ],
+        [
+          "C",
+          "Em",
+          "F",
+          "G"
+        ],
+        [
+          "Dm",
+          "Am",
+          "Em",
+          "G"
+        ]
+      ]
+    },
+    "originality": {
+      "compared": 151,
+      "nearest": "slave-turbo-skank-20261228-224716.mp3",
+      "nearest_alike_pct": 84.6,
+      "library_nn_median_pct": 92.3,
+      "library_nn_min_pct": 61.7,
+      "library_songs_closer_to_a_neighbour_pct": 78.1,
+      "top5": [
+        [
+          "slave-turbo-skank-20261228-224716.mp3",
+          84.6
+        ],
+        [
+          "slave-dawn-raider-20261228-060414.mp3",
+          84.2
+        ],
+        [
+          "slave-jazz-chip-20261225-003051-3c4a.mp3",
+          83.8
+        ],
+        [
+          "slave-jazz-chip-20261225-003051.mp3",
+          83.8
+        ],
+        [
+          "slave-high-voltage-ska-punk-chaos-4-20261229-122437.mp3",
+          82.6
+        ]
+      ],
+      "label": "Original: clearly different from its nearest neighbour"
+    }
+  }
+}

@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+# CTRL-V CALM STORM (happy hardcore, A minor, 175 BPM).
+#   ./bin/ctrlv-calm-storm [--out DIR] [--no-encode]
+cd "$(dirname "$0")/.." && exec ./.venv/bin/python make_calm_storm.py "$@"
