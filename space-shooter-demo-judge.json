@@ -1,0 +1,672 @@
+{
+  "1": {
+    "title": "SPACE SHOOTER DEMO SONGS_FOR_GAME_1",
+    "n": 1,
+    "role": "main fast loop",
+    "key": "D minor",
+    "bpm": 184,
+    "bars": 32,
+    "length_s": 41.739,
+    "overall_score": 93.4,
+    "melody": 84.4,
+    "harmony": 85.7,
+    "rhythm": 100.0,
+    "arrangement": 100.0,
+    "loop": 100.0,
+    "mix": 100.0,
+    "musicality": 83.5,
+    "originality": 75.8,
+    "clipped_samples": 0,
+    "true_peak_dbfs": -0.8,
+    "loudness_lufs": -11.1,
+    "lra_lu": 0.9,
+    "stereo_correlation": 0.985,
+    "parts": {
+      "melody": {
+        "in_scale_pct": 100.0,
+        "chord_tone_pct": 54.8,
+        "clash_notes": 0,
+        "stepwise_pct": 31.9,
+        "leap_pct": 56.0,
+        "hook_phrase_repeats": 6,
+        "distinct_durations": 4,
+        "pitch_span": 18,
+        "notes": 217,
+        "pitches": 10,
+        "move": 76.9
+      },
+      "harmony": {
+        "chord_fit_pct": 81.7,
+        "chord_tone_time_pct": 59.4,
+        "bass_or_chord_bars_pct": 100.0
+      },
+      "rhythm": {
+        "beat_hits_on_grid_pct": 100.0,
+        "beat_hits": 128,
+        "beat_expected": 128,
+        "beat_median_dev_ms": 0.42,
+        "offbeat_bass_on_grid_pct": 100.0,
+        "bass_hits": 128,
+        "bass_expected": 128,
+        "bass_median_dev_ms": 3.98,
+        "hat_on_grid_pct": 100.0,
+        "hat_onsets": 479,
+        "hat_median_dev_ms": 0.91,
+        "hat_grid": "16ths",
+        "tempo_bpm_est": 183.75,
+        "tempo_ok": true
+      },
+      "arrangement": {
+        "block_rms_dbfs": {
+          "block1": -13.8,
+          "block2": -13.4,
+          "block3": -13.6,
+          "block4": -13.1
+        },
+        "block_spread_db": 0.7,
+        "lead_bars_pct": 100.0,
+        "lead_notes_per_bar": 6.8,
+        "checks": {
+          "blocks differ (RMS spread 0.5 .. 6 dB)": true,
+          "no dead block (quietest within 4 dB of loudest)": true,
+          "lead plays in >= 75% of bars": true,
+          "melody notes per bar >= 3": true
+        },
+        "passed": "4/4"
+      },
+      "loop": {
+        "checks": {
+          "loop length is a whole number of bars": true,
+          "no click: seam jump <= 6x median step": true,
+          "no click: seam jump <= loop p99.9 step": true,
+          "slope continuous: seam slope <= loop p99.9 curve change": true,
+          "no gap or drop: seam RMS within 3 dB of adjacent 250 ms": true,
+          "tail and head loudness fit (250 ms RMS within 4 dB)": true,
+          "low band fits across seam (0.5 s, within 6 dB)": true,
+          "high band fits across seam (0.5 s, within 6 dB)": true,
+          "last second is alive (RMS within 6 dB of loop RMS)": true
+        },
+        "passed": "9/9",
+        "loop_seconds": 41.7391,
+        "expected_seconds": 41.7391,
+        "seam_jump": 0.08040821552276611,
+        "median_step": 0.028802871704101562,
+        "p999_step": 0.4779691078662919,
+        "slope_p999": 0.8095594352483895,
+        "seam_slope": 0.21004533767700195,
+        "seam_rms_db": -11.43,
+        "loop_rms_db": -13.42,
+        "start_250ms_db": -12.5,
+        "end_250ms_db": -11.69,
+        "low_start_end_db": [
+          -28.87,
+          -29.5
+        ],
+        "high_start_end_db": [
+          -36.58,
+          -35.44
+        ],
+        "last_1s_rms_db": -12.68
+      },
+      "mix": {
+        "clipped_samples": 0,
+        "true_peak_dbfs": -0.8,
+        "loudness_lufs": -11.1,
+        "stereo_correlation": 0.985,
+        "crest_db": 11.8,
+        "low_250_share_db": -2.2,
+        "sub_90_share_db": -6.37,
+        "mid_share_db": -4.44,
+        "high_5k_share_db": -14.31,
+        "checks": {
+          "0 clipped samples": true,
+          "MP3 true peak <= -0.3 dBFS": true,
+          "loudness -12.5 .. -10.0 LUFS": true,
+          "stereo correlation >= 0.5": true,
+          "big bass 20-250 Hz >= -2.5 dB rel": true,
+          "highs present (>= 5 kHz above -20 dB rel)": true,
+          "crest 8 .. 15 dB": true,
+          "no DC offset (< 0.002)": true
+        },
+        "passed": "8/8"
+      },
+      "musicality": {
+        "distinct_pitches": 10,
+        "distinct_durations": 4
+      },
+      "originality": {
+        "compared": 153,
+        "nearest": "turbo-heart.mp3",
+        "nearest_alike_pct": 85.5,
+        "library_nn_median_pct": 92.3,
+        "library_nn_min_pct": 61.7,
+        "library_songs_closer_to_a_neighbour_pct": 75.8,
+        "top5": [
+          [
+            "turbo-heart.mp3",
+            85.5
+          ],
+          [
+            "slave-arcade-rush-20261224-205525-246f.mp3",
+            83.0
+          ],
+          [
+            "slave-arcade-rush-20261224-205525.mp3",
+            83.0
+          ],
+          [
+            "slave-bubblegum-bolt-20261228-060525.mp3",
+            81.2
+          ],
+          [
+            "stay-drunk.mp3",
+            71.7
+          ]
+        ],
+        "label": "Original: clearly different from its nearest neighbour"
+      }
+    }
+  },
+  "2": {
+    "title": "SPACE SHOOTER DEMO SONGS_FOR_GAME_2",
+    "n": 2,
+    "role": "faster chase loop",
+    "key": "F# minor",
+    "bpm": 200,
+    "bars": 32,
+    "length_s": 38.4,
+    "overall_score": 93.4,
+    "melody": 84.6,
+    "harmony": 85.9,
+    "rhythm": 100.0,
+    "arrangement": 100.0,
+    "loop": 100.0,
+    "mix": 100.0,
+    "musicality": 83.5,
+    "originality": 70.6,
+    "clipped_samples": 0,
+    "true_peak_dbfs": -1.1,
+    "loudness_lufs": -11.3,
+    "lra_lu": 0.8,
+    "stereo_correlation": 0.99,
+    "parts": {
+      "melody": {
+        "in_scale_pct": 100.0,
+        "chord_tone_pct": 60.0,
+        "clash_notes": 0,
+        "stepwise_pct": 38.4,
+        "leap_pct": 53.1,
+        "hook_phrase_repeats": 6,
+        "distinct_durations": 3,
+        "pitch_span": 16,
+        "notes": 225,
+        "pitches": 10,
+        "move": 83.4
+      },
+      "harmony": {
+        "chord_fit_pct": 82.0,
+        "chord_tone_time_pct": 60.0,
+        "bass_or_chord_bars_pct": 100.0
+      },
+      "rhythm": {
+        "beat_hits_on_grid_pct": 100.0,
+        "beat_hits": 128,
+        "beat_expected": 128,
+        "beat_median_dev_ms": 0.41,
+        "offbeat_bass_on_grid_pct": 100.0,
+        "bass_hits": 128,
+        "bass_expected": 128,
+        "bass_median_dev_ms": 0.69,
+        "hat_on_grid_pct": 100.0,
+        "hat_onsets": 496,
+        "hat_median_dev_ms": 0.95,
+        "hat_grid": "16ths",
+        "tempo_bpm_est": 199.73,
+        "tempo_ok": true
+      },
+      "arrangement": {
+        "block_rms_dbfs": {
+          "block1": -13.7,
+          "block2": -13.3,
+          "block3": -13.6,
+          "block4": -13.1
+        },
+        "block_spread_db": 0.6,
+        "lead_bars_pct": 100.0,
+        "lead_notes_per_bar": 7.0,
+        "checks": {
+          "blocks differ (RMS spread 0.5 .. 6 dB)": true,
+          "no dead block (quietest within 4 dB of loudest)": true,
+          "lead plays in >= 75% of bars": true,
+          "melody notes per bar >= 3": true
+        },
+        "passed": "4/4"
+      },
+      "loop": {
+        "checks": {
+          "loop length is a whole number of bars": true,
+          "no click: seam jump <= 6x median step": true,
+          "no click: seam jump <= loop p99.9 step": true,
+          "slope continuous: seam slope <= loop p99.9 curve change": true,
+          "no gap or drop: seam RMS within 3 dB of adjacent 250 ms": true,
+          "tail and head loudness fit (250 ms RMS within 4 dB)": true,
+          "low band fits across seam (0.5 s, within 6 dB)": true,
+          "high band fits across seam (0.5 s, within 6 dB)": true,
+          "last second is alive (RMS within 6 dB of loop RMS)": true
+        },
+        "passed": "9/9",
+        "loop_seconds": 38.4,
+        "expected_seconds": 38.4,
+        "seam_jump": 0.023853778839111328,
+        "median_step": 0.02913057804107666,
+        "p999_step": 0.464012882947922,
+        "slope_p999": 0.791633524179477,
+        "seam_slope": 0.09985268115997314,
+        "seam_rms_db": -12.46,
+        "loop_rms_db": -13.4,
+        "start_250ms_db": -12.75,
+        "end_250ms_db": -11.74,
+        "low_start_end_db": [
+          -28.37,
+          -28.77
+        ],
+        "high_start_end_db": [
+          -38.58,
+          -37.31
+        ],
+        "last_1s_rms_db": -12.79
+      },
+      "mix": {
+        "clipped_samples": 0,
+        "true_peak_dbfs": -1.1,
+        "loudness_lufs": -11.3,
+        "stereo_correlation": 0.99,
+        "crest_db": 11.4,
+        "low_250_share_db": -1.19,
+        "sub_90_share_db": -7.15,
+        "mid_share_db": -6.89,
+        "high_5k_share_db": -14.48,
+        "checks": {
+          "0 clipped samples": true,
+          "MP3 true peak <= -0.3 dBFS": true,
+          "loudness -12.5 .. -10.0 LUFS": true,
+          "stereo correlation >= 0.5": true,
+          "big bass 20-250 Hz >= -2.5 dB rel": true,
+          "highs present (>= 5 kHz above -20 dB rel)": true,
+          "crest 8 .. 15 dB": true,
+          "no DC offset (< 0.002)": true
+        },
+        "passed": "8/8"
+      },
+      "musicality": {
+        "distinct_pitches": 10,
+        "distinct_durations": 3
+      },
+      "originality": {
+        "compared": 153,
+        "nearest": "sunshine-sprite.mp3",
+        "nearest_alike_pct": 87.1,
+        "library_nn_median_pct": 92.3,
+        "library_nn_min_pct": 61.7,
+        "library_songs_closer_to_a_neighbour_pct": 70.6,
+        "top5": [
+          [
+            "sunshine-sprite.mp3",
+            87.1
+          ],
+          [
+            "hyper-lane.mp3",
+            84.1
+          ],
+          [
+            "slave-dawn-raider-20261228-060414.mp3",
+            79.0
+          ],
+          [
+            "slave-eurodance-chip-150bpm-20261229-072501.mp3",
+            76.9
+          ],
+          [
+            "all-in.mp3",
+            76.3
+          ]
+        ],
+        "label": "Original: clearly different from its nearest neighbour"
+      }
+    }
+  },
+  "3": {
+    "title": "SPACE SHOOTER DEMO SONGS_FOR_GAME_3",
+    "n": 3,
+    "role": "boss / intense loop",
+    "key": "C minor",
+    "bpm": 196,
+    "bars": 32,
+    "length_s": 39.184,
+    "overall_score": 94.4,
+    "melody": 87.3,
+    "harmony": 88.3,
+    "rhythm": 100.0,
+    "arrangement": 100.0,
+    "loop": 100.0,
+    "mix": 100.0,
+    "musicality": 85.0,
+    "originality": 86.9,
+    "clipped_samples": 0,
+    "true_peak_dbfs": -0.6,
+    "loudness_lufs": -11.0,
+    "lra_lu": 0.7,
+    "stereo_correlation": 0.981,
+    "parts": {
+      "melody": {
+        "in_scale_pct": 100.0,
+        "chord_tone_pct": 59.0,
+        "clash_notes": 0,
+        "stepwise_pct": 36.2,
+        "leap_pct": 50.8,
+        "hook_phrase_repeats": 7,
+        "distinct_durations": 4,
+        "pitch_span": 17,
+        "notes": 178,
+        "pitches": 11,
+        "move": 81.2
+      },
+      "harmony": {
+        "chord_fit_pct": 85.1,
+        "chord_tone_time_pct": 66.8,
+        "bass_or_chord_bars_pct": 100.0
+      },
+      "rhythm": {
+        "beat_hits_on_grid_pct": 100.0,
+        "beat_hits": 127,
+        "beat_expected": 128,
+        "beat_median_dev_ms": 0.45,
+        "offbeat_bass_on_grid_pct": 100.0,
+        "bass_hits": 128,
+        "bass_expected": 128,
+        "bass_median_dev_ms": 3.08,
+        "hat_on_grid_pct": 100.0,
+        "hat_onsets": 448,
+        "hat_median_dev_ms": 0.91,
+        "hat_grid": "16ths",
+        "tempo_bpm_est": 195.94,
+        "tempo_ok": true
+      },
+      "arrangement": {
+        "block_rms_dbfs": {
+          "block1": -13.5,
+          "block2": -13.1,
+          "block3": -13.4,
+          "block4": -12.9
+        },
+        "block_spread_db": 0.6,
+        "lead_bars_pct": 100.0,
+        "lead_notes_per_bar": 5.6,
+        "checks": {
+          "blocks differ (RMS spread 0.5 .. 6 dB)": true,
+          "no dead block (quietest within 4 dB of loudest)": true,
+          "lead plays in >= 75% of bars": true,
+          "melody notes per bar >= 3": true
+        },
+        "passed": "4/4"
+      },
+      "loop": {
+        "checks": {
+          "loop length is a whole number of bars": true,
+          "no click: seam jump <= 6x median step": true,
+          "no click: seam jump <= loop p99.9 step": true,
+          "slope continuous: seam slope <= loop p99.9 curve change": true,
+          "no gap or drop: seam RMS within 3 dB of adjacent 250 ms": true,
+          "tail and head loudness fit (250 ms RMS within 4 dB)": true,
+          "low band fits across seam (0.5 s, within 6 dB)": true,
+          "high band fits across seam (0.5 s, within 6 dB)": true,
+          "last second is alive (RMS within 6 dB of loop RMS)": true
+        },
+        "passed": "9/9",
+        "loop_seconds": 39.1837,
+        "expected_seconds": 39.1837,
+        "seam_jump": 0.09084069728851318,
+        "median_step": 0.028386235237121582,
+        "p999_step": 0.4515985078811694,
+        "slope_p999": 0.7720756640434686,
+        "seam_slope": 0.19805562496185303,
+        "seam_rms_db": -9.95,
+        "loop_rms_db": -13.2,
+        "start_250ms_db": -12.29,
+        "end_250ms_db": -11.49,
+        "low_start_end_db": [
+          -28.6,
+          -29.3
+        ],
+        "high_start_end_db": [
+          -39.16,
+          -37.12
+        ],
+        "last_1s_rms_db": -12.52
+      },
+      "mix": {
+        "clipped_samples": 0,
+        "true_peak_dbfs": -0.6,
+        "loudness_lufs": -11.0,
+        "stereo_correlation": 0.981,
+        "crest_db": 11.6,
+        "low_250_share_db": -2.18,
+        "sub_90_share_db": -6.39,
+        "mid_share_db": -4.41,
+        "high_5k_share_db": -14.79,
+        "checks": {
+          "0 clipped samples": true,
+          "MP3 true peak <= -0.3 dBFS": true,
+          "loudness -12.5 .. -10.0 LUFS": true,
+          "stereo correlation >= 0.5": true,
+          "big bass 20-250 Hz >= -2.5 dB rel": true,
+          "highs present (>= 5 kHz above -20 dB rel)": true,
+          "crest 8 .. 15 dB": true,
+          "no DC offset (< 0.002)": true
+        },
+        "passed": "8/8"
+      },
+      "musicality": {
+        "distinct_pitches": 11,
+        "distinct_durations": 4
+      },
+      "originality": {
+        "compared": 153,
+        "nearest": "titans-gate.mp3",
+        "nearest_alike_pct": 81.5,
+        "library_nn_median_pct": 92.3,
+        "library_nn_min_pct": 61.7,
+        "library_songs_closer_to_a_neighbour_pct": 86.9,
+        "top5": [
+          [
+            "titans-gate.mp3",
+            81.5
+          ],
+          [
+            "redline.mp3",
+            79.6
+          ],
+          [
+            "slave-space-shooter-2-20261231-005239.mp3",
+            77.7
+          ],
+          [
+            "slave-arcade-chase-3-20261230-061558.mp3",
+            77.1
+          ],
+          [
+            "slave-techno-chip-20261225-061503.mp3",
+            76.4
+          ]
+        ],
+        "label": "Very original: the melody, chords and sound stand apart from the pack"
+      }
+    }
+  },
+  "4": {
+    "title": "SPACE SHOOTER DEMO SONGS_FOR_GAME_4",
+    "n": 4,
+    "role": "calm ambient loop",
+    "key": "D minor",
+    "bpm": 90,
+    "bars": 16,
+    "length_s": 42.667,
+    "overall_score": 94.4,
+    "melody": 83.6,
+    "harmony": 91.5,
+    "rhythm": 100.0,
+    "arrangement": 100.0,
+    "loop": 100.0,
+    "mix": 100.0,
+    "musicality": 86.0,
+    "originality": 98.7,
+    "clipped_samples": 0,
+    "true_peak_dbfs": -1.7,
+    "loudness_lufs": -12.1,
+    "lra_lu": 0.6,
+    "stereo_correlation": 0.95,
+    "parts": {
+      "melody": {
+        "in_scale_pct": 100.0,
+        "chord_tone_pct": 66.7,
+        "clash_notes": 0,
+        "stepwise_pct": 45.2,
+        "leap_pct": 43.5,
+        "hook_phrase_repeats": 4,
+        "distinct_durations": 4,
+        "pitch_span": 14,
+        "notes": 63,
+        "pitches": 9,
+        "move": 90.2
+      },
+      "harmony": {
+        "chord_fit_pct": 89.1,
+        "chord_tone_time_pct": 75.8,
+        "bass_or_chord_bars_pct": 100.0
+      },
+      "rhythm": {
+        "beat_hits_on_grid_pct": 100.0,
+        "beat_hits": 32,
+        "beat_expected": 32,
+        "beat_median_dev_ms": 1.81,
+        "offbeat_bass_on_grid_pct": 100.0,
+        "bass_hits": 51,
+        "bass_expected": 64,
+        "bass_median_dev_ms": 3.97,
+        "hat_on_grid_pct": 100.0,
+        "hat_onsets": 127,
+        "hat_median_dev_ms": 0.54,
+        "hat_grid": "8ths",
+        "tempo_bpm_est": 89.6,
+        "tempo_ok": true
+      },
+      "arrangement": {
+        "block_rms_dbfs": {
+          "block1": -14.3,
+          "block2": -14.1
+        },
+        "block_spread_db": 0.2,
+        "lead_bars_pct": 100.0,
+        "lead_notes_per_bar": 3.9,
+        "checks": {
+          "blocks stay steady (RMS spread <= 1.5 dB)": true,
+          "no dead block (quietest within 4 dB of loudest)": true,
+          "lead plays in >= 75% of bars": true,
+          "melody notes per bar >= 3": true
+        },
+        "passed": "4/4"
+      },
+      "loop": {
+        "checks": {
+          "loop length is a whole number of bars": true,
+          "no click: seam jump <= 6x median step": true,
+          "no click: seam jump <= loop p99.9 step": true,
+          "slope continuous: seam slope <= loop p99.9 curve change": true,
+          "no gap or drop: seam RMS within 3 dB of adjacent 250 ms": true,
+          "tail and head loudness fit (250 ms RMS within 4 dB)": true,
+          "low band fits across seam (0.5 s, within 6 dB)": true,
+          "high band fits across seam (0.5 s, within 6 dB)": true,
+          "last second is alive (RMS within 6 dB of loop RMS)": true
+        },
+        "passed": "9/9",
+        "loop_seconds": 42.6667,
+        "expected_seconds": 42.6667,
+        "seam_jump": 0.015422821044921875,
+        "median_step": 0.013902664184570312,
+        "p999_step": 0.441854345083266,
+        "slope_p999": 0.7504477273226022,
+        "seam_slope": 0.01374804973602295,
+        "seam_rms_db": -13.48,
+        "loop_rms_db": -14.1,
+        "start_250ms_db": -12.95,
+        "end_250ms_db": -14.18,
+        "low_start_end_db": [
+          -28.49,
+          -33.06
+        ],
+        "high_start_end_db": [
+          -43.94,
+          -46.83
+        ],
+        "last_1s_rms_db": -14.22
+      },
+      "mix": {
+        "clipped_samples": 0,
+        "true_peak_dbfs": -1.7,
+        "loudness_lufs": -12.1,
+        "stereo_correlation": 0.95,
+        "crest_db": 12.3,
+        "low_250_share_db": -2.42,
+        "sub_90_share_db": -6.83,
+        "mid_share_db": -3.82,
+        "high_5k_share_db": -19.16,
+        "checks": {
+          "0 clipped samples": true,
+          "MP3 true peak <= -0.3 dBFS": true,
+          "loudness -12.5 .. -10.0 LUFS": true,
+          "stereo correlation >= 0.5": true,
+          "big bass 20-250 Hz >= -2.5 dB rel": true,
+          "highs present (>= 5 kHz above -20 dB rel)": true,
+          "crest 8 .. 15 dB": true,
+          "no DC offset (< 0.002)": true
+        },
+        "passed": "8/8"
+      },
+      "musicality": {
+        "distinct_pitches": 9,
+        "distinct_durations": 4
+      },
+      "originality": {
+        "compared": 153,
+        "nearest": "turbo-heart.mp3",
+        "nearest_alike_pct": 68.2,
+        "library_nn_median_pct": 92.3,
+        "library_nn_min_pct": 61.7,
+        "library_songs_closer_to_a_neighbour_pct": 98.7,
+        "top5": [
+          [
+            "turbo-heart.mp3",
+            68.2
+          ],
+          [
+            "slave-arcade-rush-20261224-205525-246f.mp3",
+            66.4
+          ],
+          [
+            "slave-arcade-rush-20261224-205525.mp3",
+            66.4
+          ],
+          [
+            "slave-bubblegum-bolt-20261228-060525.mp3",
+            65.3
+          ],
+          [
+            "slave-drum-and-bass-chip-2-20261229-101741.mp3",
+            65.2
+          ]
+        ],
+        "label": "Very original: the melody, chords and sound stand apart from the pack"
+      }
+    }
+  }
+}

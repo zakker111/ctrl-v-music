@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+# CTRL-V SPACE SHOOTER DEMO SONGS_FOR_GAME_1..4 (four seamless game loops).
+#   ./bin/ctrlv-space-shooter-demo [--only N] [--out DIR] [--no-encode]
+cd "$(dirname "$0")/.." && exec ./.venv/bin/python make_space_shooter_demo.py "$@"

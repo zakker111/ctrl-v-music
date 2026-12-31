@@ -1,0 +1,414 @@
+{
+  "1": {
+    "title": "SPACE SHOOTER DEMO SONGS_FOR_GAME_1",
+    "role": "main fast loop",
+    "key": "D minor",
+    "bpm": 184,
+    "bars": 32,
+    "duration_s": 41.739,
+    "notes": 1405,
+    "highest_midi": 96,
+    "checks": [
+      {
+        "label": "length = whole bars and 24 .. 60 s",
+        "ok": true,
+        "value": "41.739 s (32 bars at 184 BPM)"
+      },
+      {
+        "label": "no clipped samples",
+        "ok": true,
+        "value": "0"
+      },
+      {
+        "label": "MP3 true peak <= -0.3 dBFS",
+        "ok": true,
+        "value": "-0.8 dBFS"
+      },
+      {
+        "label": "loudness -12.5 .. -10.0 LUFS",
+        "ok": true,
+        "value": "-11.1 LUFS"
+      },
+      {
+        "label": "stereo correlation >= 0.5",
+        "ok": true,
+        "value": "0.985"
+      },
+      {
+        "label": "MIDI notes >= 150",
+        "ok": true,
+        "value": "1405"
+      },
+      {
+        "label": "big bass: 20-250 Hz energy >= -2.5 dB rel",
+        "ok": true,
+        "value": "-2.20 dB rel"
+      },
+      {
+        "label": "highs present: >= 5 kHz above -20 dB rel",
+        "ok": true,
+        "value": "-14.31 dB rel"
+      }
+    ],
+    "loop": {
+      "whole number of bars (loop length exact)": true,
+      "no click at the seam (jump <= 6x median step)": true,
+      "seam jump not larger than loop p99.9 step": true,
+      "slope continuous at the seam (<= loop p99.9 curve change)": true,
+      "no gap or drop at the seam (seam RMS within 3 dB of adjacent 250 ms)": true,
+      "tail and head loudness fit (250 ms RMS within 4 dB)": true,
+      "low band fits across the seam (0.5 s, within 6 dB)": true,
+      "high band fits across the seam (0.5 s, within 6 dB)": true
+    },
+    "seam": {
+      "samples": 1840696,
+      "loop_seconds": 41.7391,
+      "expected_seconds": 41.7391,
+      "length_error_samples": 0,
+      "seam_jump_abs": 0.08040821552276611,
+      "seam_slope_jump_abs": 0.21004533767700195,
+      "median_step": 0.028802871704101562,
+      "p999_step": 0.4779691078662919,
+      "slope_p999": 0.8095594352483895,
+      "mid_loop_jump": 0.029451489448547363,
+      "seam_rms_db": -11.43,
+      "whole_rms_db": -13.42,
+      "start_250ms_rms_db": -12.5,
+      "end_250ms_rms_db": -11.69,
+      "low_start_db": -28.87,
+      "low_end_db": -29.5,
+      "high_start_db": -36.58,
+      "high_end_db": -35.44
+    },
+    "mp3_seam": {
+      "decoded_samples": 1840696,
+      "decoded_seconds": 41.7391,
+      "extra_samples": 0,
+      "lead_quiet_ms": 0.0,
+      "tail_quiet_ms": 0.0,
+      "seam_jump_abs": 0.06051748711615801,
+      "median_step": 0.028909951448440552,
+      "seam_jump_ok": true
+    },
+    "loud": {
+      "integrated_lufs": -11.1,
+      "lra_lu": 0.9,
+      "true_peak_dbfs": -0.8
+    },
+    "clipped": 0,
+    "stereo_corr": 0.985,
+    "low_rel": -2.2,
+    "sub_rel": -6.37,
+    "high_rel": -14.31,
+    "passed": "PASS"
+  },
+  "2": {
+    "title": "SPACE SHOOTER DEMO SONGS_FOR_GAME_2",
+    "role": "faster chase loop",
+    "key": "F# minor",
+    "bpm": 200,
+    "bars": 32,
+    "duration_s": 38.4,
+    "notes": 1429,
+    "highest_midi": 96,
+    "checks": [
+      {
+        "label": "length = whole bars and 24 .. 60 s",
+        "ok": true,
+        "value": "38.400 s (32 bars at 200 BPM)"
+      },
+      {
+        "label": "no clipped samples",
+        "ok": true,
+        "value": "0"
+      },
+      {
+        "label": "MP3 true peak <= -0.3 dBFS",
+        "ok": true,
+        "value": "-1.1 dBFS"
+      },
+      {
+        "label": "loudness -12.5 .. -10.0 LUFS",
+        "ok": true,
+        "value": "-11.3 LUFS"
+      },
+      {
+        "label": "stereo correlation >= 0.5",
+        "ok": true,
+        "value": "0.990"
+      },
+      {
+        "label": "MIDI notes >= 150",
+        "ok": true,
+        "value": "1429"
+      },
+      {
+        "label": "big bass: 20-250 Hz energy >= -2.5 dB rel",
+        "ok": true,
+        "value": "-1.19 dB rel"
+      },
+      {
+        "label": "highs present: >= 5 kHz above -20 dB rel",
+        "ok": true,
+        "value": "-14.48 dB rel"
+      }
+    ],
+    "loop": {
+      "whole number of bars (loop length exact)": true,
+      "no click at the seam (jump <= 6x median step)": true,
+      "seam jump not larger than loop p99.9 step": true,
+      "slope continuous at the seam (<= loop p99.9 curve change)": true,
+      "no gap or drop at the seam (seam RMS within 3 dB of adjacent 250 ms)": true,
+      "tail and head loudness fit (250 ms RMS within 4 dB)": true,
+      "low band fits across the seam (0.5 s, within 6 dB)": true,
+      "high band fits across the seam (0.5 s, within 6 dB)": true
+    },
+    "seam": {
+      "samples": 1693440,
+      "loop_seconds": 38.4,
+      "expected_seconds": 38.4,
+      "length_error_samples": 0,
+      "seam_jump_abs": 0.023853778839111328,
+      "seam_slope_jump_abs": 0.09985268115997314,
+      "median_step": 0.02913057804107666,
+      "p999_step": 0.464012882947922,
+      "slope_p999": 0.791633524179477,
+      "mid_loop_jump": 0.010031700134277344,
+      "seam_rms_db": -12.46,
+      "whole_rms_db": -13.4,
+      "start_250ms_rms_db": -12.75,
+      "end_250ms_rms_db": -11.74,
+      "low_start_db": -28.37,
+      "low_end_db": -28.77,
+      "high_start_db": -38.58,
+      "high_end_db": -37.31
+    },
+    "mp3_seam": {
+      "decoded_samples": 1693440,
+      "decoded_seconds": 38.4,
+      "extra_samples": 0,
+      "lead_quiet_ms": 0.0,
+      "tail_quiet_ms": 0.0,
+      "seam_jump_abs": 0.02305314876139164,
+      "median_step": 0.028922557830810547,
+      "seam_jump_ok": true
+    },
+    "loud": {
+      "integrated_lufs": -11.3,
+      "lra_lu": 0.8,
+      "true_peak_dbfs": -1.1
+    },
+    "clipped": 0,
+    "stereo_corr": 0.99,
+    "low_rel": -1.19,
+    "sub_rel": -7.15,
+    "high_rel": -14.48,
+    "passed": "PASS"
+  },
+  "3": {
+    "title": "SPACE SHOOTER DEMO SONGS_FOR_GAME_3",
+    "role": "boss / intense loop",
+    "key": "C minor",
+    "bpm": 196,
+    "bars": 32,
+    "duration_s": 39.184,
+    "notes": 1382,
+    "highest_midi": 94,
+    "checks": [
+      {
+        "label": "length = whole bars and 24 .. 60 s",
+        "ok": true,
+        "value": "39.184 s (32 bars at 196 BPM)"
+      },
+      {
+        "label": "no clipped samples",
+        "ok": true,
+        "value": "0"
+      },
+      {
+        "label": "MP3 true peak <= -0.3 dBFS",
+        "ok": true,
+        "value": "-0.6 dBFS"
+      },
+      {
+        "label": "loudness -12.5 .. -10.0 LUFS",
+        "ok": true,
+        "value": "-11.0 LUFS"
+      },
+      {
+        "label": "stereo correlation >= 0.5",
+        "ok": true,
+        "value": "0.981"
+      },
+      {
+        "label": "MIDI notes >= 150",
+        "ok": true,
+        "value": "1382"
+      },
+      {
+        "label": "big bass: 20-250 Hz energy >= -2.5 dB rel",
+        "ok": true,
+        "value": "-2.18 dB rel"
+      },
+      {
+        "label": "highs present: >= 5 kHz above -20 dB rel",
+        "ok": true,
+        "value": "-14.79 dB rel"
+      }
+    ],
+    "loop": {
+      "whole number of bars (loop length exact)": true,
+      "no click at the seam (jump <= 6x median step)": true,
+      "seam jump not larger than loop p99.9 step": true,
+      "slope continuous at the seam (<= loop p99.9 curve change)": true,
+      "no gap or drop at the seam (seam RMS within 3 dB of adjacent 250 ms)": true,
+      "tail and head loudness fit (250 ms RMS within 4 dB)": true,
+      "low band fits across the seam (0.5 s, within 6 dB)": true,
+      "high band fits across the seam (0.5 s, within 6 dB)": true
+    },
+    "seam": {
+      "samples": 1728000,
+      "loop_seconds": 39.1837,
+      "expected_seconds": 39.1837,
+      "length_error_samples": 0,
+      "seam_jump_abs": 0.09084069728851318,
+      "seam_slope_jump_abs": 0.19805562496185303,
+      "median_step": 0.028386235237121582,
+      "p999_step": 0.4515985078811694,
+      "slope_p999": 0.7720756640434686,
+      "mid_loop_jump": 0.014107823371887207,
+      "seam_rms_db": -9.95,
+      "whole_rms_db": -13.2,
+      "start_250ms_rms_db": -12.29,
+      "end_250ms_rms_db": -11.49,
+      "low_start_db": -28.6,
+      "low_end_db": -29.3,
+      "high_start_db": -39.16,
+      "high_end_db": -37.12
+    },
+    "mp3_seam": {
+      "decoded_samples": 1728000,
+      "decoded_seconds": 39.1837,
+      "extra_samples": 0,
+      "lead_quiet_ms": 0.0,
+      "tail_quiet_ms": 0.0,
+      "seam_jump_abs": 0.10934507846832275,
+      "median_step": 0.028459936380386353,
+      "seam_jump_ok": true
+    },
+    "loud": {
+      "integrated_lufs": -11.0,
+      "lra_lu": 0.7,
+      "true_peak_dbfs": -0.6
+    },
+    "clipped": 0,
+    "stereo_corr": 0.981,
+    "low_rel": -2.18,
+    "sub_rel": -6.39,
+    "high_rel": -14.79,
+    "passed": "PASS"
+  },
+  "4": {
+    "title": "SPACE SHOOTER DEMO SONGS_FOR_GAME_4",
+    "role": "calm ambient loop",
+    "key": "D minor",
+    "bpm": 90,
+    "bars": 16,
+    "duration_s": 42.667,
+    "notes": 462,
+    "highest_midi": 96,
+    "checks": [
+      {
+        "label": "length = whole bars and 24 .. 60 s",
+        "ok": true,
+        "value": "42.667 s (16 bars at 90 BPM)"
+      },
+      {
+        "label": "no clipped samples",
+        "ok": true,
+        "value": "0"
+      },
+      {
+        "label": "MP3 true peak <= -0.3 dBFS",
+        "ok": true,
+        "value": "-1.7 dBFS"
+      },
+      {
+        "label": "loudness -12.5 .. -10.0 LUFS",
+        "ok": true,
+        "value": "-12.1 LUFS"
+      },
+      {
+        "label": "stereo correlation >= 0.5",
+        "ok": true,
+        "value": "0.950"
+      },
+      {
+        "label": "MIDI notes >= 150",
+        "ok": true,
+        "value": "462"
+      },
+      {
+        "label": "big bass: 20-250 Hz energy >= -2.5 dB rel",
+        "ok": true,
+        "value": "-2.42 dB rel"
+      },
+      {
+        "label": "highs present: >= 5 kHz above -20 dB rel",
+        "ok": true,
+        "value": "-19.16 dB rel"
+      }
+    ],
+    "loop": {
+      "whole number of bars (loop length exact)": true,
+      "no click at the seam (jump <= 6x median step)": true,
+      "seam jump not larger than loop p99.9 step": true,
+      "slope continuous at the seam (<= loop p99.9 curve change)": true,
+      "no gap or drop at the seam (seam RMS within 3 dB of adjacent 250 ms)": true,
+      "tail and head loudness fit (250 ms RMS within 4 dB)": true,
+      "low band fits across the seam (0.5 s, within 6 dB)": true,
+      "high band fits across the seam (0.5 s, within 6 dB)": true
+    },
+    "seam": {
+      "samples": 1881600,
+      "loop_seconds": 42.6667,
+      "expected_seconds": 42.6667,
+      "length_error_samples": 0,
+      "seam_jump_abs": 0.015422821044921875,
+      "seam_slope_jump_abs": 0.01374804973602295,
+      "median_step": 0.013902664184570312,
+      "p999_step": 0.441854345083266,
+      "slope_p999": 0.7504477273226022,
+      "mid_loop_jump": 0.011234164237976074,
+      "seam_rms_db": -13.48,
+      "whole_rms_db": -14.1,
+      "start_250ms_rms_db": -12.95,
+      "end_250ms_rms_db": -14.18,
+      "low_start_db": -28.49,
+      "low_end_db": -33.06,
+      "high_start_db": -43.94,
+      "high_end_db": -46.83
+    },
+    "mp3_seam": {
+      "decoded_samples": 1881600,
+      "decoded_seconds": 42.6667,
+      "extra_samples": 0,
+      "lead_quiet_ms": 0.0,
+      "tail_quiet_ms": 0.0,
+      "seam_jump_abs": 0.03668705001473427,
+      "median_step": 0.014023184776306152,
+      "seam_jump_ok": true
+    },
+    "loud": {
+      "integrated_lufs": -12.1,
+      "lra_lu": 0.6,
+      "true_peak_dbfs": -1.7
+    },
+    "clipped": 0,
+    "stereo_corr": 0.95,
+    "low_rel": -2.42,
+    "sub_rel": -6.83,
+    "high_rel": -19.16,
+    "passed": "PASS"
+  }
+}
