@@ -1,6 +1,6 @@
 {
  "format": "slave-art-gallery-1",
- "updated": "2027-01-01T00:00:16",
+ "updated": "2027-01-01T00:21:35",
  "arts": [
   {
    "title": "NIGHT SAUNA",
@@ -4217,6 +4217,59 @@
    "drinking": 1,
    "caption": "ARCADE CHASE EURODANCE",
    "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/arcade-chase-eurodance.png"
+  },
+  {
+   "title": "JASKA LETS GO",
+   "prompt": "Jaska, let's go back to the 1980s with classic Jaska tunes. Stay tuned for more retro fun",
+   "date": "2027-01-01",
+   "created": "2027-01-01T00:21:31",
+   "seed": 1089655419,
+   "description": "Night Sauna Radio-style pixel art for Jaska Lets Go: night sauna scene; with white husky; tipsy drinking mood; a big moon with a face; funny line \"THE MOON DRINKS FOR TWO\".",
+   "kind": "art",
+   "source": "idle-auto",
+   "auto": true,
+   "file": "jaska-lets-go-20270101-002131-5419.png",
+   "width": 512,
+   "height": 512,
+   "style": "sauna",
+   "style_score": 0.8138,
+   "bubble_check": {
+    "ok": true,
+    "count": 6,
+    "issues": []
+   },
+   "bubble_owner_check": {
+    "ok": true,
+    "count": 2,
+    "issues": [],
+    "owners": [
+     "husky",
+     "husky"
+    ]
+   },
+   "bubbles": [
+    {
+     "text": "HIC!",
+     "owner": "husky"
+    },
+    {
+     "text": "HIC!",
+     "owner": "husky"
+    }
+   ],
+   "scene": "night sauna",
+   "scene_key": "night_sauna",
+   "layout": "plain:-5:-14:1.22",
+   "cast": [
+    "husky"
+   ],
+   "funny": "THE MOON DRINKS FOR TWO",
+   "recipe": "scene2:night_sauna",
+   "mood": "happy",
+   "face": "happy",
+   "drinking": 2,
+   "caption": "ONE MORE ROUND",
+   "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/jaska-lets-go-20270101-002131-5419.png"
   }
  ]
 }
