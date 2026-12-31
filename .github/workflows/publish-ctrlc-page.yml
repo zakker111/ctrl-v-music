@@ -1,0 +1,90 @@
+name: Publish CTRL-C page, log cards, makers and README
+
+on:
+  push:
+    paths:
+      - ".github/workflows/publish-ctrlc-page.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Fetch the verified repo files
+        run: |
+          set -euo pipefail
+          fetch() {
+            url="$1"; dest="$2"; want="$3"
+            tmp=$(mktemp)
+            curl -fsSL --retry 3 -o "$tmp" "$url"
+            got=$(sha256sum "$tmp" | cut -d' ' -f1)
+            if [ "$got" != "$want" ]; then echo "SHA mismatch for $dest: $got != $want"; exit 1; fi
+            mkdir -p "$(dirname "$dest")"
+            cp "$tmp" "$dest"
+            echo "OK $dest $got"
+          }
+          fetch "https://litter.catbox.moe/cwbpwh.md" "README.md" "52fbdd9814c380273302f88137de5b2fc24b249a4c114822be4f8a2a3e9940d9"
+          fetch "https://litter.catbox.moe/0nanet.html" "index.html" "0258d909ff9f278f15df00ad18e7456153ccf7a7d62aed819541c948f76a8a3a"
+          fetch "https://litter.catbox.moe/5x3852.html" "log.html" "55da00f45c5f6921738adb146ed517a356bfffc82ccda51c9599f514133d8323"
+          fetch "https://litter.catbox.moe/bh6tmq.py" "make_daily.py" "0f57518b30f85e71fa6fa0358affcbebaf2d396838c02ca3f4edb9da3ff1849d"
+          fetch "https://litter.catbox.moe/scff84.py" "makers/art/art_animate.py" "c7cc3f1f9db04000cbaa67f1fa1195ffaf45d9bfaebf9b9a4daccb58c03f3eae"
+          fetch "https://litter.catbox.moe/rced32.py" "makers/art/art_maker.py" "da1a1717faa5ef97467ff1dd7a82945711ae875c0e0c087f1daa1407918225f8"
+          fetch "https://litter.catbox.moe/qqqdle.py" "makers/art/art_original_animate.py" "708f7de1f3e04a76ff8232bfd0d45c022e35d1b36376d09d56da833ce0d472f8"
+          fetch "https://litter.catbox.moe/ib2r3u.py" "makers/art/art_sauna.py" "303d957988819ea9d5b2e52e79e37763012a1f006da29260b13f11eb96509378"
+          fetch "https://litter.catbox.moe/62tzmp.py" "makers/art/art_similarity.py" "0e635124102da46d6e2b184c1a2b3d6a0b2d1dfd8e7e81549f675b891f79770a"
+          fetch "https://litter.catbox.moe/hzuowo.py" "makers/art/art_style.py" "901fddf2b78febe64fd8399f9344045bd0f10fda49be22741ea31a5a4198b5ad"
+          fetch "https://litter.catbox.moe/teqs2v.py" "makers/art/art_variety.py" "ec9c244b2739437dd8811094cb81a22e5b4a40a5462c12c7a75be94d16eb31d2"
+          fetch "https://litter.catbox.moe/ijvece.py" "makers/art/master_level.py" "aa5dc0f37820b3fb4847b0753aa18cd121cfefc99efc58a9d73e4a8685a1d984"
+          fetch "https://litter.catbox.moe/uyehh7.py" "makers/page/build_logs.py" "a47ee794e53ff6562ca0389a9da662cd4a5ce1f44bae332aeb99bfc039594b26"
+          fetch "https://litter.catbox.moe/frno2q.py" "makers/page/ctrlv_page.py" "e33fecded5f656451308394be82b054f07573dc6e838cf3b7690fd4a0584cbdc"
+          fetch "https://litter.catbox.moe/qtkv3v.py" "makers/page/publish_song.py" "07330a11ba529e38a84e018b83cfa9083b2f88017dd86706d48dca201da078a5"
+          fetch "https://litter.catbox.moe/pqnafj.txt" "makers/video/best-bangers.txt" "627801c9e4522ec99c0bd50b75bd1f43a92923dc90c77e483479548317a2653b"
+          fetch "https://litter.catbox.moe/l8weiw.py" "makers/video/ctrlv_video.py" "be46022755c73bc2bbe5583b4d353491e05ab5850817dcd3f1e984d0ecba9fba"
+          fetch "https://litter.catbox.moe/yc5toz.txt" "makers/video/example-video.txt" "9b2700c9c79b051f0c807b95f937c1eeb572d10f6231bcd00d6beb782391d94a"
+          fetch "https://litter.catbox.moe/7s2l8u.py" "makers/video/slave_video.py" "2253af8d74ba673a538df44b6a7ad02543b3e4ee6e51316ab475e688c2aa21e8"
+      - name: Check the page, scripts and tests
+        run: |
+          set -euo pipefail
+          python3 -m py_compile make_daily.py makers/page/build_logs.py makers/page/ctrlv_page.py makers/page/publish_song.py makers/art/art_maker.py makers/art/art_animate.py makers/art/art_original_animate.py makers/art/art_sauna.py makers/art/art_similarity.py makers/art/art_style.py makers/art/art_variety.py makers/art/master_level.py makers/video/ctrlv_video.py makers/video/slave_video.py
+          rm -rf __pycache__ makers/*/__pycache__
+          python3 guard_push.py --index index.html --baseline-ref origin/main
+          grep -q '<title>CTRL-C — Songs</title>' index.html
+          grep -q 'CTRL-V (CTRL-C)' index.html
+          grep -q 'id="song-log-card"' index.html
+          grep -q 'id="art-log-card"' index.html
+      - name: Commit the CTRL-C rename, log cards, makers and README
+        run: |
+          set -euo pipefail
+          git config user.name "Slave"
+          git config user.email "slave@localhost"
+          git add README.md index.html log.html make_daily.py makers/art/art_animate.py makers/art/art_maker.py makers/art/art_original_animate.py makers/art/art_sauna.py makers/art/art_similarity.py makers/art/art_style.py makers/art/art_variety.py makers/art/master_level.py makers/page/build_logs.py makers/page/ctrlv_page.py makers/page/publish_song.py makers/video/best-bangers.txt makers/video/ctrlv_video.py makers/video/example-video.txt makers/video/slave_video.py
+          git commit -m "CTRL-C page name, Song log and Art log cards, makers and README"
+          pushed=0
+          for try in 1 2 3 4 5; do
+            if git push origin HEAD:main; then pushed=1; break; fi
+            echo "push retry $try"
+            git pull --rebase --autostash origin main
+            sleep 5
+          done
+          test "$pushed" = 1
+      - name: Remove the one-shot publish workflow
+        run: |
+          set -euo pipefail
+          git pull --rebase --autostash origin main || true
+          git rm -q --ignore-unmatch .github/workflows/publish-ctrlc-page.yml
+          if git diff --cached --quiet; then echo "workflow already gone"; exit 0; fi
+          git commit -m "Remove one-shot publish workflow for CTRL-C page update"
+          pushed=0
+          for try in 1 2 3 4 5; do
+            if git push origin HEAD:main; then pushed=1; break; fi
+            echo "push retry $try"
+            git pull --rebase --autostash origin main
+            sleep 5
+          done
+          test "$pushed" = 1
