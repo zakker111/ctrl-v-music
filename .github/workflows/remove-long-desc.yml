@@ -1,0 +1,36 @@
+name: Remove long description from index.html
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  remove-text:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Remove long paragraph
+        run: |
+          python3 - <<'PY'
+          import re
+          p = 'index.html'
+          s = open(p).read()
+          # Remove any <p>...</p> line containing the long description
+          lines = s.splitlines(keepends=True)
+          out = []
+          for line in lines:
+              if '<p>NEW: ALL IN' in line and line.strip().endswith('</p>'):
+                  continue
+              out.append(line)
+          open(p, 'w').write(''.join(out))
+          print('done')
+          PY
+      - name: Commit and push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add index.html
+          git diff --cached --quiet || git commit -m "Remove long description paragraph from CTRL-C page header"
+          git push
