@@ -1,7 +1,7 @@
 {
  "format": "slave-art-anim-1",
  "version": 2,
- "updated": "2026-12-31T18:43:49+02:00",
+ "updated": "2027-01-01T00:00:17+02:00",
  "loop_s": 8.0,
  "fps": 15,
  "frames": 120,
@@ -6498,6 +6498,98 @@
     }
    },
    "bytes": 1836803
+  },
+  "arcade-chase-eurodance": {
+   "slug": "arcade-chase-eurodance",
+   "title": "ARCADE CHASE EURODANCE",
+   "kind": "cover",
+   "style": "sauna",
+   "scene": "last call at the bar",
+   "scene_key": "last_call_bar",
+   "face": "sad",
+   "cast": [
+    "husky",
+    "owl"
+   ],
+   "funny": "ONE MORE AND WE WALK HOME",
+   "source": "arcade-chase-eurodance.png",
+   "source_width": 512,
+   "source_sha16": "f66600e8d5333a96",
+   "source_size": 14232,
+   "engine": 2,
+   "recipe": 2,
+   "render_rev": 3,
+   "recipe_name": "scene2:last_call_bar",
+   "loop_s": 8.0,
+   "fps": 15,
+   "frames": 120,
+   "made_at": "2027-01-01T00:00:17+02:00",
+   "seamless": true,
+   "frame0_equals_end": true,
+   "seam_to_step_ratio": 0.083,
+   "seam": {
+    "frames": 120,
+    "frame0_equals_end": true,
+    "seam_diff": 0.1941,
+    "step_diff": 2.3415,
+    "seam_to_step_ratio": 0.083,
+    "seamless": true
+   },
+   "text_count": 8,
+   "texts_loop": true,
+   "sun_moon": "moon",
+   "effects": [
+    "seamless loop",
+    "text pop, bob and fade loop",
+    "moon face blink",
+    "moon glow breathing",
+    "moon slow bob",
+    "moon craters drift",
+    "moon colour breathes",
+    "character bob and breathe",
+    "bottles and cans wobble",
+    "sign text loop",
+    "bubbles pop bob and fade in a loop",
+    "funny line text loop",
+    "neon sign pulse",
+    "bar lamp flicker",
+    "sparkles",
+    "notes drift",
+    "tipsy sway",
+    "scanline sweep",
+    "vignette"
+   ],
+   "files": {
+    "mp4_900": {
+     "name": "arcade-chase-eurodance-900.mp4",
+     "bytes": 373300,
+     "mime": "video/mp4",
+     "width": 900,
+     "height": 900
+    },
+    "mp4_512": {
+     "name": "arcade-chase-eurodance-512.mp4",
+     "bytes": 222343,
+     "mime": "video/mp4",
+     "width": 512,
+     "height": 512
+    },
+    "webp_512": {
+     "name": "arcade-chase-eurodance-320.webp",
+     "bytes": 541824,
+     "mime": "image/webp",
+     "width": 320,
+     "height": 320
+    },
+    "gif": {
+     "name": "arcade-chase-eurodance.gif",
+     "bytes": 521000,
+     "mime": "image/gif",
+     "width": 280,
+     "height": 280
+    }
+   },
+   "bytes": 1658467
   }
  }
 }
