@@ -1,6 +1,6 @@
 {
  "format": "slave-art-gallery-1",
- "updated": "2026-12-31T18:43:44",
+ "updated": "2027-01-01T00:00:16",
  "arts": [
   {
    "title": "NIGHT SAUNA",
@@ -4163,6 +4163,60 @@
    "drinking": 1,
    "caption": "TRAP CHIP 4",
    "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/trap-chip-4.png"
+  },
+  {
+   "title": "ARCADE CHASE EURODANCE",
+   "prompt": "cover art for ARCADE CHASE EURODANCE CHIP REMIX 8, EURODANCE CHIP style, euphoric mood, Clockwise, clockwise: a charming Italian opera, the sunset over the city. Tomorrow, see you in the bar",
+   "date": "2027-01-01",
+   "created": "2027-01-01T00:00:11",
+   "seed": 394199290,
+   "description": "Night Sauna Radio-style pixel cover art for Arcade Chase Eurodance: last call at the bar scene; with white husky, brown owl; calm drinking mood; a big moon with a face; funny line \"ONE MORE AND WE WALK HOME\".",
+   "kind": "cover",
+   "source": "auto",
+   "auto": true,
+   "file": "arcade-chase-eurodance.png",
+   "width": 512,
+   "height": 512,
+   "style": "sauna",
+   "style_score": 0.8297,
+   "bubble_check": {
+    "ok": true,
+    "count": 2,
+    "issues": []
+   },
+   "bubble_owner_check": {
+    "ok": true,
+    "count": 2,
+    "issues": [],
+    "owners": [
+     "owl",
+     "husky"
+    ]
+   },
+   "bubbles": [
+    {
+     "text": "HOOT!",
+     "owner": "owl"
+    },
+    {
+     "text": "HIC!",
+     "owner": "husky"
+    }
+   ],
+   "scene": "last call at the bar",
+   "scene_key": "last_call_bar",
+   "layout": "mirror:-5:-14:1.14",
+   "cast": [
+    "husky",
+    "owl"
+   ],
+   "funny": "ONE MORE AND WE WALK HOME",
+   "recipe": "scene2:last_call_bar",
+   "mood": "sad",
+   "face": "sad",
+   "drinking": 1,
+   "caption": "ARCADE CHASE EURODANCE",
+   "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/arcade-chase-eurodance.png"
   }
  ]
 }
