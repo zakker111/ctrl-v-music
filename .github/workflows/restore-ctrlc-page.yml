@@ -1,0 +1,62 @@
+name: Restore CTRL-C page with log cards
+
+on:
+  push:
+    paths:
+      - ".github/workflows/restore-ctrlc-page.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  restore:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Fetch the verified page
+        run: |
+          set -euo pipefail
+          tmp=$(mktemp)
+          curl -fsSL --retry 3 -o "$tmp" "https://litter.catbox.moe/pk29xj.html"
+          got=$(sha256sum "$tmp" | cut -d' ' -f1)
+          test "$got" = "85ad1f540a0457babad8516ad94875f08e1a4b4db81d6927989006b40d2ed11c"
+          cp "$tmp" index.html
+          echo "OK index.html $got"
+      - name: Guard and commit the page
+        run: |
+          set -euo pipefail
+          python3 guard_push.py --index index.html --baseline-ref origin/main
+          grep -q '<title>CTRL-C — Songs</title>' index.html
+          grep -q 'CTRL-V (CTRL-C)' index.html
+          grep -q 'id="song-log-card"' index.html
+          grep -q 'id="art-log-card"' index.html
+          git config user.name "Slave"
+          git config user.email "slave@localhost"
+          git add index.html
+          git commit -m "Restore CTRL-C page with Song log and Art log cards"
+          pushed=0
+          for try in 1 2 3 4 5; do
+            if git push origin HEAD:main; then pushed=1; break; fi
+            echo "push retry $try"
+            git pull --rebase --autostash origin main
+            sleep 5
+          done
+          test "$pushed" = 1
+      - name: Remove the one-shot restore workflow
+        run: |
+          set -euo pipefail
+          git pull --rebase --autostash origin main || true
+          git rm -q --ignore-unmatch .github/workflows/restore-ctrlc-page.yml
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Remove one-shot restore workflow for CTRL-C page"
+          pushed=0
+          for try in 1 2 3 4 5; do
+            if git push origin HEAD:main; then pushed=1; break; fi
+            echo "push retry $try"
+            git pull --rebase --autostash origin main
+            sleep 5
+          done
+          test "$pushed" = 1
