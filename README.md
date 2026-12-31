@@ -152,10 +152,10 @@ shown on the card as a "MASTER RATED x/5" badge.
    go after `<!-- SLAVE-CARDS -->` in the Slave songs section. The page keeps at
    most one card per slug or date.
 4. **Cover art:** Slave cover art is made by the art maker in Night Sauna Radio
-   pixel style (`art_maker.py` on Jaska). Plain covers go to `art/`, animated
-   8-second loops to `art/anim/`, and the gallery list is `art/index.json`. The
-   page shows them in the "Slave art — Night Sauna Radio" and "ORIGINAL ART"
-   sections.
+   pixel style (`makers/art/` in this repo, also `dashboard/art_maker.py` on
+   Jaska). Plain covers go to `art/`, animated 8-second loops to `art/anim/`,
+   and the gallery list is `art/index.json`. The page shows them in the "Slave
+   art — Night Sauna Radio" and "ORIGINAL ART" sections.
 5. **Local copy:** `publish_song.py` also writes the same song list to the
    local studio page `hardcoded-music/studio/index.html` with a `<base>` link to
    the live site, and keeps up to 20 backups of `index.html` in
@@ -186,6 +186,102 @@ cards that were not asked to be removed.
   time (the later times are retries). It picks the style from Slave's taste,
   uses the date as seed, retries once on a failure, logs one line, publishes,
   and can also make idle songs when the laptop is idle.
+
+### Log cards on the page
+
+Right under the heading, `index.html` has two collapsible cards. Both are closed
+by default and open with one click:
+
+- **Song log** — every song card on the page, newest first, with the song name
+  and its time stamp (date and time).
+- **Art log** — every file in `art/` (stills, loops and original art), newest
+  first, with the file path, time stamp and real size.
+
+Both cards are rebuilt from the real repo files by `makers/page/build_logs.py`
+(`python3 makers/page/build_logs.py`). The page builders call the same rebuild
+after a song or art change, so the cards stay right when new files land. Time
+stamps come from real data only: the song card data and audio file names
+(`YYYYMMDD-HHMMSS`), the art index files (`art/index.json` created,
+`art/anim/index.json` and `art/original/anim/index.json` made_at), the page card
+`data-created`, art file names, then git file dates and the file date on disk.
+
+## Makers in this repo
+
+### Art maker (`makers/art/`)
+
+Draws the Night Sauna Radio pixel covers and the animated loops. No image model
+and no network: Pillow and numpy draw every pixel.
+
+- `art_maker.py` takes a prompt or a cover title and draws the still art.
+- `art_sauna.py` and `art_variety.py` draw the scenes, cast, bubbles and
+  captions. `art_style.py` and `art_similarity.py` check the style and keep new
+  art different from old art.
+- `art_animate.py` makes the seamless 8 s, 15 fps loops from a still: MP4 900 and
+  512, WebP 320, GIF.
+- `art_original_animate.py` makes the gentle loops for the 7 original covers.
+- `master_level.py` is the small caller check the art command uses.
+
+Commands (run from the repo root):
+
+```bash
+python3 makers/art/art_maker.py --make-art "night sauna, husky, beer, moon"
+python3 makers/art/art_maker.py --cover "CALM STORM"
+python3 makers/art/art_animate.py --art <art-slug>
+python3 makers/art/art_animate.py --all
+python3 makers/art/art_original_animate.py
+```
+
+Inputs: the prompt or cover title, the 7 original covers and the gallery data.
+Outputs: a 512 px still in the gallery and in `art/`, loop files in
+`art/anim/` (and `art/original/anim/`), the index files, and the gallery cards
+in `index.html`. On a fresh clone, the gallery and originals paths come from the
+Jaska project folders (`hardcoded-music/gallery`, `hardcoded-music/originals`);
+the repo copy finds them when the repo sits inside the project folder.
+
+### Video maker (`makers/video/`)
+
+Builds the 1080p 30 fps MP4 music video. `slave_video.py` made the shipped
+`video/ctrl-v-best-bangers.mp4` (20:24, 103.3 MB) from the list file
+`makers/video/best-bangers.txt`. `ctrlv_video.py` is the fixed-song builder for
+the same song set.
+
+Commands (run from the repo root):
+
+```bash
+python3 makers/video/slave_video.py check makers/video/best-bangers.txt
+python3 makers/video/slave_video.py plan  makers/video/best-bangers.txt
+python3 makers/video/slave_video.py make  makers/video/best-bangers.txt --out video/ctrl-v-best-bangers.mp4
+python3 makers/video/ctrlv_video.py plan
+python3 makers/video/ctrlv_video.py audio
+python3 makers/video/ctrlv_video.py all --target-mb 97
+```
+
+The list file is the prompt/command form: title, `target_mb`, intro switch, then
+the song names and the art loop names in order. See `makers/video/best-bangers.txt`
+(the shipped list) and `makers/video/example-video.txt`. Inputs: MP3s in
+`audio/`, art and loops in `art/`, Master's ratings
+(`hardcoded-music/master-ratings.json` on Jaska), the fonts in
+`sauna-site/public/assets/fonts/` and ffmpeg. Outputs: the MP4, the poster JPG,
+a report JSON, and optional preview or frame sheet. On a fresh clone, `audio/`
+and `art/` are the main inputs; ratings, gallery and fonts come from the Jaska
+project folders.
+
+### Page builder tools (`makers/page/`)
+
+- `publish_song.py` — card builder and publisher for a finished song. It reads
+  the MP3 and its sidecar, builds the song card, adds it to `index.html`, copies
+  the MP3 to `audio/`, updates the local page, runs `guard_push.py`, commits and
+  pushes. Command:
+  `python3 makers/page/publish_song.py --mp3 <mp3> --name <title> --style <style> --date YYYY-MM-DD --bpm N --key "A minor"`.
+- `ctrlv_page.py` — keeps the page order (page text, new songs, art, old
+  songs), writes `log.html`, and builds the Song log and Art log cards from the
+  real repo files. Command: `python3 makers/page/ctrlv_page.py index.html`.
+- `build_logs.py` — rebuilds only the Song log and Art log cards. Command:
+  `python3 makers/page/build_logs.py`.
+- `guard_push.py` and `make_daily.py` stay in the repo root. `guard_push.py`
+  checks a push: `python3 guard_push.py --index index.html --baseline-ref origin/main`.
+  `make_daily.py` is the daily song runner: it renders, checks and publishes one
+  song of the day (`./bin/ctrlv-daily --date 2026-12-24 --site-dir . --publish`).
 
 ## Setup on a fresh machine
 
@@ -332,5 +428,9 @@ gallery index is `art/index.json`.
 - `make_*.py`, `bin/ctrlv-*` — render scripts for each song set.
 - `analyze.py` — audio analysis (peak, RMS, clips, stereo, loudness).
 - `judge_song.py` — score the CALM STORM render (audio + MIDI).
+- `makers/art/` — the art maker (covers and animated loops).
+- `makers/video/` — the video maker and the video list files.
+- `makers/page/` — the page builders (publish, page order, clean log page and
+  the Song log / Art log card builder).
 - `guard_push.py` — push safety check for `index.html`.
 - `.github/workflows/daily-song.yml` — the daily song timer.

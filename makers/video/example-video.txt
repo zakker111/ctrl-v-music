@@ -1,0 +1,18 @@
+# CTRL-V style music video list. Songs by title or MP3 path; art by name or loop file.
+# Per song: TITLE | start=0:30 | end=1:00 | art=NIGHT SAUNA   (start and end are optional)
+title: CTRL-V BEST BANGERS
+target_mb: 99.5
+intro: on
+poster: slave-workspace/videos/ctrl-v-best-bangers-poster.jpg
+preview: off
+frame_sheet: on
+
+songs:
+MIXABDANT
+TURBO HEART
+COMET RUSH
+
+art:
+NIGHT SAUNA
+SLED FAST
+KEEP 5 BEST

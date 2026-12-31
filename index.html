@@ -6,7 +6,7 @@
   <link rel="icon" href="data:,">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#0b0d12">
-<title>CTRL-V — Songs</title>
+<title>CTRL-C — Songs</title>
 <style>
   :root {
     --bg: #0b0d12;
@@ -173,15 +173,592 @@ html.art-lightbox-open, body.art-lightbox-open { overflow: hidden; }
     body { padding-top: 68px; }
     .sauna-jump { top: 10px; right: 10px; padding: 8px 12px; font-size: 0.72rem; }
   }
+/* CTRL-C-LOG-CARDS-CSS */
+#log-cards { display: grid; gap: 10px; margin: 10px 4px 18px; }
+.log-card { background: linear-gradient(180deg, var(--card-2), var(--card)); border: 1px solid var(--line); border-radius: 14px; padding: 0 14px; }
+.log-card summary { cursor: pointer; padding: 12px 2px; font-weight: 800; letter-spacing: 0.04em; color: var(--text); list-style: none; display: flex; align-items: center; gap: 8px; }
+.log-card summary::-webkit-details-marker { display: none; }
+.log-card summary::before { content: "\25B8"; color: var(--accent); font-size: 0.9rem; }
+.log-card[open] summary::before { content: "\25BE"; }
+.log-count { color: var(--muted); font-weight: 600; font-size: 0.78rem; letter-spacing: 0.02em; }
+.log-note { margin: 0 0 8px; color: var(--muted); font-size: 0.8rem; line-height: 1.4; }
+.log-list { list-style: none; margin: 0; padding: 0 0 12px; border-top: 1px solid var(--line); max-height: 420px; overflow: auto; }
+.log-list li { display: flex; flex-wrap: wrap; gap: 4px 10px; align-items: baseline; padding: 6px 2px; border-bottom: 1px solid #1e2638; font-size: 0.84rem; line-height: 1.35; }
+.log-list time { flex: 0 0 150px; color: var(--muted); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.log-list .log-name { color: var(--text); overflow-wrap: anywhere; }
+.log-list .log-size { color: var(--muted); font-size: 0.78rem; white-space: nowrap; }
+@media (max-width: 520px) { .log-list time { flex: 0 0 100%; } }
+/* CTRL-C-LOG-CARDS-CSS-END */
 </style>
 </head>
 <body>
 <a class="sauna-jump" href="https://ctrl-v-night-sauna-radio-tu0f22.freebuff.site/" target="_blank" rel="noopener">NIGHT SAUNA RADIO →</a>
 <main>  <!-- CTRLV-ORDER:1 -->
   <header>
-    <h1>CTRL-V</h1>
+    <h1>CTRL-V (CTRL-C)</h1>
     <p>NEW: ALL IN — one big uplifting drum track (D major, 174 BPM, 2:34) that uses every CTRL-V beat family and every drum and synth voice in the studio: hardcore, rave, funk, hook, drum &amp; bass, tracker, dubstep half-time, soul, rough 8-bit, a 4-bar drum solo, then a long finale where all drum kits, all 22 basses, all leads, pads, choirs, stabs and arps play together (105 voices). Instrumental, no vocals. Earlier: VELOCITY — three fast, clean high-tempo instrumentals with a big low end, no bells, no cowbell, no odd noises: TURBO HEART (16-bit chip drive, D minor, 176 BPM, 1:22; driving 16th bass, four-on-the-floor drums, strong pulse lead, brass stabs, clean half-time B part, hard octave final), REDLINE (DOS FM action, C minor, 184 BPM, 1:18; OPL drums, punchy slap bass, FM saw lead, warm pad, brass stabs, clean half-time B part, hard octave final) and HYPER LANE (8-bit pulse + FM, F# minor, 192 BPM, 1:15; fast FM chip bass, tight chip drums, full pulse lead, brass stabs, clean half-time B part, hard octave final). Earlier: GAME TRIBUTE — three new instrumentals inspired by classic Nintendo-era game music and MS-DOS game music, with original melodies: STARFALL QUEST (16-bit adventure theme, F major, 136 BPM, 1:46; pulse lead, chip arps, FM bells, DOS FM brass, soft map part, big final), FLOPPY KNIGHT (DOS AdLib FM action, B minor, 150 BPM, 1:36; OPL drums, slap bass, FM saw lead, chip doubles, brass stabs, boom ending) and PIXEL TEMPLE (8-bit pulse + DOS FM, E major, 168 BPM, 1:26; fast pulse lead, chip arps, FM brass, epiano, coin blips, big octave final). Also: UPLIFT version 2 — three happy hardcore 16-bit bangers in major keys: COMET RUSH (G major, 186 BPM, 1:17; fast space-chase hardcore, scooped comet bass, hardcore offbeat stabs, dark growl riff, sirens, coin blips, sparkle bells, hard octave final), SUNSHINE SPRITE (A major, 184 BPM, 1:18; sunny hardcore bounce, bouncy 16th chip bass, hardcore offbeat stabs, dark growl riff, sirens, coin blips, sparkle bells, hard octave final) and PIXEL PARADE (B major, 178 BPM, 1:21; happy march hardcore stomp, FM parade bass, hardcore stabs, growl riff, sirens, handclaps, hard octave final). Also: SCRATCH DISK — fast lo-fi DOS 8-bit scratch (188 BPM, G minor, 1:50) with a very scratchy crushed bass that climbs to a very high ending. Also: three 16-bit bangers — PRESS PLAY (arcade rush, four-on-the-floor chip kick, coin blips), STAY UP version 2 (hardcore all-night bounce, 184 BPM, 1:18; harder broken beat, rolling 16th bass, hardcore power stabs, dark growl riff, sirens, hard octave final) and STAY DRUNK (limping wobble groove, slurred bass and lead). Heavy bass, odd beats. Also: WTF_MACHINE — rough 8-bit NES-style banger with a heartbeat beat, a screaming screech bass, big ups and downs and an uplifting hook. The hero set — JUNGLE FURY (drum &amp; bass), IRON ENGINE (industrial metal-techno), TITAN'S GATE (epic trailer) and BASS REACTOR (dubstep). Lead song MIXABDANT is here. Six more songs in six styles and tempos: RAVE WING, SKY MODULE, PULSE RUNNER, FUNK BYTE, MIDNIGHT MODEM, NEON STATIC. Also: slow soul AFTERGLOW and Phobia II game-synth versions of SEPPO THE GREAT and HISTORY OF THE BEAT. And a new song every day (song of the day). Tap play and turn it up.</p>
   </header>
+<!-- CTRL-C-LOGS:START -->
+  <section id="log-cards" aria-label="Song and art logs">
+    <details class="log-card" id="song-log-card">
+      <summary>Song log <span class="log-count">158 songs</span></summary>
+      <p class="log-note">Every song on this page, newest first. Time stamp source: the real song card data and audio file names (YYYYMMDD-HHMMSS), then the audio file date on disk when the name has no time.</p>
+      <ol class="log-list">
+        <li><time>2026-12-31 16:36:39</time><span>SKY MODULE</span></li>
+        <li><time>2026-12-31 14:15:04</time><span>SPACE SHOOTER DEMO SONGS_FOR_GAME_4</span></li>
+        <li><time>2026-12-31 14:15:03</time><span>SPACE SHOOTER DEMO SONGS_FOR_GAME_3</span></li>
+        <li><time>2026-12-31 14:15:02</time><span>SPACE SHOOTER DEMO SONGS_FOR_GAME_2</span></li>
+        <li><time>2026-12-31 14:15:01</time><span>SPACE SHOOTER DEMO SONGS_FOR_GAME_1</span></li>
+        <li><time>2026-12-31 01:43:30</time><span>CALM STORM</span></li>
+        <li><time>2026-12-31 00:52:39</time><span>SPACE SHOOTER 2</span></li>
+        <li><time>2026-12-31 00:39:07</time><span>JALKA KYLBY 2</span></li>
+        <li><time>2026-12-31 00:26:05</time><span>WALTZ CHIP 4</span></li>
+        <li><time>2026-12-31 00:08:11</time><span>WALTZ CHIP 3</span></li>
+        <li><time>2026-12-31 00:04:50</time><span>RPG TOWN 2</span></li>
+        <li><time>2026-12-31 00:03:50</time><span>RAVE WING</span></li>
+        <li><time>2026-12-30 06:15:58</time><span>ARCADE CHASE 3</span></li>
+        <li><time>2026-12-30 06:15:02</time><span>RACING FAST 2</span></li>
+        <li><time>2026-12-30 00:42:50</time><span>FUNK CHIP 3</span></li>
+        <li><time>2026-12-30 00:22:07</time><span>TRAP CHIP 3</span></li>
+        <li><time>2026-12-30 00:00:50</time><span>JAZZ CHIP 3</span></li>
+        <li><time>2026-12-29 22:22:33</time><span>SCRATCH THE NIGHT</span></li>
+        <li><time>2026-12-29 22:21:14</time><span>PIXEL HANDS UP</span></li>
+        <li><time>2026-12-29 22:19:51</time><span>HOOVER SKYLINE</span></li>
+        <li><time>2026-12-29 21:45:19</time><span>NEON STATIC</span></li>
+        <li><time>2026-12-29 21:44:14</time><span>BOILER ROOM BOP</span></li>
+        <li><time>2026-12-29 12:24:37</time><span>HIGH-VOLTAGE SKA-PUNK CHAOS 4</span></li>
+        <li><time>2026-12-29 10:17:41</time><span>DRUM AND BASS CHIP 2</span></li>
+        <li><time>2026-12-29 10:15:40</time><span>RAVE WING 2</span></li>
+        <li><time>2026-12-29 09:26:50</time><span>RAVE WING</span></li>
+        <li><time>2026-12-29 08:56:07</time><span>TECHNO CHIP LOOP</span></li>
+        <li><time>2026-12-29 08:15:00</time><span>ARCADE CHASE</span></li>
+        <li><time>2026-12-29 08:13:53</time><span>PIXEL PARADISE</span></li>
+        <li><time>2026-12-29 07:28:44</time><span>EASTERN SCALE CHIP LONGER</span></li>
+        <li><time>2026-12-29 07:27:01</time><span>EURODANCE CHIP + EASTERN SCALE CHIP</span></li>
+        <li><time>2026-12-29 07:25:44</time><span>EASTERN SCALE CHIP TECHNO CHIP REMIX</span></li>
+        <li><time>2026-12-29 07:25:01</time><span>EURODANCE CHIP 150BPM</span></li>
+        <li><time>2026-12-29 06:38:14</time><span>RPG BATTLE</span></li>
+        <li><time>2026-12-29 06:36:52</time><span>DUB CHIP</span></li>
+        <li><time>2026-12-29 02:36:24</time><span>EASTERN SCALE CHIP</span></li>
+        <li><time>2026-12-29 02:35:23</time><span>EURODANCE CHIP</span></li>
+        <li><time>2026-12-29 01:51:57</time><span>PLATFORMER HAPPY</span></li>
+        <li><time>2026-12-29 01:36:28</time><span>REGGAE CHIP</span></li>
+        <li><time>2026-12-29 00:58:58</time><span>MARCH CHIP</span></li>
+        <li><time>2026-12-29 00:49:29</time><span>RACING FAST</span></li>
+        <li><time>2026-12-29 00:35:21</time><span>BALLAD CHIP</span></li>
+        <li><time>2026-12-29 00:31:12</time><span>BLUES CHIP</span></li>
+        <li><time>2026-12-29 00:24:44</time><span>BOSS FIGHT</span></li>
+        <li><time>2026-12-29 00:06:18</time><span>HIGH-VOLTAGE SKA-PUNK CHAOS</span></li>
+        <li><time>2026-12-29 00:04:11</time><span>METAL CHIP</span></li>
+        <li><time>2026-12-28 23:47:20</time><span>DRUM AND BASS CHIP</span></li>
+        <li><time>2026-12-28 22:48:42</time><span>PSYCHOBILLY REACTOR</span></li>
+        <li><time>2026-12-28 22:47:59</time><span>SURF BOMBER</span></li>
+        <li><time>2026-12-28 22:47:16</time><span>TURBO SKANK</span></li>
+        <li><time>2026-12-28 22:10:15</time><span>MIDNIGHT MODEM</span></li>
+        <li><time>2026-12-28 06:06:23</time><span>STEEL SERPENT</span></li>
+        <li><time>2026-12-28 06:05:25</time><span>BUBBLEGUM BOLT</span></li>
+        <li><time>2026-12-28 06:04:14</time><span>DAWN RAIDER</span></li>
+        <li><time>2026-12-28 02:43:31</time><span>SEA SHANTY CHIP</span></li>
+        <li><time>2026-12-28 00:53:08</time><span>WALTZ CHIP</span></li>
+        <li><time>2026-12-28 00:32:09</time><span>TECHNO CHIP</span></li>
+        <li><time>2026-12-28 00:09:58</time><span>LATIN CHIP</span></li>
+        <li><time>2026-12-27 15:35:36</time><span>WTF_MACHINE</span></li>
+        <li><time>2026-12-27 08:35:26</time><span>PENTIUM PUNK</span></li>
+        <li><time>2026-12-27 05:06:38</time><span>SPACE SHOOTER</span></li>
+        <li><time>2026-12-27 03:24:14</time><span>PIXEL PARADISE</span></li>
+        <li><time>2026-12-27 02:46:14</time><span>JALKA KYLBY</span></li>
+        <li><time>2026-12-27 01:57:29</time><span>SEA SHANTY CHIP</span></li>
+        <li><time>2026-12-27 01:57:12</time><span>BREAKBEAT CHIP</span></li>
+        <li><time>2026-12-27 01:56:46</time><span>WESTERN CHIP</span></li>
+        <li><time>2026-12-27 01:56:27</time><span>DRILL CHIP</span></li>
+        <li><time>2026-12-27 01:56:07</time><span>DUNGEON DARK</span></li>
+        <li><time>2026-12-27 01:55:53</time><span>HORROR CHIP</span></li>
+        <li><time>2026-12-27 01:54:43</time><span>DUB CHIP</span></li>
+        <li><time>2026-12-27 01:54:20</time><span>RPG TOWN</span></li>
+        <li><time>2026-12-27 00:12:47</time><span>SCRATCH DISK</span></li>
+        <li><time>2026-12-26 23:05:29</time><span>ALL IN</span></li>
+        <li><time>2026-12-26 18:56:40</time><span>REGGAE CHIP 2</span></li>
+        <li><time>2026-12-26 18:56:40</time><span>REGGAE CHIP</span></li>
+        <li><time>2026-12-26 18:55:30</time><span>LATIN CHIP 2</span></li>
+        <li><time>2026-12-26 18:55:30</time><span>LATIN CHIP</span></li>
+        <li><time>2026-12-26 18:54:22</time><span>SEA SHANTY CHIP 2</span></li>
+        <li><time>2026-12-26 18:54:22</time><span>SEA SHANTY CHIP</span></li>
+        <li><time>2026-12-26 18:53:44</time><span>METAL CHIP 2</span></li>
+        <li><time>2026-12-26 18:53:44</time><span>METAL CHIP</span></li>
+        <li><time>2026-12-26 18:52:33</time><span>FUNK CHIP 2</span></li>
+        <li><time>2026-12-26 18:52:33</time><span>FUNK CHIP</span></li>
+        <li><time>2026-12-26 15:20:59</time><span>DAILY PULSE</span></li>
+        <li><time>2026-12-26 06:15:02</time><span>WESTERN CHIP 2</span></li>
+        <li><time>2026-12-26 06:15:02</time><span>WESTERN CHIP</span></li>
+        <li><time>2026-12-26 00:44:11</time><span>PUZZLE CALM 2</span></li>
+        <li><time>2026-12-26 00:44:11</time><span>PUZZLE CALM</span></li>
+        <li><time>2026-12-26 00:23:34</time><span>EURODANCE CHIP 2</span></li>
+        <li><time>2026-12-26 00:23:34</time><span>EURODANCE CHIP</span></li>
+        <li><time>2026-12-26 00:03:29</time><span>DAILY SKY</span></li>
+        <li><time>2026-12-26 00:02:35</time><span>BALLAD CHIP 2</span></li>
+        <li><time>2026-12-26 00:02:35</time><span>BALLAD CHIP</span></li>
+        <li><time>2026-12-25 06:15:03</time><span>TECHNO CHIP 2</span></li>
+        <li><time>2026-12-25 06:15:03</time><span>TECHNO CHIP</span></li>
+        <li><time>2026-12-25 00:43:01</time><span>RPG BATTLE 2</span></li>
+        <li><time>2026-12-25 00:43:01</time><span>RPG BATTLE</span></li>
+        <li><time>2026-12-25 00:38:11</time><span>TRAP CHIP 2</span></li>
+        <li><time>2026-12-25 00:38:11</time><span>TRAP CHIP</span></li>
+        <li><time>2026-12-25 00:37:50</time><span>WALTZ CHIP 2</span></li>
+        <li><time>2026-12-25 00:37:50</time><span>WALTZ CHIP</span></li>
+        <li><time>2026-12-25 00:33:51</time><span>HOUSE CHIP 2</span></li>
+        <li><time>2026-12-25 00:33:51</time><span>HOUSE CHIP</span></li>
+        <li><time>2026-12-25 00:33:19</time><span>EASTERN SCALE CHIP 2</span></li>
+        <li><time>2026-12-25 00:33:19</time><span>EASTERN SCALE CHIP</span></li>
+        <li><time>2026-12-25 00:32:51</time><span>PULSE RUNNER 2</span></li>
+        <li><time>2026-12-25 00:32:51</time><span>PULSE RUNNER</span></li>
+        <li><time>2026-12-25 00:30:51</time><span>JAZZ CHIP 2</span></li>
+        <li><time>2026-12-25 00:30:51</time><span>JAZZ CHIP</span></li>
+        <li><time>2026-12-25 00:30:28</time><span>ARCADE CHASE 2</span></li>
+        <li><time>2026-12-25 00:30:28</time><span>ARCADE CHASE</span></li>
+        <li><time>2026-12-25 00:13:35</time><span>BOSS FIGHT 2</span></li>
+        <li><time>2026-12-25 00:13:35</time><span>BOSS FIGHT</span></li>
+        <li><time>2026-12-24 23:53:12</time><span>ARCADE RUSH</span></li>
+        <li><time>2026-12-24 20:56:25</time><span>VOICE CORE 2</span></li>
+        <li><time>2026-12-24 20:56:25</time><span>VOICE CORE</span></li>
+        <li><time>2026-12-24 20:55:25</time><span>ARCADE RUSH 2</span></li>
+        <li><time>2026-12-24 20:55:25</time><span>ARCADE RUSH</span></li>
+        <li><time>2026-12-24 16:13:20</time><span>RAVE WING 3</span></li>
+        <li><time>2026-12-24 14:14:54</time><span>FUNK BYTE 2</span></li>
+        <li><time>2026-12-24 13:35:45</time><span>MIDNIGHT MODEM 2</span></li>
+        <li><time>2026-12-24 13:31:07</time><span>TURBO HEART</span></li>
+        <li><time>2026-12-24 13:31:07</time><span>STARFALL QUEST</span></li>
+        <li><time>2026-12-24 13:31:07</time><span>SUNSHINE SPRITE</span></li>
+        <li><time>2026-12-24 13:31:07</time><span>STAY UP</span></li>
+        <li><time>2026-12-24 13:31:07</time><span>STAY DRUNK</span></li>
+        <li><time>2026-12-24 13:31:07</time><span>WTF_MACHINE</span></li>
+        <li><time>2026-12-24 13:31:07</time><span>TITAN&#x27;S GATE</span></li>
+        <li><time>2026-12-24 13:31:07</time><span>SKY MODULE</span></li>
+        <li><time>2026-12-24 13:31:07</time><span>SEPPO THE GREAT</span></li>
+        <li><time>2026-12-24 13:31:07</time><span>SEPPO THE GREAT — PHOBIA II VERSION</span></li>
+        <li><time>2026-12-24 13:31:07</time><span>VIIMEINEN SIENI</span></li>
+        <li><time>2026-12-24 13:31:07</time><span>100ЛИЦЯ (STO LITSA)</span></li>
+        <li><time>2026-12-24 13:31:06</time><span>REDLINE</span></li>
+        <li><time>2026-12-24 13:31:06</time><span>HYPER LANE</span></li>
+        <li><time>2026-12-24 13:31:06</time><span>FLOPPY KNIGHT</span></li>
+        <li><time>2026-12-24 13:31:06</time><span>PIXEL TEMPLE</span></li>
+        <li><time>2026-12-24 13:31:06</time><span>COMET RUSH</span></li>
+        <li><time>2026-12-24 13:31:06</time><span>PIXEL PARADE</span></li>
+        <li><time>2026-12-24 13:31:06</time><span>PRESS PLAY</span></li>
+        <li><time>2026-12-24 13:31:06</time><span>JUNGLE FURY</span></li>
+        <li><time>2026-12-24 13:31:06</time><span>IRON ENGINE</span></li>
+        <li><time>2026-12-24 13:31:06</time><span>BASS REACTOR</span></li>
+        <li><time>2026-12-24 13:31:06</time><span>NEON STATIC</span></li>
+        <li><time>2026-12-24 13:31:06</time><span>MIXABDANT</span></li>
+        <li><time>2026-12-24 13:31:06</time><span>AFTERGLOW</span></li>
+        <li><time>2026-12-24 13:31:06</time><span>RAVE WING</span></li>
+        <li><time>2026-12-24 13:31:06</time><span>PULSE RUNNER</span></li>
+        <li><time>2026-12-24 13:31:06</time><span>FUNK BYTE</span></li>
+        <li><time>2026-12-24 13:31:06</time><span>MIDNIGHT MODEM</span></li>
+        <li><time>2026-12-24 13:31:06</time><span>NEON STATIC</span></li>
+        <li><time>2026-12-24 13:31:06</time><span>HISTORY OF THE BEAT</span></li>
+        <li><time>2026-12-24 13:31:06</time><span>HISTORY OF THE BEAT — PHOBIA II VERSION</span></li>
+        <li><time>2026-12-24 13:31:06</time><span>FEDORA SIENI MIX</span></li>
+        <li><time>2026-12-24 13:31:06</time><span>PASTE THE FUTURE</span></li>
+        <li><time>2026-12-24 13:31:06</time><span>PIXEL HEART</span></li>
+        <li><time>2026-12-24 13:31:06</time><span>FEDORA REIVI</span></li>
+        <li><time>2026-12-24 13:13:26</time><span>NEON STATIC 2</span></li>
+      </ol>
+    </details>
+    <details class="log-card" id="art-log-card">
+      <summary>Art log <span class="log-count">387 files</span></summary>
+      <p class="log-note">Every file in the art/ folder, newest first, with its real size. Time stamp source: the real art index files (created and made_at), the page card data, art file names (YYYYMMDD-HHMMSS), then the git file date and the file date on disk.</p>
+      <ol class="log-list">
+        <li><span class="log-name">art/space-shooter-demo-4.png</span><time>2026-12-31 14:15:04</time><span class="log-size">7.4 kB (7,402 bytes)</span></li>
+        <li><span class="log-name">art/space-shooter-demo-3.png</span><time>2026-12-31 14:15:03</time><span class="log-size">8.3 kB (8,326 bytes)</span></li>
+        <li><span class="log-name">art/space-shooter-demo-2.png</span><time>2026-12-31 14:15:02</time><span class="log-size">8.8 kB (8,847 bytes)</span></li>
+        <li><span class="log-name">art/space-shooter-demo-1.png</span><time>2026-12-31 14:15:01</time><span class="log-size">8.2 kB (8,165 bytes)</span></li>
+        <li><span class="log-name">art/calm-storm.png</span><time>2026-12-31 01:43:30</time><span class="log-size">8.1 kB (8,094 bytes)</span></li>
+        <li><span class="log-name">art/anim/sun-sets-sky-20261231-002354-6435-320.webp</span><time>2026-12-31 00:24:36</time><span class="log-size">668.6 kB (668,636 bytes)</span></li>
+        <li><span class="log-name">art/anim/sun-sets-sky-20261231-002354-6435-512.mp4</span><time>2026-12-31 00:24:36</time><span class="log-size">250.9 kB (250,899 bytes)</span></li>
+        <li><span class="log-name">art/anim/sun-sets-sky-20261231-002354-6435-900.mp4</span><time>2026-12-31 00:24:36</time><span class="log-size">476.9 kB (476,932 bytes)</span></li>
+        <li><span class="log-name">art/anim/sun-sets-sky-20261231-002354-6435.gif</span><time>2026-12-31 00:24:36</time><span class="log-size">517.7 kB (517,685 bytes)</span></li>
+        <li><span class="log-name">art/sun-sets-sky-20261231-002354-6435.png</span><time>2026-12-31 00:23:54</time><span class="log-size">19.2 kB (19,248 bytes)</span></li>
+        <li><span class="log-name">art/anim/arcade-chase-3-320.webp</span><time>2026-12-31 00:03:45</time><span class="log-size">615.1 kB (615,094 bytes)</span></li>
+        <li><span class="log-name">art/anim/arcade-chase-3-512.mp4</span><time>2026-12-31 00:03:45</time><span class="log-size">251.1 kB (251,065 bytes)</span></li>
+        <li><span class="log-name">art/anim/arcade-chase-3-900.mp4</span><time>2026-12-31 00:03:45</time><span class="log-size">452.1 kB (452,112 bytes)</span></li>
+        <li><span class="log-name">art/anim/arcade-chase-3.gif</span><time>2026-12-31 00:03:45</time><span class="log-size">555.0 kB (555,041 bytes)</span></li>
+        <li><span class="log-name">art/arcade-chase-3.png</span><time>2026-12-31 00:03:37</time><span class="log-size">20.9 kB (20,857 bytes)</span></li>
+        <li><span class="log-name">art/eurodance-chip.png</span><time>2026-12-30 23:55:43</time><span class="log-size">8.4 kB (8,378 bytes)</span></li>
+        <li><span class="log-name">art/anim/kept-5-best-20261230-002448-1618-320.webp</span><time>2026-12-30 00:24:51</time><span class="log-size">739.9 kB (739,880 bytes)</span></li>
+        <li><span class="log-name">art/anim/kept-5-best-20261230-002448-1618-512.mp4</span><time>2026-12-30 00:24:51</time><span class="log-size">279.0 kB (279,012 bytes)</span></li>
+        <li><span class="log-name">art/anim/kept-5-best-20261230-002448-1618-900.mp4</span><time>2026-12-30 00:24:51</time><span class="log-size">479.7 kB (479,704 bytes)</span></li>
+        <li><span class="log-name">art/anim/kept-5-best-20261230-002448-1618.gif</span><time>2026-12-30 00:24:51</time><span class="log-size">642.7 kB (642,710 bytes)</span></li>
+        <li><span class="log-name">art/kept-5-best-20261230-002448-1618.png</span><time>2026-12-30 00:24:48</time><span class="log-size">29.6 kB (29,602 bytes)</span></li>
+        <li><span class="log-name">art/anim/jazz-chip-3-320.webp</span><time>2026-12-30 00:04:43</time><span class="log-size">445.3 kB (445,270 bytes)</span></li>
+        <li><span class="log-name">art/anim/jazz-chip-3-512.mp4</span><time>2026-12-30 00:04:43</time><span class="log-size">196.4 kB (196,435 bytes)</span></li>
+        <li><span class="log-name">art/anim/jazz-chip-3-900.mp4</span><time>2026-12-30 00:04:43</time><span class="log-size">318.8 kB (318,763 bytes)</span></li>
+        <li><span class="log-name">art/anim/jazz-chip-3.gif</span><time>2026-12-30 00:04:43</time><span class="log-size">405.5 kB (405,544 bytes)</span></li>
+        <li><span class="log-name">art/jazz-chip-3.png</span><time>2026-12-30 00:04:36</time><span class="log-size">11.9 kB (11,859 bytes)</span></li>
+        <li><span class="log-name">art/anim/scratch-the-night-320.webp</span><time>2026-12-29 22:24:57</time><span class="log-size">669.3 kB (669,332 bytes)</span></li>
+        <li><span class="log-name">art/anim/scratch-the-night-512.mp4</span><time>2026-12-29 22:24:57</time><span class="log-size">274.5 kB (274,521 bytes)</span></li>
+        <li><span class="log-name">art/anim/scratch-the-night-900.mp4</span><time>2026-12-29 22:24:57</time><span class="log-size">466.5 kB (466,523 bytes)</span></li>
+        <li><span class="log-name">art/anim/scratch-the-night.gif</span><time>2026-12-29 22:24:57</time><span class="log-size">551.3 kB (551,329 bytes)</span></li>
+        <li><span class="log-name">art/scratch-the-night.png</span><time>2026-12-29 22:23:48</time><span class="log-size">21.8 kB (21,782 bytes)</span></li>
+        <li><span class="log-name">art/anim/pixel-hands-up-320.webp</span><time>2026-12-29 22:22:28</time><span class="log-size">832.5 kB (832,510 bytes)</span></li>
+        <li><span class="log-name">art/anim/pixel-hands-up-512.mp4</span><time>2026-12-29 22:22:28</time><span class="log-size">327.2 kB (327,182 bytes)</span></li>
+        <li><span class="log-name">art/anim/pixel-hands-up-900.mp4</span><time>2026-12-29 22:22:28</time><span class="log-size">540.2 kB (540,194 bytes)</span></li>
+        <li><span class="log-name">art/anim/pixel-hands-up.gif</span><time>2026-12-29 22:22:28</time><span class="log-size">639.1 kB (639,058 bytes)</span></li>
+        <li><span class="log-name">art/pixel-hands-up.png</span><time>2026-12-29 22:22:24</time><span class="log-size">26.5 kB (26,548 bytes)</span></li>
+        <li><span class="log-name">art/anim/hoover-skyline-320.webp</span><time>2026-12-29 22:21:09</time><span class="log-size">761.9 kB (761,930 bytes)</span></li>
+        <li><span class="log-name">art/anim/hoover-skyline-512.mp4</span><time>2026-12-29 22:21:09</time><span class="log-size">310.7 kB (310,698 bytes)</span></li>
+        <li><span class="log-name">art/anim/hoover-skyline-900.mp4</span><time>2026-12-29 22:21:09</time><span class="log-size">515.9 kB (515,922 bytes)</span></li>
+        <li><span class="log-name">art/anim/hoover-skyline.gif</span><time>2026-12-29 22:21:09</time><span class="log-size">640.1 kB (640,069 bytes)</span></li>
+        <li><span class="log-name">art/hoover-skyline.png</span><time>2026-12-29 22:21:07</time><span class="log-size">24.9 kB (24,896 bytes)</span></li>
+        <li><span class="log-name">art/anim/boiler-room-bop-320.webp</span><time>2026-12-29 21:45:41</time><span class="log-size">568.8 kB (568,814 bytes)</span></li>
+        <li><span class="log-name">art/anim/boiler-room-bop-512.mp4</span><time>2026-12-29 21:45:41</time><span class="log-size">231.5 kB (231,538 bytes)</span></li>
+        <li><span class="log-name">art/anim/boiler-room-bop-900.mp4</span><time>2026-12-29 21:45:41</time><span class="log-size">400.1 kB (400,136 bytes)</span></li>
+        <li><span class="log-name">art/anim/boiler-room-bop.gif</span><time>2026-12-29 21:45:41</time><span class="log-size">574.9 kB (574,860 bytes)</span></li>
+        <li><span class="log-name">art/boiler-room-bop.png</span><time>2026-12-29 21:45:33</time><span class="log-size">14.4 kB (14,407 bytes)</span></li>
+        <li><span class="log-name">art/anim/night-desert-camp-20261229-023742-4625-320.webp</span><time>2026-12-29 02:38:06</time><span class="log-size">645.7 kB (645,734 bytes)</span></li>
+        <li><span class="log-name">art/anim/night-desert-camp-20261229-023742-4625-512.mp4</span><time>2026-12-29 02:38:06</time><span class="log-size">278.2 kB (278,159 bytes)</span></li>
+        <li><span class="log-name">art/anim/night-desert-camp-20261229-023742-4625-900.mp4</span><time>2026-12-29 02:38:06</time><span class="log-size">463.2 kB (463,189 bytes)</span></li>
+        <li><span class="log-name">art/anim/night-desert-camp-20261229-023742-4625.gif</span><time>2026-12-29 02:38:06</time><span class="log-size">541.9 kB (541,917 bytes)</span></li>
+        <li><span class="log-name">art/night-desert-camp-20261229-023742-4625.png</span><time>2026-12-29 02:37:42</time><span class="log-size">21.9 kB (21,907 bytes)</span></li>
+        <li><span class="log-name">art/anim/night-dance-floor-20261229-023734-0730-320.webp</span><time>2026-12-29 02:37:36</time><span class="log-size">829.4 kB (829,422 bytes)</span></li>
+        <li><span class="log-name">art/anim/night-dance-floor-20261229-023734-0730-512.mp4</span><time>2026-12-29 02:37:36</time><span class="log-size">333.4 kB (333,376 bytes)</span></li>
+        <li><span class="log-name">art/anim/night-dance-floor-20261229-023734-0730-900.mp4</span><time>2026-12-29 02:37:36</time><span class="log-size">527.4 kB (527,360 bytes)</span></li>
+        <li><span class="log-name">art/anim/night-dance-floor-20261229-023734-0730.gif</span><time>2026-12-29 02:37:36</time><span class="log-size">594.3 kB (594,311 bytes)</span></li>
+        <li><span class="log-name">art/night-dance-floor-20261229-023734-0730.png</span><time>2026-12-29 02:37:34</time><span class="log-size">24.6 kB (24,608 bytes)</span></li>
+        <li><span class="log-name">art/anim/night-sauna-stove-20261229-021934-6538-320.webp</span><time>2026-12-29 02:24:29</time><span class="log-size">430.9 kB (430,906 bytes)</span></li>
+        <li><span class="log-name">art/anim/night-sauna-stove-20261229-021934-6538-512.mp4</span><time>2026-12-29 02:24:29</time><span class="log-size">178.3 kB (178,330 bytes)</span></li>
+        <li><span class="log-name">art/anim/night-sauna-stove-20261229-021934-6538-900.mp4</span><time>2026-12-29 02:24:29</time><span class="log-size">308.0 kB (307,951 bytes)</span></li>
+        <li><span class="log-name">art/anim/night-sauna-stove-20261229-021934-6538.gif</span><time>2026-12-29 02:24:29</time><span class="log-size">534.5 kB (534,499 bytes)</span></li>
+        <li><span class="log-name">art/anim/night-frozen-waterfall-20261229-021927-7103-320.webp</span><time>2026-12-29 02:24:04</time><span class="log-size">471.1 kB (471,064 bytes)</span></li>
+        <li><span class="log-name">art/anim/night-frozen-waterfall-20261229-021927-7103-512.mp4</span><time>2026-12-29 02:24:04</time><span class="log-size">194.1 kB (194,078 bytes)</span></li>
+        <li><span class="log-name">art/anim/night-frozen-waterfall-20261229-021927-7103-900.mp4</span><time>2026-12-29 02:24:04</time><span class="log-size">361.6 kB (361,569 bytes)</span></li>
+        <li><span class="log-name">art/anim/night-frozen-waterfall-20261229-021927-7103.gif</span><time>2026-12-29 02:24:04</time><span class="log-size">508.2 kB (508,219 bytes)</span></li>
+        <li><span class="log-name">art/anim/night-campfire-pines-20261229-021854-9445-320.webp</span><time>2026-12-29 02:22:07</time><span class="log-size">635.9 kB (635,910 bytes)</span></li>
+        <li><span class="log-name">art/anim/night-campfire-pines-20261229-021854-9445-512.mp4</span><time>2026-12-29 02:22:07</time><span class="log-size">258.2 kB (258,247 bytes)</span></li>
+        <li><span class="log-name">art/anim/night-campfire-pines-20261229-021854-9445-900.mp4</span><time>2026-12-29 02:22:07</time><span class="log-size">455.4 kB (455,364 bytes)</span></li>
+        <li><span class="log-name">art/anim/night-campfire-pines-20261229-021854-9445.gif</span><time>2026-12-29 02:22:07</time><span class="log-size">576.4 kB (576,422 bytes)</span></li>
+        <li><span class="log-name">art/anim/night-polar-sky-20261229-021844-0242-320.webp</span><time>2026-12-29 02:20:10</time><span class="log-size">702.0 kB (701,986 bytes)</span></li>
+        <li><span class="log-name">art/anim/night-polar-sky-20261229-021844-0242-512.mp4</span><time>2026-12-29 02:20:10</time><span class="log-size">274.7 kB (274,690 bytes)</span></li>
+        <li><span class="log-name">art/anim/night-polar-sky-20261229-021844-0242-900.mp4</span><time>2026-12-29 02:20:10</time><span class="log-size">483.5 kB (483,467 bytes)</span></li>
+        <li><span class="log-name">art/anim/night-polar-sky-20261229-021844-0242.gif</span><time>2026-12-29 02:20:10</time><span class="log-size">695.3 kB (695,312 bytes)</span></li>
+        <li><span class="log-name">art/night-sauna-stove-20261229-021934-6538.png</span><time>2026-12-29 02:19:34</time><span class="log-size">11.3 kB (11,323 bytes)</span></li>
+        <li><span class="log-name">art/night-frozen-waterfall-20261229-021927-7103.png</span><time>2026-12-29 02:19:27</time><span class="log-size">16.3 kB (16,336 bytes)</span></li>
+        <li><span class="log-name">art/anim/night-winter-market-20261229-021920-0345-320.webp</span><time>2026-12-29 02:19:21</time><span class="log-size">549.0 kB (548,964 bytes)</span></li>
+        <li><span class="log-name">art/anim/night-winter-market-20261229-021920-0345-512.mp4</span><time>2026-12-29 02:19:21</time><span class="log-size">237.2 kB (237,248 bytes)</span></li>
+        <li><span class="log-name">art/anim/night-winter-market-20261229-021920-0345-900.mp4</span><time>2026-12-29 02:19:21</time><span class="log-size">409.8 kB (409,779 bytes)</span></li>
+        <li><span class="log-name">art/anim/night-winter-market-20261229-021920-0345.gif</span><time>2026-12-29 02:19:21</time><span class="log-size">547.2 kB (547,248 bytes)</span></li>
+        <li><span class="log-name">art/night-winter-market-20261229-021920-0345.png</span><time>2026-12-29 02:19:20</time><span class="log-size">17.1 kB (17,150 bytes)</span></li>
+        <li><span class="log-name">art/night-campfire-pines-20261229-021854-9445.png</span><time>2026-12-29 02:18:54</time><span class="log-size">21.1 kB (21,060 bytes)</span></li>
+        <li><span class="log-name">art/night-polar-sky-20261229-021844-0242.png</span><time>2026-12-29 02:18:44</time><span class="log-size">29.7 kB (29,704 bytes)</span></li>
+        <li><span class="log-name">art/anim/night-sauna-log-20261229-021831-1387-320.webp</span><time>2026-12-29 02:18:34</time><span class="log-size">738.8 kB (738,844 bytes)</span></li>
+        <li><span class="log-name">art/anim/night-sauna-log-20261229-021831-1387-512.mp4</span><time>2026-12-29 02:18:34</time><span class="log-size">278.0 kB (278,044 bytes)</span></li>
+        <li><span class="log-name">art/anim/night-sauna-log-20261229-021831-1387-900.mp4</span><time>2026-12-29 02:18:34</time><span class="log-size">479.9 kB (479,941 bytes)</span></li>
+        <li><span class="log-name">art/anim/night-sauna-log-20261229-021831-1387.gif</span><time>2026-12-29 02:18:34</time><span class="log-size">693.0 kB (692,952 bytes)</span></li>
+        <li><span class="log-name">art/night-sauna-log-20261229-021831-1387.png</span><time>2026-12-29 02:18:31</time><span class="log-size">28.3 kB (28,339 bytes)</span></li>
+        <li><span class="log-name">art/anim/platformer-happy-320.webp</span><time>2026-12-29 01:55:04</time><span class="log-size">627.6 kB (627,578 bytes)</span></li>
+        <li><span class="log-name">art/anim/platformer-happy-512.mp4</span><time>2026-12-29 01:55:04</time><span class="log-size">249.6 kB (249,596 bytes)</span></li>
+        <li><span class="log-name">art/anim/platformer-happy-900.mp4</span><time>2026-12-29 01:55:04</time><span class="log-size">450.8 kB (450,781 bytes)</span></li>
+        <li><span class="log-name">art/anim/platformer-happy.gif</span><time>2026-12-29 01:55:04</time><span class="log-size">561.1 kB (561,136 bytes)</span></li>
+        <li><span class="log-name">art/platformer-happy.png</span><time>2026-12-29 01:54:38</time><span class="log-size">20.9 kB (20,868 bytes)</span></li>
+        <li><span class="log-name">art/anim/night-hot-tub-20261229-014527-1941-320.webp</span><time>2026-12-29 01:45:29</time><span class="log-size">680.8 kB (680,750 bytes)</span></li>
+        <li><span class="log-name">art/anim/night-hot-tub-20261229-014527-1941-512.mp4</span><time>2026-12-29 01:45:29</time><span class="log-size">271.3 kB (271,331 bytes)</span></li>
+        <li><span class="log-name">art/anim/night-hot-tub-20261229-014527-1941-900.mp4</span><time>2026-12-29 01:45:29</time><span class="log-size">465.0 kB (465,002 bytes)</span></li>
+        <li><span class="log-name">art/anim/night-hot-tub-20261229-014527-1941.gif</span><time>2026-12-29 01:45:29</time><span class="log-size">610.1 kB (610,128 bytes)</span></li>
+        <li><span class="log-name">art/night-hot-tub-20261229-014527-1941.png</span><time>2026-12-29 01:45:27</time><span class="log-size">22.3 kB (22,254 bytes)</span></li>
+        <li><span class="log-name">art/anim/night-snow-castle-20261229-010759-0507-320.webp</span><time>2026-12-29 01:08:01</time><span class="log-size">597.3 kB (597,264 bytes)</span></li>
+        <li><span class="log-name">art/anim/night-snow-castle-20261229-010759-0507-512.mp4</span><time>2026-12-29 01:08:01</time><span class="log-size">264.5 kB (264,517 bytes)</span></li>
+        <li><span class="log-name">art/anim/night-snow-castle-20261229-010759-0507-900.mp4</span><time>2026-12-29 01:08:01</time><span class="log-size">461.3 kB (461,324 bytes)</span></li>
+        <li><span class="log-name">art/anim/night-snow-castle-20261229-010759-0507.gif</span><time>2026-12-29 01:08:01</time><span class="log-size">619.8 kB (619,798 bytes)</span></li>
+        <li><span class="log-name">art/night-snow-castle-20261229-010759-0507.png</span><time>2026-12-29 01:07:59</time><span class="log-size">20.9 kB (20,850 bytes)</span></li>
+        <li><span class="log-name">art/anim/day-sauna-lake-20261229-010304-3868-320.webp</span><time>2026-12-29 01:03:07</time><span class="log-size">666.9 kB (666,868 bytes)</span></li>
+        <li><span class="log-name">art/anim/day-sauna-lake-20261229-010304-3868-512.mp4</span><time>2026-12-29 01:03:07</time><span class="log-size">266.6 kB (266,610 bytes)</span></li>
+        <li><span class="log-name">art/anim/day-sauna-lake-20261229-010304-3868-900.mp4</span><time>2026-12-29 01:03:07</time><span class="log-size">491.0 kB (491,037 bytes)</span></li>
+        <li><span class="log-name">art/anim/day-sauna-lake-20261229-010304-3868.gif</span><time>2026-12-29 01:03:07</time><span class="log-size">523.9 kB (523,875 bytes)</span></li>
+        <li><span class="log-name">art/day-sauna-lake-20261229-010304-3868.png</span><time>2026-12-29 01:03:04</time><span class="log-size">19.2 kB (19,166 bytes)</span></li>
+        <li><span class="log-name">art/anim/last-night-i-20261229-002309-5901-320.webp</span><time>2026-12-29 00:23:11</time><span class="log-size">800.7 kB (800,702 bytes)</span></li>
+        <li><span class="log-name">art/anim/last-night-i-20261229-002309-5901-512.mp4</span><time>2026-12-29 00:23:11</time><span class="log-size">337.3 kB (337,278 bytes)</span></li>
+        <li><span class="log-name">art/anim/last-night-i-20261229-002309-5901-900.mp4</span><time>2026-12-29 00:23:11</time><span class="log-size">546.5 kB (546,539 bytes)</span></li>
+        <li><span class="log-name">art/anim/last-night-i-20261229-002309-5901.gif</span><time>2026-12-29 00:23:11</time><span class="log-size">638.4 kB (638,439 bytes)</span></li>
+        <li><span class="log-name">art/last-night-i-20261229-002309-5901.png</span><time>2026-12-29 00:23:09</time><span class="log-size">26.1 kB (26,121 bytes)</span></li>
+        <li><span class="log-name">art/anim/drum-and-bass-chip-320.webp</span><time>2026-12-29 00:03:03</time><span class="log-size">600.5 kB (600,518 bytes)</span></li>
+        <li><span class="log-name">art/anim/drum-and-bass-chip-512.mp4</span><time>2026-12-29 00:03:03</time><span class="log-size">250.2 kB (250,190 bytes)</span></li>
+        <li><span class="log-name">art/anim/drum-and-bass-chip-900.mp4</span><time>2026-12-29 00:03:03</time><span class="log-size">445.3 kB (445,261 bytes)</span></li>
+        <li><span class="log-name">art/anim/drum-and-bass-chip.gif</span><time>2026-12-29 00:03:03</time><span class="log-size">636.2 kB (636,214 bytes)</span></li>
+        <li><span class="log-name">art/drum-and-bass-chip.png</span><time>2026-12-29 00:02:57</time><span class="log-size">21.3 kB (21,257 bytes)</span></li>
+        <li><span class="log-name">art/anim/high-voltage-ska-punk-320.webp</span><time>2026-12-29 00:02:20</time><span class="log-size">555.1 kB (555,070 bytes)</span></li>
+        <li><span class="log-name">art/anim/high-voltage-ska-punk-512.mp4</span><time>2026-12-29 00:02:20</time><span class="log-size">241.5 kB (241,511 bytes)</span></li>
+        <li><span class="log-name">art/anim/high-voltage-ska-punk-900.mp4</span><time>2026-12-29 00:02:20</time><span class="log-size">402.5 kB (402,515 bytes)</span></li>
+        <li><span class="log-name">art/anim/high-voltage-ska-punk.gif</span><time>2026-12-29 00:02:20</time><span class="log-size">598.9 kB (598,918 bytes)</span></li>
+        <li><span class="log-name">art/high-voltage-ska-punk.png</span><time>2026-12-29 00:02:12</time><span class="log-size">18.0 kB (18,042 bytes)</span></li>
+        <li><span class="log-name">art/anim/psychobilly-reactor-320.webp</span><time>2026-12-28 22:55:14</time><span class="log-size">669.2 kB (669,178 bytes)</span></li>
+        <li><span class="log-name">art/anim/psychobilly-reactor-512.mp4</span><time>2026-12-28 22:55:14</time><span class="log-size">288.7 kB (288,713 bytes)</span></li>
+        <li><span class="log-name">art/anim/psychobilly-reactor-900.mp4</span><time>2026-12-28 22:55:14</time><span class="log-size">485.9 kB (485,905 bytes)</span></li>
+        <li><span class="log-name">art/anim/psychobilly-reactor.gif</span><time>2026-12-28 22:55:14</time><span class="log-size">564.4 kB (564,390 bytes)</span></li>
+        <li><span class="log-name">art/anim/surf-bomber-320.webp</span><time>2026-12-28 22:55:06</time><span class="log-size">997.6 kB (997,588 bytes)</span></li>
+        <li><span class="log-name">art/anim/surf-bomber-512.mp4</span><time>2026-12-28 22:55:06</time><span class="log-size">367.9 kB (367,924 bytes)</span></li>
+        <li><span class="log-name">art/anim/surf-bomber-900.mp4</span><time>2026-12-28 22:55:06</time><span class="log-size">638.2 kB (638,167 bytes)</span></li>
+        <li><span class="log-name">art/anim/surf-bomber.gif</span><time>2026-12-28 22:55:06</time><span class="log-size">724.0 kB (723,985 bytes)</span></li>
+        <li><span class="log-name">art/anim/turbo-skank-320.webp</span><time>2026-12-28 22:54:58</time><span class="log-size">542.5 kB (542,468 bytes)</span></li>
+        <li><span class="log-name">art/anim/turbo-skank-512.mp4</span><time>2026-12-28 22:54:58</time><span class="log-size">222.1 kB (222,109 bytes)</span></li>
+        <li><span class="log-name">art/anim/turbo-skank-900.mp4</span><time>2026-12-28 22:54:58</time><span class="log-size">375.5 kB (375,472 bytes)</span></li>
+        <li><span class="log-name">art/anim/turbo-skank.gif</span><time>2026-12-28 22:54:58</time><span class="log-size">607.1 kB (607,096 bytes)</span></li>
+        <li><span class="log-name">art/psychobilly-reactor.png</span><time>2026-12-28 22:54:16</time><span class="log-size">22.0 kB (22,025 bytes)</span></li>
+        <li><span class="log-name">art/surf-bomber.png</span><time>2026-12-28 22:54:08</time><span class="log-size">27.7 kB (27,703 bytes)</span></li>
+        <li><span class="log-name">art/turbo-skank.png</span><time>2026-12-28 22:53:19</time><span class="log-size">17.3 kB (17,284 bytes)</span></li>
+        <li><span class="log-name">art/anim/dawn-raider-320.webp</span><time>2026-12-28 06:22:02</time><span class="log-size">583.2 kB (583,188 bytes)</span></li>
+        <li><span class="log-name">art/anim/dawn-raider-512.mp4</span><time>2026-12-28 06:22:02</time><span class="log-size">239.2 kB (239,182 bytes)</span></li>
+        <li><span class="log-name">art/anim/dawn-raider-900.mp4</span><time>2026-12-28 06:22:02</time><span class="log-size">466.3 kB (466,264 bytes)</span></li>
+        <li><span class="log-name">art/anim/dawn-raider.gif</span><time>2026-12-28 06:22:02</time><span class="log-size">507.5 kB (507,504 bytes)</span></li>
+        <li><span class="log-name">art/dawn-raider.png</span><time>2026-12-28 06:22:01</time><span class="log-size">20.6 kB (20,599 bytes)</span></li>
+        <li><span class="log-name">art/anim/steel-serpent-320.webp</span><time>2026-12-28 06:22:00</time><span class="log-size">495.1 kB (495,052 bytes)</span></li>
+        <li><span class="log-name">art/anim/steel-serpent-512.mp4</span><time>2026-12-28 06:22:00</time><span class="log-size">207.8 kB (207,823 bytes)</span></li>
+        <li><span class="log-name">art/anim/steel-serpent-900.mp4</span><time>2026-12-28 06:22:00</time><span class="log-size">383.5 kB (383,472 bytes)</span></li>
+        <li><span class="log-name">art/anim/steel-serpent.gif</span><time>2026-12-28 06:22:00</time><span class="log-size">508.1 kB (508,089 bytes)</span></li>
+        <li><span class="log-name">art/steel-serpent.png</span><time>2026-12-28 06:21:49</time><span class="log-size">19.3 kB (19,332 bytes)</span></li>
+        <li><span class="log-name">art/anim/bubblegum-bolt-320.webp</span><time>2026-12-28 06:21:37</time><span class="log-size">533.3 kB (533,302 bytes)</span></li>
+        <li><span class="log-name">art/anim/bubblegum-bolt-512.mp4</span><time>2026-12-28 06:21:37</time><span class="log-size">234.1 kB (234,101 bytes)</span></li>
+        <li><span class="log-name">art/anim/bubblegum-bolt-900.mp4</span><time>2026-12-28 06:21:37</time><span class="log-size">401.5 kB (401,494 bytes)</span></li>
+        <li><span class="log-name">art/anim/bubblegum-bolt.gif</span><time>2026-12-28 06:21:37</time><span class="log-size">466.7 kB (466,680 bytes)</span></li>
+        <li><span class="log-name">art/bubblegum-bolt.png</span><time>2026-12-28 06:21:24</time><span class="log-size">20.2 kB (20,218 bytes)</span></li>
+        <li><span class="log-name">art/anim/warm-feet-warmer-beer-20261228-020718-1403-320.webp</span><time>2026-12-28 03:34:50</time><span class="log-size">574.8 kB (574,768 bytes)</span></li>
+        <li><span class="log-name">art/anim/warm-feet-warmer-beer-20261228-020718-1403-512.mp4</span><time>2026-12-28 03:34:50</time><span class="log-size">242.0 kB (241,983 bytes)</span></li>
+        <li><span class="log-name">art/anim/warm-feet-warmer-beer-20261228-020718-1403-900.mp4</span><time>2026-12-28 03:34:50</time><span class="log-size">437.4 kB (437,403 bytes)</span></li>
+        <li><span class="log-name">art/anim/warm-feet-warmer-beer-20261228-020718-1403.gif</span><time>2026-12-28 03:34:50</time><span class="log-size">571.4 kB (571,372 bytes)</span></li>
+        <li><span class="log-name">art/anim/metal-chip-320.webp</span><time>2026-12-28 03:34:05</time><span class="log-size">508.8 kB (508,840 bytes)</span></li>
+        <li><span class="log-name">art/anim/metal-chip-512.mp4</span><time>2026-12-28 03:34:05</time><span class="log-size">213.9 kB (213,905 bytes)</span></li>
+        <li><span class="log-name">art/anim/metal-chip-900.mp4</span><time>2026-12-28 03:34:05</time><span class="log-size">353.1 kB (353,119 bytes)</span></li>
+        <li><span class="log-name">art/anim/metal-chip.gif</span><time>2026-12-28 03:34:05</time><span class="log-size">664.8 kB (664,823 bytes)</span></li>
+        <li><span class="log-name">art/anim/keep-5-best-20261226-173042-3646-320.webp</span><time>2026-12-28 03:33:56</time><span class="log-size">994.4 kB (994,406 bytes)</span></li>
+        <li><span class="log-name">art/anim/keep-5-best-20261226-173042-3646-512.mp4</span><time>2026-12-28 03:33:56</time><span class="log-size">376.0 kB (375,955 bytes)</span></li>
+        <li><span class="log-name">art/anim/keep-5-best-20261226-173042-3646-900.mp4</span><time>2026-12-28 03:33:56</time><span class="log-size">658.7 kB (658,674 bytes)</span></li>
+        <li><span class="log-name">art/anim/keep-5-best-20261226-173042-3646.gif</span><time>2026-12-28 03:33:56</time><span class="log-size">744.1 kB (744,117 bytes)</span></li>
+        <li><span class="log-name">art/anim/comet-sauna-20261227-085910-1227-320.webp</span><time>2026-12-28 03:30:23</time><span class="log-size">896.2 kB (896,202 bytes)</span></li>
+        <li><span class="log-name">art/anim/comet-sauna-20261227-085910-1227-512.mp4</span><time>2026-12-28 03:30:23</time><span class="log-size">351.8 kB (351,771 bytes)</span></li>
+        <li><span class="log-name">art/anim/comet-sauna-20261227-085910-1227-900.mp4</span><time>2026-12-28 03:30:23</time><span class="log-size">596.6 kB (596,555 bytes)</span></li>
+        <li><span class="log-name">art/anim/comet-sauna-20261227-085910-1227.gif</span><time>2026-12-28 03:30:23</time><span class="log-size">735.8 kB (735,834 bytes)</span></li>
+        <li><span class="log-name">art/anim/pentium-punk-320.webp</span><time>2026-12-28 03:30:13</time><span class="log-size">813.8 kB (813,826 bytes)</span></li>
+        <li><span class="log-name">art/anim/pentium-punk-512.mp4</span><time>2026-12-28 03:30:13</time><span class="log-size">299.2 kB (299,217 bytes)</span></li>
+        <li><span class="log-name">art/anim/pentium-punk-900.mp4</span><time>2026-12-28 03:30:13</time><span class="log-size">537.8 kB (537,759 bytes)</span></li>
+        <li><span class="log-name">art/anim/pentium-punk.gif</span><time>2026-12-28 03:30:13</time><span class="log-size">667.9 kB (667,947 bytes)</span></li>
+        <li><span class="log-name">art/anim/space-shooter-320.webp</span><time>2026-12-28 03:30:02</time><span class="log-size">962.7 kB (962,734 bytes)</span></li>
+        <li><span class="log-name">art/anim/space-shooter-512.mp4</span><time>2026-12-28 03:30:02</time><span class="log-size">353.2 kB (353,180 bytes)</span></li>
+        <li><span class="log-name">art/anim/space-shooter-900.mp4</span><time>2026-12-28 03:30:02</time><span class="log-size">624.5 kB (624,513 bytes)</span></li>
+        <li><span class="log-name">art/anim/space-shooter.gif</span><time>2026-12-28 03:30:02</time><span class="log-size">728.0 kB (728,038 bytes)</span></li>
+        <li><span class="log-name">art/anim/pixel-paradise-320.webp</span><time>2026-12-28 03:29:53</time><span class="log-size">782.3 kB (782,300 bytes)</span></li>
+        <li><span class="log-name">art/anim/pixel-paradise-512.mp4</span><time>2026-12-28 03:29:53</time><span class="log-size">308.4 kB (308,449 bytes)</span></li>
+        <li><span class="log-name">art/anim/pixel-paradise-900.mp4</span><time>2026-12-28 03:29:53</time><span class="log-size">517.4 kB (517,358 bytes)</span></li>
+        <li><span class="log-name">art/anim/pixel-paradise.gif</span><time>2026-12-28 03:29:53</time><span class="log-size">624.3 kB (624,292 bytes)</span></li>
+        <li><span class="log-name">art/anim/jalka-kylby-320.webp</span><time>2026-12-28 03:29:45</time><span class="log-size">585.5 kB (585,482 bytes)</span></li>
+        <li><span class="log-name">art/anim/jalka-kylby-512.mp4</span><time>2026-12-28 03:29:45</time><span class="log-size">234.3 kB (234,336 bytes)</span></li>
+        <li><span class="log-name">art/anim/jalka-kylby-900.mp4</span><time>2026-12-28 03:29:45</time><span class="log-size">403.9 kB (403,912 bytes)</span></li>
+        <li><span class="log-name">art/anim/jalka-kylby.gif</span><time>2026-12-28 03:29:45</time><span class="log-size">553.3 kB (553,258 bytes)</span></li>
+        <li><span class="log-name">art/anim/drill-chip-320.webp</span><time>2026-12-28 03:29:35</time><span class="log-size">951.3 kB (951,258 bytes)</span></li>
+        <li><span class="log-name">art/anim/drill-chip-512.mp4</span><time>2026-12-28 03:29:35</time><span class="log-size">347.5 kB (347,490 bytes)</span></li>
+        <li><span class="log-name">art/anim/drill-chip-900.mp4</span><time>2026-12-28 03:29:35</time><span class="log-size">617.2 kB (617,159 bytes)</span></li>
+        <li><span class="log-name">art/anim/drill-chip.gif</span><time>2026-12-28 03:29:35</time><span class="log-size">742.9 kB (742,940 bytes)</span></li>
+        <li><span class="log-name">art/anim/latin-chip-320.webp</span><time>2026-12-28 03:29:25</time><span class="log-size">654.5 kB (654,550 bytes)</span></li>
+        <li><span class="log-name">art/anim/latin-chip-512.mp4</span><time>2026-12-28 03:29:25</time><span class="log-size">260.5 kB (260,508 bytes)</span></li>
+        <li><span class="log-name">art/anim/latin-chip-900.mp4</span><time>2026-12-28 03:29:25</time><span class="log-size">496.3 kB (496,306 bytes)</span></li>
+        <li><span class="log-name">art/anim/latin-chip.gif</span><time>2026-12-28 03:29:25</time><span class="log-size">501.3 kB (501,304 bytes)</span></li>
+        <li><span class="log-name">art/anim/breakbeat-chip-320.webp</span><time>2026-12-28 03:29:14</time><span class="log-size">444.9 kB (444,882 bytes)</span></li>
+        <li><span class="log-name">art/anim/breakbeat-chip-512.mp4</span><time>2026-12-28 03:29:14</time><span class="log-size">195.0 kB (194,985 bytes)</span></li>
+        <li><span class="log-name">art/anim/breakbeat-chip-900.mp4</span><time>2026-12-28 03:29:14</time><span class="log-size">332.7 kB (332,732 bytes)</span></li>
+        <li><span class="log-name">art/anim/breakbeat-chip.gif</span><time>2026-12-28 03:29:14</time><span class="log-size">483.4 kB (483,448 bytes)</span></li>
+        <li><span class="log-name">art/anim/western-chip-320.webp</span><time>2026-12-28 03:28:52</time><span class="log-size">847.4 kB (847,434 bytes)</span></li>
+        <li><span class="log-name">art/anim/western-chip-512.mp4</span><time>2026-12-28 03:28:52</time><span class="log-size">313.4 kB (313,357 bytes)</span></li>
+        <li><span class="log-name">art/anim/western-chip-900.mp4</span><time>2026-12-28 03:28:52</time><span class="log-size">546.7 kB (546,675 bytes)</span></li>
+        <li><span class="log-name">art/anim/western-chip.gif</span><time>2026-12-28 03:28:52</time><span class="log-size">627.0 kB (627,018 bytes)</span></li>
+        <li><span class="log-name">art/anim/horror-chip-320.webp</span><time>2026-12-28 03:28:38</time><span class="log-size">638.7 kB (638,672 bytes)</span></li>
+        <li><span class="log-name">art/anim/horror-chip-512.mp4</span><time>2026-12-28 03:28:38</time><span class="log-size">271.5 kB (271,490 bytes)</span></li>
+        <li><span class="log-name">art/anim/horror-chip-900.mp4</span><time>2026-12-28 03:28:38</time><span class="log-size">474.6 kB (474,626 bytes)</span></li>
+        <li><span class="log-name">art/anim/horror-chip.gif</span><time>2026-12-28 03:28:38</time><span class="log-size">595.0 kB (594,985 bytes)</span></li>
+        <li><span class="log-name">art/anim/sea-shanty-chip-320.webp</span><time>2026-12-28 03:28:05</time><span class="log-size">664.2 kB (664,160 bytes)</span></li>
+        <li><span class="log-name">art/anim/sea-shanty-chip-512.mp4</span><time>2026-12-28 03:28:05</time><span class="log-size">275.7 kB (275,686 bytes)</span></li>
+        <li><span class="log-name">art/anim/sea-shanty-chip-900.mp4</span><time>2026-12-28 03:28:05</time><span class="log-size">492.3 kB (492,336 bytes)</span></li>
+        <li><span class="log-name">art/anim/sea-shanty-chip.gif</span><time>2026-12-28 03:28:05</time><span class="log-size">566.9 kB (566,874 bytes)</span></li>
+        <li><span class="log-name">art/anim/dungeon-dark-320.webp</span><time>2026-12-28 03:27:55</time><span class="log-size">876.0 kB (875,958 bytes)</span></li>
+        <li><span class="log-name">art/anim/dungeon-dark-512.mp4</span><time>2026-12-28 03:27:55</time><span class="log-size">337.0 kB (337,037 bytes)</span></li>
+        <li><span class="log-name">art/anim/dungeon-dark-900.mp4</span><time>2026-12-28 03:27:55</time><span class="log-size">577.4 kB (577,427 bytes)</span></li>
+        <li><span class="log-name">art/anim/dungeon-dark.gif</span><time>2026-12-28 03:27:55</time><span class="log-size">704.0 kB (703,984 bytes)</span></li>
+        <li><span class="log-name">art/anim/dub-chip-320.webp</span><time>2026-12-28 03:27:45</time><span class="log-size">631.6 kB (631,612 bytes)</span></li>
+        <li><span class="log-name">art/anim/dub-chip-512.mp4</span><time>2026-12-28 03:27:45</time><span class="log-size">254.4 kB (254,415 bytes)</span></li>
+        <li><span class="log-name">art/anim/dub-chip-900.mp4</span><time>2026-12-28 03:27:45</time><span class="log-size">447.1 kB (447,130 bytes)</span></li>
+        <li><span class="log-name">art/anim/dub-chip.gif</span><time>2026-12-28 03:27:45</time><span class="log-size">643.6 kB (643,648 bytes)</span></li>
+        <li><span class="log-name">art/anim/rpg-town-320.webp</span><time>2026-12-28 03:27:29</time><span class="log-size">798.7 kB (798,730 bytes)</span></li>
+        <li><span class="log-name">art/anim/rpg-town-512.mp4</span><time>2026-12-28 03:27:29</time><span class="log-size">300.3 kB (300,314 bytes)</span></li>
+        <li><span class="log-name">art/anim/rpg-town-900.mp4</span><time>2026-12-28 03:27:29</time><span class="log-size">534.6 kB (534,579 bytes)</span></li>
+        <li><span class="log-name">art/anim/rpg-town.gif</span><time>2026-12-28 03:27:29</time><span class="log-size">685.6 kB (685,561 bytes)</span></li>
+        <li><span class="log-name">art/anim/midnight-swing-20261227-021308-9110-320.webp</span><time>2026-12-28 03:27:10</time><span class="log-size">646.5 kB (646,474 bytes)</span></li>
+        <li><span class="log-name">art/anim/midnight-swing-20261227-021308-9110-512.mp4</span><time>2026-12-28 03:27:10</time><span class="log-size">249.6 kB (249,607 bytes)</span></li>
+        <li><span class="log-name">art/anim/midnight-swing-20261227-021308-9110-900.mp4</span><time>2026-12-28 03:27:10</time><span class="log-size">490.1 kB (490,116 bytes)</span></li>
+        <li><span class="log-name">art/anim/midnight-swing-20261227-021308-9110.gif</span><time>2026-12-28 03:27:10</time><span class="log-size">556.7 kB (556,728 bytes)</span></li>
+        <li><span class="log-name">art/anim/tram-three-20261227-021307-9109-320.webp</span><time>2026-12-28 03:26:57</time><span class="log-size">690.0 kB (689,998 bytes)</span></li>
+        <li><span class="log-name">art/anim/tram-three-20261227-021307-9109-512.mp4</span><time>2026-12-28 03:26:57</time><span class="log-size">283.5 kB (283,476 bytes)</span></li>
+        <li><span class="log-name">art/anim/tram-three-20261227-021307-9109-900.mp4</span><time>2026-12-28 03:26:57</time><span class="log-size">474.4 kB (474,403 bytes)</span></li>
+        <li><span class="log-name">art/anim/tram-three-20261227-021307-9109.gif</span><time>2026-12-28 03:26:57</time><span class="log-size">502.2 kB (502,186 bytes)</span></li>
+        <li><span class="log-name">art/anim/market-night-20261227-021307-9108-320.webp</span><time>2026-12-28 03:26:49</time><span class="log-size">603.7 kB (603,660 bytes)</span></li>
+        <li><span class="log-name">art/anim/market-night-20261227-021307-9108-512.mp4</span><time>2026-12-28 03:26:49</time><span class="log-size">254.7 kB (254,698 bytes)</span></li>
+        <li><span class="log-name">art/anim/market-night-20261227-021307-9108-900.mp4</span><time>2026-12-28 03:26:49</time><span class="log-size">442.6 kB (442,608 bytes)</span></li>
+        <li><span class="log-name">art/anim/market-night-20261227-021307-9108.gif</span><time>2026-12-28 03:26:49</time><span class="log-size">545.1 kB (545,102 bytes)</span></li>
+        <li><span class="log-name">art/anim/trail-one-20261227-021307-9107-320.webp</span><time>2026-12-28 03:26:41</time><span class="log-size">638.6 kB (638,600 bytes)</span></li>
+        <li><span class="log-name">art/anim/trail-one-20261227-021307-9107-512.mp4</span><time>2026-12-28 03:26:41</time><span class="log-size">287.5 kB (287,524 bytes)</span></li>
+        <li><span class="log-name">art/anim/trail-one-20261227-021307-9107-900.mp4</span><time>2026-12-28 03:26:41</time><span class="log-size">497.4 kB (497,358 bytes)</span></li>
+        <li><span class="log-name">art/anim/trail-one-20261227-021307-9107.gif</span><time>2026-12-28 03:26:41</time><span class="log-size">595.6 kB (595,592 bytes)</span></li>
+        <li><span class="log-name">art/anim/funk-chip-320.webp</span><time>2026-12-28 03:26:33</time><span class="log-size">469.3 kB (469,310 bytes)</span></li>
+        <li><span class="log-name">art/anim/funk-chip-512.mp4</span><time>2026-12-28 03:26:33</time><span class="log-size">202.7 kB (202,652 bytes)</span></li>
+        <li><span class="log-name">art/anim/funk-chip-900.mp4</span><time>2026-12-28 03:26:33</time><span class="log-size">346.6 kB (346,553 bytes)</span></li>
+        <li><span class="log-name">art/anim/funk-chip.gif</span><time>2026-12-28 03:26:33</time><span class="log-size">577.0 kB (576,951 bytes)</span></li>
+        <li><span class="log-name">art/anim/tent-night-20261227-021307-9106-320.webp</span><time>2026-12-28 03:26:30</time><span class="log-size">676.5 kB (676,508 bytes)</span></li>
+        <li><span class="log-name">art/anim/tent-night-20261227-021307-9106-512.mp4</span><time>2026-12-28 03:26:30</time><span class="log-size">289.9 kB (289,862 bytes)</span></li>
+        <li><span class="log-name">art/anim/tent-night-20261227-021307-9106-900.mp4</span><time>2026-12-28 03:26:30</time><span class="log-size">496.9 kB (496,920 bytes)</span></li>
+        <li><span class="log-name">art/anim/tent-night-20261227-021307-9106.gif</span><time>2026-12-28 03:26:30</time><span class="log-size">595.1 kB (595,073 bytes)</span></li>
+        <li><span class="log-name">art/anim/frozen-falls-20261227-021307-9105-320.webp</span><time>2026-12-28 03:26:22</time><span class="log-size">599.8 kB (599,818 bytes)</span></li>
+        <li><span class="log-name">art/anim/frozen-falls-20261227-021307-9105-512.mp4</span><time>2026-12-28 03:26:22</time><span class="log-size">260.5 kB (260,538 bytes)</span></li>
+        <li><span class="log-name">art/anim/frozen-falls-20261227-021307-9105-900.mp4</span><time>2026-12-28 03:26:22</time><span class="log-size">442.2 kB (442,151 bytes)</span></li>
+        <li><span class="log-name">art/anim/frozen-falls-20261227-021307-9105.gif</span><time>2026-12-28 03:26:22</time><span class="log-size">542.5 kB (542,549 bytes)</span></li>
+        <li><span class="log-name">art/anim/snow-king-20261227-021307-9104-320.webp</span><time>2026-12-28 03:26:14</time><span class="log-size">651.5 kB (651,546 bytes)</span></li>
+        <li><span class="log-name">art/anim/snow-king-20261227-021307-9104-512.mp4</span><time>2026-12-28 03:26:14</time><span class="log-size">291.0 kB (290,974 bytes)</span></li>
+        <li><span class="log-name">art/anim/snow-king-20261227-021307-9104-900.mp4</span><time>2026-12-28 03:26:14</time><span class="log-size">490.7 kB (490,728 bytes)</span></li>
+        <li><span class="log-name">art/anim/snow-king-20261227-021307-9104.gif</span><time>2026-12-28 03:26:14</time><span class="log-size">645.3 kB (645,317 bytes)</span></li>
+        <li><span class="log-name">art/anim/sauna-ferry-20261227-021307-9103-320.webp</span><time>2026-12-28 03:26:05</time><span class="log-size">554.2 kB (554,172 bytes)</span></li>
+        <li><span class="log-name">art/anim/sauna-ferry-20261227-021307-9103-512.mp4</span><time>2026-12-28 03:26:05</time><span class="log-size">225.6 kB (225,550 bytes)</span></li>
+        <li><span class="log-name">art/anim/sauna-ferry-20261227-021307-9103-900.mp4</span><time>2026-12-28 03:26:05</time><span class="log-size">397.9 kB (397,896 bytes)</span></li>
+        <li><span class="log-name">art/anim/sauna-ferry-20261227-021307-9103.gif</span><time>2026-12-28 03:26:05</time><span class="log-size">523.2 kB (523,164 bytes)</span></li>
+        <li><span class="log-name">art/anim/rink-night-20261227-021307-9102-320.webp</span><time>2026-12-28 03:25:55</time><span class="log-size">633.5 kB (633,454 bytes)</span></li>
+        <li><span class="log-name">art/anim/rink-night-20261227-021307-9102-512.mp4</span><time>2026-12-28 03:25:55</time><span class="log-size">281.1 kB (281,120 bytes)</span></li>
+        <li><span class="log-name">art/anim/rink-night-20261227-021307-9102-900.mp4</span><time>2026-12-28 03:25:55</time><span class="log-size">467.6 kB (467,640 bytes)</span></li>
+        <li><span class="log-name">art/anim/rink-night-20261227-021307-9102.gif</span><time>2026-12-28 03:25:55</time><span class="log-size">550.5 kB (550,473 bytes)</span></li>
+        <li><span class="log-name">art/anim/ice-dip-20261227-021307-9101-320.webp</span><time>2026-12-28 03:25:41</time><span class="log-size">618.9 kB (618,920 bytes)</span></li>
+        <li><span class="log-name">art/anim/ice-dip-20261227-021307-9101-512.mp4</span><time>2026-12-28 03:25:41</time><span class="log-size">260.1 kB (260,148 bytes)</span></li>
+        <li><span class="log-name">art/anim/ice-dip-20261227-021307-9101-900.mp4</span><time>2026-12-28 03:25:41</time><span class="log-size">455.5 kB (455,498 bytes)</span></li>
+        <li><span class="log-name">art/anim/ice-dip-20261227-021307-9101.gif</span><time>2026-12-28 03:25:41</time><span class="log-size">565.8 kB (565,824 bytes)</span></li>
+        <li><span class="log-name">art/anim/tub-time-20261227-011857-9004-320.webp</span><time>2026-12-28 03:25:28</time><span class="log-size">636.3 kB (636,320 bytes)</span></li>
+        <li><span class="log-name">art/anim/tub-time-20261227-011857-9004-512.mp4</span><time>2026-12-28 03:25:28</time><span class="log-size">254.8 kB (254,794 bytes)</span></li>
+        <li><span class="log-name">art/anim/tub-time-20261227-011857-9004-900.mp4</span><time>2026-12-28 03:25:28</time><span class="log-size">444.6 kB (444,558 bytes)</span></li>
+        <li><span class="log-name">art/anim/tub-time-20261227-011857-9004.gif</span><time>2026-12-28 03:25:28</time><span class="log-size">573.8 kB (573,778 bytes)</span></li>
+        <li><span class="log-name">art/anim/sled-fast-20261227-011856-9003-320.webp</span><time>2026-12-28 03:25:19</time><span class="log-size">852.3 kB (852,276 bytes)</span></li>
+        <li><span class="log-name">art/anim/sled-fast-20261227-011856-9003-512.mp4</span><time>2026-12-28 03:25:19</time><span class="log-size">315.9 kB (315,897 bytes)</span></li>
+        <li><span class="log-name">art/anim/sled-fast-20261227-011856-9003-900.mp4</span><time>2026-12-28 03:25:19</time><span class="log-size">548.5 kB (548,451 bytes)</span></li>
+        <li><span class="log-name">art/anim/sled-fast-20261227-011856-9003.gif</span><time>2026-12-28 03:25:19</time><span class="log-size">651.9 kB (651,881 bytes)</span></li>
+        <li><span class="log-name">art/anim/picnic-rules-20261227-011856-9002-320.webp</span><time>2026-12-28 03:25:10</time><span class="log-size">706.1 kB (706,092 bytes)</span></li>
+        <li><span class="log-name">art/anim/picnic-rules-20261227-011856-9002-512.mp4</span><time>2026-12-28 03:25:10</time><span class="log-size">285.5 kB (285,535 bytes)</span></li>
+        <li><span class="log-name">art/anim/picnic-rules-20261227-011856-9002-900.mp4</span><time>2026-12-28 03:25:10</time><span class="log-size">512.5 kB (512,541 bytes)</span></li>
+        <li><span class="log-name">art/anim/picnic-rules-20261227-011856-9002.gif</span><time>2026-12-28 03:25:10</time><span class="log-size">594.5 kB (594,530 bytes)</span></li>
+        <li><span class="log-name">art/anim/moon-canoe-20261227-011856-9001-320.webp</span><time>2026-12-28 03:25:02</time><span class="log-size">631.2 kB (631,206 bytes)</span></li>
+        <li><span class="log-name">art/anim/moon-canoe-20261227-011856-9001-512.mp4</span><time>2026-12-28 03:25:02</time><span class="log-size">248.2 kB (248,233 bytes)</span></li>
+        <li><span class="log-name">art/anim/moon-canoe-20261227-011856-9001-900.mp4</span><time>2026-12-28 03:25:02</time><span class="log-size">451.7 kB (451,661 bytes)</span></li>
+        <li><span class="log-name">art/anim/moon-canoe-20261227-011856-9001.gif</span><time>2026-12-28 03:25:02</time><span class="log-size">541.9 kB (541,862 bytes)</span></li>
+        <li><span class="log-name">art/anim/nervous-pack-320.webp</span><time>2026-12-28 03:24:53</time><span class="log-size">763.2 kB (763,186 bytes)</span></li>
+        <li><span class="log-name">art/anim/nervous-pack-512.mp4</span><time>2026-12-28 03:24:53</time><span class="log-size">287.8 kB (287,830 bytes)</span></li>
+        <li><span class="log-name">art/anim/nervous-pack-900.mp4</span><time>2026-12-28 03:24:53</time><span class="log-size">519.2 kB (519,198 bytes)</span></li>
+        <li><span class="log-name">art/anim/nervous-pack.gif</span><time>2026-12-28 03:24:53</time><span class="log-size">561.6 kB (561,584 bytes)</span></li>
+        <li><span class="log-name">art/anim/wasted-320.webp</span><time>2026-12-28 03:24:45</time><span class="log-size">492.1 kB (492,110 bytes)</span></li>
+        <li><span class="log-name">art/anim/wasted-512.mp4</span><time>2026-12-28 03:24:45</time><span class="log-size">209.5 kB (209,510 bytes)</span></li>
+        <li><span class="log-name">art/anim/wasted-900.mp4</span><time>2026-12-28 03:24:45</time><span class="log-size">344.6 kB (344,643 bytes)</span></li>
+        <li><span class="log-name">art/anim/wasted.gif</span><time>2026-12-28 03:24:45</time><span class="log-size">476.8 kB (476,800 bytes)</span></li>
+        <li><span class="log-name">art/anim/reggae-chip-320.webp</span><time>2026-12-28 03:24:37</time><span class="log-size">562.5 kB (562,502 bytes)</span></li>
+        <li><span class="log-name">art/anim/reggae-chip-512.mp4</span><time>2026-12-28 03:24:37</time><span class="log-size">238.4 kB (238,392 bytes)</span></li>
+        <li><span class="log-name">art/anim/reggae-chip-900.mp4</span><time>2026-12-28 03:24:37</time><span class="log-size">433.7 kB (433,696 bytes)</span></li>
+        <li><span class="log-name">art/anim/reggae-chip.gif</span><time>2026-12-28 03:24:37</time><span class="log-size">562.1 kB (562,149 bytes)</span></li>
+        <li><span class="log-name">art/anim/cat-astrophe-20261226-172555-0404-320.webp</span><time>2026-12-28 03:23:47</time><span class="log-size">583.6 kB (583,564 bytes)</span></li>
+        <li><span class="log-name">art/anim/cat-astrophe-20261226-172555-0404-512.mp4</span><time>2026-12-28 03:23:47</time><span class="log-size">238.3 kB (238,303 bytes)</span></li>
+        <li><span class="log-name">art/anim/cat-astrophe-20261226-172555-0404-900.mp4</span><time>2026-12-28 03:23:47</time><span class="log-size">426.8 kB (426,826 bytes)</span></li>
+        <li><span class="log-name">art/anim/cat-astrophe-20261226-172555-0404.gif</span><time>2026-12-28 03:23:47</time><span class="log-size">688.0 kB (688,030 bytes)</span></li>
+        <li><span class="log-name">art/anim/drunk-pack-party-20261226-172554-0303-320.webp</span><time>2026-12-28 03:23:38</time><span class="log-size">910.8 kB (910,842 bytes)</span></li>
+        <li><span class="log-name">art/anim/drunk-pack-party-20261226-172554-0303-512.mp4</span><time>2026-12-28 03:23:38</time><span class="log-size">339.3 kB (339,318 bytes)</span></li>
+        <li><span class="log-name">art/anim/drunk-pack-party-20261226-172554-0303-900.mp4</span><time>2026-12-28 03:23:38</time><span class="log-size">598.3 kB (598,306 bytes)</span></li>
+        <li><span class="log-name">art/anim/drunk-pack-party-20261226-172554-0303.gif</span><time>2026-12-28 03:23:38</time><span class="log-size">739.3 kB (739,286 bytes)</span></li>
+        <li><span class="log-name">art/anim/night-sauna-20261226-172554-0101-320.webp</span><time>2026-12-28 03:23:28</time><span class="log-size">793.0 kB (793,028 bytes)</span></li>
+        <li><span class="log-name">art/anim/night-sauna-20261226-172554-0101-512.mp4</span><time>2026-12-28 03:23:28</time><span class="log-size">302.3 kB (302,300 bytes)</span></li>
+        <li><span class="log-name">art/anim/night-sauna-20261226-172554-0101-900.mp4</span><time>2026-12-28 03:23:28</time><span class="log-size">522.0 kB (522,008 bytes)</span></li>
+        <li><span class="log-name">art/anim/night-sauna-20261226-172554-0101.gif</span><time>2026-12-28 03:23:28</time><span class="log-size">761.7 kB (761,708 bytes)</span></li>
+        <li><span class="log-name">art/anim/mind-the-steam-20261228-022816-1408-320.webp</span><time>2026-12-28 02:28:18</time><span class="log-size">699.8 kB (699,802 bytes)</span></li>
+        <li><span class="log-name">art/anim/mind-the-steam-20261228-022816-1408-512.mp4</span><time>2026-12-28 02:28:18</time><span class="log-size">287.9 kB (287,855 bytes)</span></li>
+        <li><span class="log-name">art/anim/mind-the-steam-20261228-022816-1408-900.mp4</span><time>2026-12-28 02:28:18</time><span class="log-size">478.2 kB (478,190 bytes)</span></li>
+        <li><span class="log-name">art/anim/mind-the-steam-20261228-022816-1408.gif</span><time>2026-12-28 02:28:18</time><span class="log-size">546.5 kB (546,543 bytes)</span></li>
+        <li><span class="log-name">art/mind-the-steam-20261228-022816-1408.png</span><time>2026-12-28 02:28:16</time><span class="log-size">23.6 kB (23,616 bytes)</span></li>
+        <li><span class="log-name">art/anim/fatbike-snowy-trail-20261228-020716-5786-320.webp</span><time>2026-12-28 02:08:31</time><span class="log-size">653.6 kB (653,572 bytes)</span></li>
+        <li><span class="log-name">art/anim/fatbike-snowy-trail-20261228-020716-5786-512.mp4</span><time>2026-12-28 02:08:31</time><span class="log-size">299.3 kB (299,259 bytes)</span></li>
+        <li><span class="log-name">art/anim/fatbike-snowy-trail-20261228-020716-5786-900.mp4</span><time>2026-12-28 02:08:31</time><span class="log-size">499.3 kB (499,340 bytes)</span></li>
+        <li><span class="log-name">art/anim/fatbike-snowy-trail-20261228-020716-5786.gif</span><time>2026-12-28 02:08:31</time><span class="log-size">590.3 kB (590,251 bytes)</span></li>
+        <li><span class="log-name">art/moon-canoe-20261228-020750-1406.png</span><time>2026-12-28 02:07:50</time><span class="log-size">21.4 kB (21,396 bytes)</span></li>
+        <li><span class="log-name">art/warm-feet-warmer-beer-20261228-020718-1403.png</span><time>2026-12-28 02:07:18</time><span class="log-size">23.9 kB (23,868 bytes)</span></li>
+        <li><span class="log-name">art/fatbike-snowy-trail-20261228-020716-5786.png</span><time>2026-12-28 02:07:16</time><span class="log-size">25.8 kB (25,758 bytes)</span></li>
+        <li><span class="log-name">art/comet-sauna-20261227-085910-1227.png</span><time>2026-12-27 08:59:10</time><span class="log-size">29.1 kB (29,117 bytes)</span></li>
+        <li><span class="log-name">art/pentium-punk.png</span><time>2026-12-27 08:41:20</time><span class="log-size">24.0 kB (23,994 bytes)</span></li>
+        <li><span class="log-name">art/original/anim/cover-cat-320.webp</span><time>2026-12-27 08:11:37</time><span class="log-size">276.6 kB (276,622 bytes)</span></li>
+        <li><span class="log-name">art/original/anim/cover-cat-512.mp4</span><time>2026-12-27 08:11:37</time><span class="log-size">146.1 kB (146,050 bytes)</span></li>
+        <li><span class="log-name">art/original/anim/cover-cat-900.mp4</span><time>2026-12-27 08:11:37</time><span class="log-size">291.5 kB (291,523 bytes)</span></li>
+        <li><span class="log-name">art/original/anim/cover-cat.gif</span><time>2026-12-27 08:11:37</time><span class="log-size">202.4 kB (202,416 bytes)</span></li>
+        <li><span class="log-name">art/original/cover-cat.png</span><time>2026-12-27 08:11:37</time><span class="log-size">274.4 kB (274,449 bytes)</span></li>
+        <li><span class="log-name">art/original/anim/cover-lastcall-320.webp</span><time>2026-12-27 08:11:15</time><span class="log-size">233.4 kB (233,448 bytes)</span></li>
+        <li><span class="log-name">art/original/anim/cover-lastcall-512.mp4</span><time>2026-12-27 08:11:15</time><span class="log-size">119.4 kB (119,430 bytes)</span></li>
+        <li><span class="log-name">art/original/anim/cover-lastcall-900.mp4</span><time>2026-12-27 08:11:15</time><span class="log-size">237.6 kB (237,589 bytes)</span></li>
+        <li><span class="log-name">art/original/anim/cover-lastcall.gif</span><time>2026-12-27 08:11:15</time><span class="log-size">202.1 kB (202,125 bytes)</span></li>
+        <li><span class="log-name">art/original/cover-lastcall.png</span><time>2026-12-27 08:11:15</time><span class="log-size">248.5 kB (248,549 bytes)</span></li>
+        <li><span class="log-name">art/original/anim/cover-passed-320.webp</span><time>2026-12-27 08:10:50</time><span class="log-size">240.9 kB (240,902 bytes)</span></li>
+        <li><span class="log-name">art/original/anim/cover-passed-512.mp4</span><time>2026-12-27 08:10:50</time><span class="log-size">131.8 kB (131,821 bytes)</span></li>
+        <li><span class="log-name">art/original/anim/cover-passed-900.mp4</span><time>2026-12-27 08:10:50</time><span class="log-size">258.5 kB (258,490 bytes)</span></li>
+        <li><span class="log-name">art/original/anim/cover-passed.gif</span><time>2026-12-27 08:10:50</time><span class="log-size">218.0 kB (217,967 bytes)</span></li>
+        <li><span class="log-name">art/original/cover-passed.png</span><time>2026-12-27 08:10:50</time><span class="log-size">260.0 kB (259,973 bytes)</span></li>
+        <li><span class="log-name">art/original/anim/cover-pack-320.webp</span><time>2026-12-27 08:10:24</time><span class="log-size">262.6 kB (262,612 bytes)</span></li>
+        <li><span class="log-name">art/original/anim/cover-pack-512.mp4</span><time>2026-12-27 08:10:24</time><span class="log-size">141.4 kB (141,428 bytes)</span></li>
+        <li><span class="log-name">art/original/anim/cover-pack-900.mp4</span><time>2026-12-27 08:10:24</time><span class="log-size">275.1 kB (275,100 bytes)</span></li>
+        <li><span class="log-name">art/original/anim/cover-pack.gif</span><time>2026-12-27 08:10:24</time><span class="log-size">200.3 kB (200,326 bytes)</span></li>
+        <li><span class="log-name">art/original/cover-pack.png</span><time>2026-12-27 08:10:24</time><span class="log-size">248.6 kB (248,622 bytes)</span></li>
+        <li><span class="log-name">art/original/anim/cover-wasted-320.webp</span><time>2026-12-27 08:09:57</time><span class="log-size">210.3 kB (210,252 bytes)</span></li>
+        <li><span class="log-name">art/original/anim/cover-wasted-512.mp4</span><time>2026-12-27 08:09:57</time><span class="log-size">128.4 kB (128,450 bytes)</span></li>
+        <li><span class="log-name">art/original/anim/cover-wasted-900.mp4</span><time>2026-12-27 08:09:57</time><span class="log-size">254.7 kB (254,662 bytes)</span></li>
+        <li><span class="log-name">art/original/anim/cover-wasted.gif</span><time>2026-12-27 08:09:57</time><span class="log-size">201.5 kB (201,539 bytes)</span></li>
+        <li><span class="log-name">art/original/cover-wasted.png</span><time>2026-12-27 08:09:57</time><span class="log-size">273.1 kB (273,086 bytes)</span></li>
+        <li><span class="log-name">art/original/anim/cover-back-320.webp</span><time>2026-12-27 08:09:30</time><span class="log-size">204.0 kB (204,032 bytes)</span></li>
+        <li><span class="log-name">art/original/anim/cover-back-512.mp4</span><time>2026-12-27 08:09:30</time><span class="log-size">106.5 kB (106,466 bytes)</span></li>
+        <li><span class="log-name">art/original/anim/cover-back-900.mp4</span><time>2026-12-27 08:09:30</time><span class="log-size">209.2 kB (209,188 bytes)</span></li>
+        <li><span class="log-name">art/original/anim/cover-back.gif</span><time>2026-12-27 08:09:30</time><span class="log-size">140.6 kB (140,642 bytes)</span></li>
+        <li><span class="log-name">art/original/cover-back.png</span><time>2026-12-27 08:09:30</time><span class="log-size">128.8 kB (128,813 bytes)</span></li>
+        <li><span class="log-name">art/original/anim/cover-front-320.webp</span><time>2026-12-27 08:09:06</time><span class="log-size">201.5 kB (201,514 bytes)</span></li>
+        <li><span class="log-name">art/original/anim/cover-front-512.mp4</span><time>2026-12-27 08:09:06</time><span class="log-size">122.7 kB (122,697 bytes)</span></li>
+        <li><span class="log-name">art/original/anim/cover-front-900.mp4</span><time>2026-12-27 08:09:06</time><span class="log-size">249.7 kB (249,705 bytes)</span></li>
+        <li><span class="log-name">art/original/anim/cover-front.gif</span><time>2026-12-27 08:09:06</time><span class="log-size">164.0 kB (164,014 bytes)</span></li>
+        <li><span class="log-name">art/original/cover-front.png</span><time>2026-12-27 08:09:06</time><span class="log-size">196.4 kB (196,382 bytes)</span></li>
+        <li><span class="log-name">art/space-shooter.png</span><time>2026-12-27 05:09:04</time><span class="log-size">27.1 kB (27,077 bytes)</span></li>
+        <li><span class="log-name">art/pixel-paradise.png</span><time>2026-12-27 03:28:54</time><span class="log-size">28.9 kB (28,909 bytes)</span></li>
+        <li><span class="log-name">art/jalka-kylby.png</span><time>2026-12-27 02:47:38</time><span class="log-size">19.4 kB (19,439 bytes)</span></li>
+        <li><span class="log-name">art/drill-chip.png</span><time>2026-12-27 02:28:41</time><span class="log-size">25.7 kB (25,656 bytes)</span></li>
+        <li><span class="log-name">art/latin-chip.png</span><time>2026-12-27 02:15:26</time><span class="log-size">20.7 kB (20,657 bytes)</span></li>
+        <li><span class="log-name">art/breakbeat-chip.png</span><time>2026-12-27 02:15:09</time><span class="log-size">14.8 kB (14,758 bytes)</span></li>
+        <li><span class="log-name">art/horror-chip.png</span><time>2026-12-27 02:15:08</time><span class="log-size">24.9 kB (24,859 bytes)</span></li>
+        <li><span class="log-name">art/western-chip.png</span><time>2026-12-27 02:15:08</time><span class="log-size">24.5 kB (24,522 bytes)</span></li>
+        <li><span class="log-name">art/dub-chip.png</span><time>2026-12-27 02:13:08</time><span class="log-size">25.4 kB (25,375 bytes)</span></li>
+        <li><span class="log-name">art/dungeon-dark.png</span><time>2026-12-27 02:13:08</time><span class="log-size">23.8 kB (23,836 bytes)</span></li>
+        <li><span class="log-name">art/midnight-swing-20261227-021308-9110.png</span><time>2026-12-27 02:13:08</time><span class="log-size">21.7 kB (21,656 bytes)</span></li>
+        <li><span class="log-name">art/rpg-town.png</span><time>2026-12-27 02:13:08</time><span class="log-size">23.4 kB (23,433 bytes)</span></li>
+        <li><span class="log-name">art/sea-shanty-chip.png</span><time>2026-12-27 02:13:08</time><span class="log-size">21.9 kB (21,899 bytes)</span></li>
+        <li><span class="log-name">art/frozen-falls-20261227-021307-9105.png</span><time>2026-12-27 02:13:07</time><span class="log-size">22.3 kB (22,261 bytes)</span></li>
+        <li><span class="log-name">art/ice-dip-20261227-021307-9101.png</span><time>2026-12-27 02:13:07</time><span class="log-size">22.1 kB (22,103 bytes)</span></li>
+        <li><span class="log-name">art/market-night-20261227-021307-9108.png</span><time>2026-12-27 02:13:07</time><span class="log-size">23.7 kB (23,701 bytes)</span></li>
+        <li><span class="log-name">art/rink-night-20261227-021307-9102.png</span><time>2026-12-27 02:13:07</time><span class="log-size">22.5 kB (22,465 bytes)</span></li>
+        <li><span class="log-name">art/sauna-ferry-20261227-021307-9103.png</span><time>2026-12-27 02:13:07</time><span class="log-size">21.7 kB (21,676 bytes)</span></li>
+        <li><span class="log-name">art/snow-king-20261227-021307-9104.png</span><time>2026-12-27 02:13:07</time><span class="log-size">25.1 kB (25,068 bytes)</span></li>
+        <li><span class="log-name">art/tent-night-20261227-021307-9106.png</span><time>2026-12-27 02:13:07</time><span class="log-size">26.3 kB (26,252 bytes)</span></li>
+        <li><span class="log-name">art/trail-one-20261227-021307-9107.png</span><time>2026-12-27 02:13:07</time><span class="log-size">26.1 kB (26,129 bytes)</span></li>
+        <li><span class="log-name">art/tram-three-20261227-021307-9109.png</span><time>2026-12-27 02:13:07</time><span class="log-size">23.2 kB (23,162 bytes)</span></li>
+        <li><span class="log-name">art/tub-time-20261227-011857-9004.png</span><time>2026-12-27 01:18:57</time><span class="log-size">24.8 kB (24,802 bytes)</span></li>
+        <li><span class="log-name">art/moon-canoe-20261227-011856-9001.png</span><time>2026-12-27 01:18:56</time><span class="log-size">21.5 kB (21,473 bytes)</span></li>
+        <li><span class="log-name">art/picnic-rules-20261227-011856-9002.png</span><time>2026-12-27 01:18:56</time><span class="log-size">24.3 kB (24,279 bytes)</span></li>
+        <li><span class="log-name">art/sled-fast-20261227-011856-9003.png</span><time>2026-12-27 01:18:56</time><span class="log-size">25.2 kB (25,181 bytes)</span></li>
+        <li><span class="log-name">art/nervous-pack.png</span><time>2026-12-26 23:07:34</time><span class="log-size">20.9 kB (20,880 bytes)</span></li>
+        <li><span class="log-name">art/wasted.png</span><time>2026-12-26 23:02:39</time><span class="log-size">16.6 kB (16,636 bytes)</span></li>
+        <li><span class="log-name">art/drunk-pack-party-20261226-172554-0303.png</span><time>2026-12-26 23:02:38</time><span class="log-size">25.1 kB (25,146 bytes)</span></li>
+        <li><span class="log-name">art/funk-chip.png</span><time>2026-12-26 23:02:38</time><span class="log-size">16.5 kB (16,473 bytes)</span></li>
+        <li><span class="log-name">art/keep-5-best-20261226-173042-3646.png</span><time>2026-12-26 23:02:38</time><span class="log-size">27.5 kB (27,502 bytes)</span></li>
+        <li><span class="log-name">art/metal-chip.png</span><time>2026-12-26 23:02:38</time><span class="log-size">16.3 kB (16,345 bytes)</span></li>
+        <li><span class="log-name">art/reggae-chip.png</span><time>2026-12-26 23:02:38</time><span class="log-size">22.7 kB (22,665 bytes)</span></li>
+        <li><span class="log-name">art/cat-astrophe-20261226-172555-0404.png</span><time>2026-12-26 17:25:55</time><span class="log-size">25.6 kB (25,571 bytes)</span></li>
+        <li><span class="log-name">art/night-sauna-20261226-172554-0101.png</span><time>2026-12-26 17:25:54</time><span class="log-size">36.8 kB (36,787 bytes)</span></li>
+      </ol>
+    </details>
+  </section>
+  <!-- CTRL-C-LOGS:END -->
   <section id="page-text" style="margin:10px 4px 18px;padding:12px 16px;background:linear-gradient(180deg,#1b2131,#141824);border:1px solid #262e42;border-radius:16px">
     <p style="margin:0;color:#eef1f7;font-size:0.98rem;line-height:1.5">New songs first. Then all the art. Then the old songs. Newest first.</p>
     <p style="margin:6px 0 0;color:#9aa6bd;font-size:0.9rem">Full music video: best bangers play at the bottom of this page.</p>
@@ -191,25 +768,14 @@ html.art-lightbox-open, body.art-lightbox-open { overflow: hidden; }
   <h2 class="section-title">Slave songs — new retro songs</h2>
   <div class="list" id="slave-songs">
     <!-- SLAVE-CARDS -->
-<section class="song" data-slug="slave-space-shooter-demo-songs-for-game-1-20261231-141501" data-date="2026-12-31" data-source="CTRL-V_SLAVE_SPACE_SHOOTER_DEMO_SONGS_FOR_GAME_1_20261231-141501.mp3" id="song-slave-space-shooter-demo-songs-for-game-1-20261231-141501" data-originality="75.8">
-<h2>SPACE SHOOTER DEMO SONGS_FOR_GAME_1<span class="badge bit">CHIP</span><span class="badge daily">SLAVE</span></h2>
-<p class="meta">Slave song <span class="dot">·</span> Thu 31 Dec 2026 <span class="dot">·</span> Genre SPACE SHOOTER DEMO (main fast loop) Fast arcade chip game loop for a space shooter roguelike <span class="dot">·</span> 184 BPM <span class="dot">·</span> D minor <span class="dot">·</span> 0:42 <span class="dot">·</span> seamless loop 32 bars <span class="dot">·</span> instrumental <span class="dot">·</span> 1.6 MB (1,671,968 bytes)</p>
-<p class="scorecard" data-originality="75.8" data-master-rated="0" data-master-score="0" style="margin:10px 0 0;padding:8px 10px;border:1px solid #2d3650;border-radius:10px;font-size:0.86rem;color:#c7d2e8">Music score <b>93.4/100</b> &middot; melody <b>84</b> &middot; harmony <b>86</b> &middot; rhythm <b>100</b> &middot; arrangement <b>100</b> &middot; mix <b>100</b> &middot; musicality <b>84</b><br>Originality <b>75.8/100</b> <span title="Original: clearly different from its nearest neighbour. Nearest Turbo Heart (85.5% alike); library median nearest-neighbour 92.3% alike.">&middot; Original: clearly different from its nearest neighbour; nearest Turbo Heart (85.5% alike).</span><br><span class="master-taste">Master taste: new song, not rated yet</span><br><span style="color:#9aa6bd">Loop: seamless 32-bar loop (main fast loop), tail and head fit (9/9 loop checks); for the game engine set. Good: four-on-the-floor tight kick, off-beat bass 100% on grid, bright pulse lead, loop seam 9/9. Weak: originality 75.8 is the lowest part.</span></p>
-<audio controls preload="metadata" src="audio/slave-space-shooter-demo-songs-for-game-1-20261231-141501.mp3"></audio>
+<section class="song" data-slug="slave-space-shooter-demo-songs-for-game-4-20261231-141504" data-date="2026-12-31" data-source="CTRL-V_SLAVE_SPACE_SHOOTER_DEMO_SONGS_FOR_GAME_4_20261231-141504.mp3" id="song-slave-space-shooter-demo-songs-for-game-4-20261231-141504" data-originality="98.7">
+<h2>SPACE SHOOTER DEMO SONGS_FOR_GAME_4<span class="badge bit">CHIP</span><span class="badge daily">SLAVE</span></h2>
+<p class="meta">Slave song <span class="dot">·</span> Thu 31 Dec 2026 <span class="dot">·</span> Genre SPACE SHOOTER DEMO (calm ambient loop) Calm ambient breath loop for a space shooter roguelike, soft pads and bell-and-sine lead <span class="dot">·</span> 90 BPM <span class="dot">·</span> D minor <span class="dot">·</span> 0:43 <span class="dot">·</span> seamless loop 16 bars <span class="dot">·</span> instrumental <span class="dot">·</span> 1.6 MB (1,709,585 bytes)</p>
+<p class="scorecard" data-originality="98.7" data-master-rated="0" data-master-score="0" style="margin:10px 0 0;padding:8px 10px;border:1px solid #2d3650;border-radius:10px;font-size:0.86rem;color:#c7d2e8">Music score <b>94.4/100</b> &middot; melody <b>84</b> &middot; harmony <b>92</b> &middot; rhythm <b>100</b> &middot; arrangement <b>100</b> &middot; mix <b>100</b> &middot; musicality <b>86</b><br>Originality <b>98.7/100</b> <span title="Very original: the melody, chords and sound stand apart from the pack. Nearest Turbo Heart (68.2% alike); library median nearest-neighbour 92.3% alike.">&middot; Very original: the melody, chords and sound stand apart from the pack; nearest Turbo Heart (68.2% alike).</span><br><span class="master-taste">Master taste: new song, not rated yet</span><br><span style="color:#9aa6bd">Loop: seamless 16-bar loop (calm ambient loop), tail and head fit (9/9 loop checks); for the game engine set. Good: calm 90 BPM D minor bed, soft bell and sine lead, originality 98.7, loop seam 9/9. Weak: melody 83.6 is the lowest part, highs -19.2 dB rel are close to the -20 limit.</span></p>
+<audio controls preload="metadata" src="audio/slave-space-shooter-demo-songs-for-game-4-20261231-141504.mp3"></audio>
 <div class="row">
-  <button class="btn play" type="button" onclick="toggle(this, 'slave-space-shooter-demo-songs-for-game-1-20261231-141501.mp3')">▶ Play</button>
-  <a class="btn dl" href="audio/slave-space-shooter-demo-songs-for-game-1-20261231-141501.mp3" download="CTRL-V_SLAVE_SPACE_SHOOTER_DEMO_SONGS_FOR_GAME_1_20261231-141501.mp3">Download MP3</a>
-</div>
-</section>
-
-<section class="song" data-slug="slave-space-shooter-demo-songs-for-game-2-20261231-141502" data-date="2026-12-31" data-source="CTRL-V_SLAVE_SPACE_SHOOTER_DEMO_SONGS_FOR_GAME_2_20261231-141502.mp3" id="song-slave-space-shooter-demo-songs-for-game-2-20261231-141502" data-originality="70.6">
-<h2>SPACE SHOOTER DEMO SONGS_FOR_GAME_2<span class="badge bit">CHIP</span><span class="badge daily">SLAVE</span></h2>
-<p class="meta">Slave song <span class="dot">·</span> Thu 31 Dec 2026 <span class="dot">·</span> Genre SPACE SHOOTER DEMO (faster chase loop) Fastest arcade chase loop for a space shooter roguelike, low octave bass gallop <span class="dot">·</span> 200 BPM <span class="dot">·</span> F# minor <span class="dot">·</span> 0:38 <span class="dot">·</span> seamless loop 32 bars <span class="dot">·</span> instrumental <span class="dot">·</span> 1.5 MB (1,538,221 bytes)</p>
-<p class="scorecard" data-originality="70.6" data-master-rated="0" data-master-score="0" style="margin:10px 0 0;padding:8px 10px;border:1px solid #2d3650;border-radius:10px;font-size:0.86rem;color:#c7d2e8">Music score <b>93.4/100</b> &middot; melody <b>85</b> &middot; harmony <b>86</b> &middot; rhythm <b>100</b> &middot; arrangement <b>100</b> &middot; mix <b>100</b> &middot; musicality <b>84</b><br>Originality <b>70.6/100</b> <span title="Original: clearly different from its nearest neighbour. Nearest Sunshine Sprite (87.1% alike); library median nearest-neighbour 92.3% alike.">&middot; Original: clearly different from its nearest neighbour; nearest Sunshine Sprite (87.1% alike).</span><br><span class="master-taste">Master taste: new song, not rated yet</span><br><span style="color:#9aa6bd">Loop: seamless 32-bar loop (faster chase loop), tail and head fit (9/9 loop checks); for the game engine set. Good: 200 BPM F# minor drive, low octave bass 100% on grid, staccato lead, loop seam 9/9. Weak: originality 70.6 is the lowest part.</span></p>
-<audio controls preload="metadata" src="audio/slave-space-shooter-demo-songs-for-game-2-20261231-141502.mp3"></audio>
-<div class="row">
-  <button class="btn play" type="button" onclick="toggle(this, 'slave-space-shooter-demo-songs-for-game-2-20261231-141502.mp3')">▶ Play</button>
-  <a class="btn dl" href="audio/slave-space-shooter-demo-songs-for-game-2-20261231-141502.mp3" download="CTRL-V_SLAVE_SPACE_SHOOTER_DEMO_SONGS_FOR_GAME_2_20261231-141502.mp3">Download MP3</a>
+  <button class="btn play" type="button" onclick="toggle(this, 'slave-space-shooter-demo-songs-for-game-4-20261231-141504.mp3')">▶ Play</button>
+  <a class="btn dl" href="audio/slave-space-shooter-demo-songs-for-game-4-20261231-141504.mp3" download="CTRL-V_SLAVE_SPACE_SHOOTER_DEMO_SONGS_FOR_GAME_4_20261231-141504.mp3">Download MP3</a>
 </div>
 </section>
 
@@ -224,14 +790,25 @@ html.art-lightbox-open, body.art-lightbox-open { overflow: hidden; }
 </div>
 </section>
 
-<section class="song" data-slug="slave-space-shooter-demo-songs-for-game-4-20261231-141504" data-date="2026-12-31" data-source="CTRL-V_SLAVE_SPACE_SHOOTER_DEMO_SONGS_FOR_GAME_4_20261231-141504.mp3" id="song-slave-space-shooter-demo-songs-for-game-4-20261231-141504" data-originality="98.7">
-<h2>SPACE SHOOTER DEMO SONGS_FOR_GAME_4<span class="badge bit">CHIP</span><span class="badge daily">SLAVE</span></h2>
-<p class="meta">Slave song <span class="dot">·</span> Thu 31 Dec 2026 <span class="dot">·</span> Genre SPACE SHOOTER DEMO (calm ambient loop) Calm ambient breath loop for a space shooter roguelike, soft pads and bell-and-sine lead <span class="dot">·</span> 90 BPM <span class="dot">·</span> D minor <span class="dot">·</span> 0:43 <span class="dot">·</span> seamless loop 16 bars <span class="dot">·</span> instrumental <span class="dot">·</span> 1.6 MB (1,709,585 bytes)</p>
-<p class="scorecard" data-originality="98.7" data-master-rated="0" data-master-score="0" style="margin:10px 0 0;padding:8px 10px;border:1px solid #2d3650;border-radius:10px;font-size:0.86rem;color:#c7d2e8">Music score <b>94.4/100</b> &middot; melody <b>84</b> &middot; harmony <b>92</b> &middot; rhythm <b>100</b> &middot; arrangement <b>100</b> &middot; mix <b>100</b> &middot; musicality <b>86</b><br>Originality <b>98.7/100</b> <span title="Very original: the melody, chords and sound stand apart from the pack. Nearest Turbo Heart (68.2% alike); library median nearest-neighbour 92.3% alike.">&middot; Very original: the melody, chords and sound stand apart from the pack; nearest Turbo Heart (68.2% alike).</span><br><span class="master-taste">Master taste: new song, not rated yet</span><br><span style="color:#9aa6bd">Loop: seamless 16-bar loop (calm ambient loop), tail and head fit (9/9 loop checks); for the game engine set. Good: calm 90 BPM D minor bed, soft bell and sine lead, originality 98.7, loop seam 9/9. Weak: melody 83.6 is the lowest part, highs -19.2 dB rel are close to the -20 limit.</span></p>
-<audio controls preload="metadata" src="audio/slave-space-shooter-demo-songs-for-game-4-20261231-141504.mp3"></audio>
+<section class="song" data-slug="slave-space-shooter-demo-songs-for-game-2-20261231-141502" data-date="2026-12-31" data-source="CTRL-V_SLAVE_SPACE_SHOOTER_DEMO_SONGS_FOR_GAME_2_20261231-141502.mp3" id="song-slave-space-shooter-demo-songs-for-game-2-20261231-141502" data-originality="70.6">
+<h2>SPACE SHOOTER DEMO SONGS_FOR_GAME_2<span class="badge bit">CHIP</span><span class="badge daily">SLAVE</span></h2>
+<p class="meta">Slave song <span class="dot">·</span> Thu 31 Dec 2026 <span class="dot">·</span> Genre SPACE SHOOTER DEMO (faster chase loop) Fastest arcade chase loop for a space shooter roguelike, low octave bass gallop <span class="dot">·</span> 200 BPM <span class="dot">·</span> F# minor <span class="dot">·</span> 0:38 <span class="dot">·</span> seamless loop 32 bars <span class="dot">·</span> instrumental <span class="dot">·</span> 1.5 MB (1,538,221 bytes)</p>
+<p class="scorecard" data-originality="70.6" data-master-rated="0" data-master-score="0" style="margin:10px 0 0;padding:8px 10px;border:1px solid #2d3650;border-radius:10px;font-size:0.86rem;color:#c7d2e8">Music score <b>93.4/100</b> &middot; melody <b>85</b> &middot; harmony <b>86</b> &middot; rhythm <b>100</b> &middot; arrangement <b>100</b> &middot; mix <b>100</b> &middot; musicality <b>84</b><br>Originality <b>70.6/100</b> <span title="Original: clearly different from its nearest neighbour. Nearest Sunshine Sprite (87.1% alike); library median nearest-neighbour 92.3% alike.">&middot; Original: clearly different from its nearest neighbour; nearest Sunshine Sprite (87.1% alike).</span><br><span class="master-taste">Master taste: new song, not rated yet</span><br><span style="color:#9aa6bd">Loop: seamless 32-bar loop (faster chase loop), tail and head fit (9/9 loop checks); for the game engine set. Good: 200 BPM F# minor drive, low octave bass 100% on grid, staccato lead, loop seam 9/9. Weak: originality 70.6 is the lowest part.</span></p>
+<audio controls preload="metadata" src="audio/slave-space-shooter-demo-songs-for-game-2-20261231-141502.mp3"></audio>
 <div class="row">
-  <button class="btn play" type="button" onclick="toggle(this, 'slave-space-shooter-demo-songs-for-game-4-20261231-141504.mp3')">▶ Play</button>
-  <a class="btn dl" href="audio/slave-space-shooter-demo-songs-for-game-4-20261231-141504.mp3" download="CTRL-V_SLAVE_SPACE_SHOOTER_DEMO_SONGS_FOR_GAME_4_20261231-141504.mp3">Download MP3</a>
+  <button class="btn play" type="button" onclick="toggle(this, 'slave-space-shooter-demo-songs-for-game-2-20261231-141502.mp3')">▶ Play</button>
+  <a class="btn dl" href="audio/slave-space-shooter-demo-songs-for-game-2-20261231-141502.mp3" download="CTRL-V_SLAVE_SPACE_SHOOTER_DEMO_SONGS_FOR_GAME_2_20261231-141502.mp3">Download MP3</a>
+</div>
+</section>
+
+<section class="song" data-slug="slave-space-shooter-demo-songs-for-game-1-20261231-141501" data-date="2026-12-31" data-source="CTRL-V_SLAVE_SPACE_SHOOTER_DEMO_SONGS_FOR_GAME_1_20261231-141501.mp3" id="song-slave-space-shooter-demo-songs-for-game-1-20261231-141501" data-originality="75.8">
+<h2>SPACE SHOOTER DEMO SONGS_FOR_GAME_1<span class="badge bit">CHIP</span><span class="badge daily">SLAVE</span></h2>
+<p class="meta">Slave song <span class="dot">·</span> Thu 31 Dec 2026 <span class="dot">·</span> Genre SPACE SHOOTER DEMO (main fast loop) Fast arcade chip game loop for a space shooter roguelike <span class="dot">·</span> 184 BPM <span class="dot">·</span> D minor <span class="dot">·</span> 0:42 <span class="dot">·</span> seamless loop 32 bars <span class="dot">·</span> instrumental <span class="dot">·</span> 1.6 MB (1,671,968 bytes)</p>
+<p class="scorecard" data-originality="75.8" data-master-rated="0" data-master-score="0" style="margin:10px 0 0;padding:8px 10px;border:1px solid #2d3650;border-radius:10px;font-size:0.86rem;color:#c7d2e8">Music score <b>93.4/100</b> &middot; melody <b>84</b> &middot; harmony <b>86</b> &middot; rhythm <b>100</b> &middot; arrangement <b>100</b> &middot; mix <b>100</b> &middot; musicality <b>84</b><br>Originality <b>75.8/100</b> <span title="Original: clearly different from its nearest neighbour. Nearest Turbo Heart (85.5% alike); library median nearest-neighbour 92.3% alike.">&middot; Original: clearly different from its nearest neighbour; nearest Turbo Heart (85.5% alike).</span><br><span class="master-taste">Master taste: new song, not rated yet</span><br><span style="color:#9aa6bd">Loop: seamless 32-bar loop (main fast loop), tail and head fit (9/9 loop checks); for the game engine set. Good: four-on-the-floor tight kick, off-beat bass 100% on grid, bright pulse lead, loop seam 9/9. Weak: originality 75.8 is the lowest part.</span></p>
+<audio controls preload="metadata" src="audio/slave-space-shooter-demo-songs-for-game-1-20261231-141501.mp3"></audio>
+<div class="row">
+  <button class="btn play" type="button" onclick="toggle(this, 'slave-space-shooter-demo-songs-for-game-1-20261231-141501.mp3')">▶ Play</button>
+  <a class="btn dl" href="audio/slave-space-shooter-demo-songs-for-game-1-20261231-141501.mp3" download="CTRL-V_SLAVE_SPACE_SHOOTER_DEMO_SONGS_FOR_GAME_1_20261231-141501.mp3">Download MP3</a>
 </div>
 </section>
 
@@ -1461,31 +2038,31 @@ html.art-lightbox-open, body.art-lightbox-open { overflow: hidden; }
 <!-- SLAVE-ART-GALLERY-START -->
   <h2 class="section-title">Slave art — Night Sauna Radio</h2>
   <div class="art-grid" id="slave-art">
-<figure class="art-card" data-created="2026-12-31T14:15:01">
-<div class="art-media">
-<img class="art-still" src="art/space-shooter-demo-1.png" alt="SPACE SHOOTER DEMO SONGS_FOR_GAME_1 pixel art" loading="lazy" width="512" height="512">
-</div>
-<figcaption><b>SPACE SHOOTER DEMO SONGS_FOR_GAME_1</b><span>cover · 2026-12-31 · Night Sauna Radio-style pixel cover art for the main fast loop: deep blue space, orange fighter firing on three alien ships, ringed planet, asteroids. Tag MAIN FAST LOOP, 184 BPM D MINOR.</span></figcaption>
-</figure>
-<figure class="art-card" data-created="2026-12-31T14:15:02">
-<div class="art-media">
-<img class="art-still" src="art/space-shooter-demo-2.png" alt="SPACE SHOOTER DEMO SONGS_FOR_GAME_2 pixel art" loading="lazy" width="512" height="512">
-</div>
-<figcaption><b>SPACE SHOOTER DEMO SONGS_FOR_GAME_2</b><span>cover · 2026-12-31 · Night Sauna Radio-style pixel cover art for the faster chase loop: purple space, speed streaks, pink fighter chasing four alien ships, comet, asteroids. Tag FASTER CHASE LOOP, 200 BPM F# MINOR.</span></figcaption>
-</figure>
-<figure class="art-card" data-created="2026-12-31T14:15:03">
-<div class="art-media">
-<img class="art-still" src="art/space-shooter-demo-3.png" alt="SPACE SHOOTER DEMO SONGS_FOR_GAME_3 pixel art" loading="lazy" width="512" height="512">
-</div>
-<figcaption><b>SPACE SHOOTER DEMO SONGS_FOR_GAME_3</b><span>cover · 2026-12-31 · Night Sauna Radio-style pixel cover art for the boss / intense loop: dark red space, huge alien mothership, red lasers, small blue fighter shooting, asteroids. Tag BOSS / INTENSE LOOP, 196 BPM C MINOR.</span></figcaption>
-</figure>
 <figure class="art-card" data-created="2026-12-31T14:15:04">
 <div class="art-media">
 <img class="art-still" src="art/space-shooter-demo-4.png" alt="SPACE SHOOTER DEMO SONGS_FOR_GAME_4 pixel art" loading="lazy" width="512" height="512">
 </div>
 <figcaption><b>SPACE SHOOTER DEMO SONGS_FOR_GAME_4</b><span>cover · 2026-12-31 · Night Sauna Radio-style pixel cover art for the calm ambient loop: calm teal space, big ringed planet, sleeping nebula, crescent moon, small grey ship drifting. Tag CALM AMBIENT LOOP, 90 BPM D MINOR.</span></figcaption>
 </figure>
-<figure class="art-card" data-created="2026-12-31T01:43:30">
+    <figure class="art-card" data-created="2026-12-31T14:15:03">
+<div class="art-media">
+<img class="art-still" src="art/space-shooter-demo-3.png" alt="SPACE SHOOTER DEMO SONGS_FOR_GAME_3 pixel art" loading="lazy" width="512" height="512">
+</div>
+<figcaption><b>SPACE SHOOTER DEMO SONGS_FOR_GAME_3</b><span>cover · 2026-12-31 · Night Sauna Radio-style pixel cover art for the boss / intense loop: dark red space, huge alien mothership, red lasers, small blue fighter shooting, asteroids. Tag BOSS / INTENSE LOOP, 196 BPM C MINOR.</span></figcaption>
+</figure>
+    <figure class="art-card" data-created="2026-12-31T14:15:02">
+<div class="art-media">
+<img class="art-still" src="art/space-shooter-demo-2.png" alt="SPACE SHOOTER DEMO SONGS_FOR_GAME_2 pixel art" loading="lazy" width="512" height="512">
+</div>
+<figcaption><b>SPACE SHOOTER DEMO SONGS_FOR_GAME_2</b><span>cover · 2026-12-31 · Night Sauna Radio-style pixel cover art for the faster chase loop: purple space, speed streaks, pink fighter chasing four alien ships, comet, asteroids. Tag FASTER CHASE LOOP, 200 BPM F# MINOR.</span></figcaption>
+</figure>
+    <figure class="art-card" data-created="2026-12-31T14:15:01">
+<div class="art-media">
+<img class="art-still" src="art/space-shooter-demo-1.png" alt="SPACE SHOOTER DEMO SONGS_FOR_GAME_1 pixel art" loading="lazy" width="512" height="512">
+</div>
+<figcaption><b>SPACE SHOOTER DEMO SONGS_FOR_GAME_1</b><span>cover · 2026-12-31 · Night Sauna Radio-style pixel cover art for the main fast loop: deep blue space, orange fighter firing on three alien ships, ringed planet, asteroids. Tag MAIN FAST LOOP, 184 BPM D MINOR.</span></figcaption>
+</figure>
+    <figure class="art-card" data-created="2026-12-31T01:43:30">
 <div class="art-media">
 <img class="art-still" src="art/calm-storm.png" alt="CALM STORM pixel art" loading="lazy" width="512" height="512">
 </div>
@@ -2460,15 +3037,15 @@ html.art-lightbox-open, body.art-lightbox-open { overflow: hidden; }
 <h2 class="section-title">Song of the day</h2>
 <div class="list" id="daily">
 <!-- DAILY-CARDS -->
-    <section class="song daily" data-date="2026-12-31">
-      <h2>SKY MODULE<span class="badge module">MODULE</span><span class="badge daily">DAILY</span></h2>
-      <p class="meta">Song of the day <span class="dot">·</span> Thu 31 Dec 2026 <span class="dot">·</span> Fast tracker module <span class="dot">·</span> 166 BPM <span class="dot">·</span> D minor <span class="dot">·</span> 2:07 <span class="dot">·</span> instrumental</p>
-      <audio controls preload="metadata" src="audio/daily-sky-20261231.mp3"></audio>
-      <div class="row">
-        <button class="btn play" type="button" onclick="toggle(this, 'daily-sky-20261231.mp3')">▶ Play</button>
-        <a class="btn dl" href="audio/daily-sky-20261231.mp3" download="CTRL-V_DAILY_SKY_MODULE_20261231.mp3">Download MP3</a>
-      </div>
-    </section>
+<section class="song daily" data-date="2026-12-31">
+<h2>SKY MODULE<span class="badge module">MODULE</span><span class="badge daily">DAILY</span></h2>
+<p class="meta">Song of the day <span class="dot">·</span> Thu 31 Dec 2026 <span class="dot">·</span> Fast tracker module <span class="dot">·</span> 166 BPM <span class="dot">·</span> D minor <span class="dot">·</span> 2:07 <span class="dot">·</span> instrumental</p>
+<audio controls preload="metadata" src="audio/daily-sky-20261231.mp3"></audio>
+<div class="row">
+<button class="btn play" type="button" onclick="toggle(this, 'daily-sky-20261231.mp3')">▶ Play</button>
+<a class="btn dl" href="audio/daily-sky-20261231.mp3" download="CTRL-V_DAILY_SKY_MODULE_20261231.mp3">Download MP3</a>
+</div>
+</section>
 <section class="song daily" data-date="2026-12-30">
 <h2>RAVE WING<span class="badge rave">RAVE</span><span class="badge daily">DAILY</span></h2>
 <p class="meta">Song of the day <span class="dot">·</span> Wed 30 Dec 2026 <span class="dot">·</span> Happy-hardcore rave <span class="dot">·</span> 185 BPM <span class="dot">·</span> B minor <span class="dot">·</span> 1:33 <span class="dot">·</span> instrumental</p>
@@ -2722,7 +3299,7 @@ html.art-lightbox-open, body.art-lightbox-open { overflow: hidden; }
   <p style="margin:8px 4px 0;color:#9aa6bd;font-size:0.9rem">11 master-rated 4–5 songs back to back · 20:24 · 103.3 MB (98.52 MiB, 103,302,241 bytes) · AI ALERT intro · 1080p 30 fps · AAC 256k · audio at −14 LUFS</p>
   </section>
   <!-- CTRLV-VIDEO-END -->
-<footer>CTRL-V · MP3 320 kbps · one new song every day · loops best on headphones or a speaker.</footer>
+<footer>CTRL-C · MP3 320 kbps · one new song every day · loops best on headphones or a speaker.</footer>
 </main>
 <script>
   var players = document.querySelectorAll("audio");

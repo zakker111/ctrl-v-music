@@ -1,0 +1,43 @@
+# CTRL-V BEST BANGERS — full music video (the shipped 11-song setup)
+# Songs: title or MP3 path. Optional: | start=0:30 | end=1:00 | art=NIGHT SAUNA
+# Art: one art name or loop file per song (in song order).
+title: CTRL-V BEST BANGERS
+brand: CTRL-V
+tagline: BEST BANGERS
+subtitle: MASTER RATED 4-5 / 5
+output: slave-workspace/videos/ctrl-v-best-bangers.mp4
+poster: slave-workspace/videos/ctrl-v-best-bangers-poster.jpg
+target_mb: 99.5
+loudness: -14
+true_peak: -1
+intro: on
+intro_seconds: 5.5
+transition_s: 0.5
+frame_sheet: on
+preview: off
+
+songs:
+MIXABDANT
+TURBO HEART
+COMET RUSH
+WTF_MACHINE
+JUNGLE FURY
+IRON ENGINE
+RAVE WING
+PASTE THE FUTURE
+PIXEL HEART
+100ЛИЦЯ (STO LITSA)
+ALL IN
+
+art:
+NIGHT SAUNA
+SLED FAST
+KEEP 5 BEST
+TUB TIME
+DRUNK PACK PARTY
+TRAIL ONE
+RINK NIGHT
+TRAM THREE
+MOON CANOE
+MIDNIGHT SWING
+SAUNA FERRY

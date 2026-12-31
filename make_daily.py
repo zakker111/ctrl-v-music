@@ -108,6 +108,14 @@ def publish(site_dir, cfg, mp3, duration_s):
                        key_name=cfg["key_name"], mmss=mmss(duration_s), slug=cfg["slug"],
                        stem=cfg["stem"])
     html = html.replace(MARKER, MARKER + "\n" + card, 1)
+    try:
+        page_tools = ROOT / "makers" / "page"
+        if str(page_tools) not in sys.path:
+            sys.path.insert(0, str(page_tools))
+        import ctrlv_page as _ctrlv_page
+        html = _ctrlv_page.refresh_log_cards(html, site_dir)
+    except Exception:  # noqa: BLE001 - the song card still publishes without logs
+        pass
     index.write_text(html, encoding="utf-8")
     return dst, index
 
