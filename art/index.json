@@ -1,6 +1,6 @@
 {
  "format": "slave-art-gallery-1",
- "updated": "2026-12-31T18:21:12",
+ "updated": "2026-12-31T18:43:44",
  "arts": [
   {
    "title": "NIGHT SAUNA",
@@ -4110,6 +4110,59 @@
    "drinking": 3,
    "caption": "DRUM AND BASS CHIP 3",
    "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/drum-and-bass-chip-3.png"
+  },
+  {
+   "title": "TRAP CHIP 4",
+   "prompt": "cover art for TRAP CHIP 4, TRAP CHIP style, cold, slow mood, In the moonlight, a cat perches on the roof, its eyes watching the world",
+   "date": "2027-01-04",
+   "created": "2027-01-04T03:00:00",
+   "seed": 1773252806,
+   "description": "Night Sauna Radio-style pixel cover art for Trap Chip 4: cat on the roof scene; with grey cat; calm drinking mood; a big moon with a face; funny line \"NO DOGS ALLOWED ON THE ROOF\".",
+   "kind": "cover",
+   "source": "auto",
+   "auto": true,
+   "file": "trap-chip-4.png",
+   "width": 512,
+   "height": 512,
+   "style": "sauna",
+   "style_score": 0.9112,
+   "bubble_check": {
+    "ok": true,
+    "count": 3,
+    "issues": []
+   },
+   "bubble_owner_check": {
+    "ok": true,
+    "count": 2,
+    "issues": [],
+    "owners": [
+     "cat",
+     "cat"
+    ]
+   },
+   "bubbles": [
+    {
+     "text": "MEOW!",
+     "owner": "cat"
+    },
+    {
+     "text": "OOPS!",
+     "owner": "cat"
+    }
+   ],
+   "scene": "cat on the roof",
+   "scene_key": "cat_roof",
+   "layout": "mirror:20:-34:1.22",
+   "cast": [
+    "cat"
+   ],
+   "funny": "NO DOGS ALLOWED ON THE ROOF",
+   "recipe": "scene2:cat_roof",
+   "mood": "love",
+   "face": "wink",
+   "drinking": 1,
+   "caption": "TRAP CHIP 4",
+   "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/trap-chip-4.png"
   }
  ]
 }
