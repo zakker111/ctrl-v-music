@@ -1,6 +1,6 @@
 {
  "format": "slave-art-gallery-1",
- "updated": "2026-12-31T00:24:01",
+ "updated": "2026-12-31T18:21:12",
  "arts": [
   {
    "title": "NIGHT SAUNA",
@@ -4046,6 +4046,70 @@
    "drinking": 2,
    "caption": "BRIGHT SIDE",
    "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/sun-sets-sky-20261231-002354-6435.png"
+  },
+  {
+   "title": "DRUM AND BASS CHIP 3",
+   "prompt": "cover art for DRUM AND BASS CHIP 3, DRUM AND BASS CHIP style, rush mood, Stay in the 2026's nostalgia with the 2027's retro vibes. A night of disco with DJs and dancers.",
+   "date": "2027-01-02",
+   "created": "2027-01-02T03:00:00",
+   "seed": 1198398715,
+   "description": "Night Sauna Radio-style pixel cover art for Drum And Bass Chip 3: pixel dance floor under the disco moon scene; with grey cat, brown owl; wasted drinking mood; a big moon with a face; funny line \"SCRATCH THE NIGHT\".",
+   "kind": "cover",
+   "source": "auto",
+   "auto": true,
+   "file": "drum-and-bass-chip-3.png",
+   "width": 512,
+   "height": 512,
+   "style": "sauna",
+   "style_score": 0.8872,
+   "bubble_check": {
+    "ok": true,
+    "count": 7,
+    "issues": []
+   },
+   "bubble_owner_check": {
+    "ok": true,
+    "count": 4,
+    "issues": [],
+    "owners": [
+     "cat",
+     "cat",
+     "owl",
+     "owl"
+    ]
+   },
+   "bubbles": [
+    {
+     "text": "HANDS UP!",
+     "owner": "cat"
+    },
+    {
+     "text": "DROP IT!",
+     "owner": "cat"
+    },
+    {
+     "text": "SCRATCH!",
+     "owner": "owl"
+    },
+    {
+     "text": "WHEE!",
+     "owner": "owl"
+    }
+   ],
+   "scene": "pixel dance floor under the disco moon",
+   "scene_key": "pixel_paradise",
+   "layout": "plain:-20:24:0.8",
+   "cast": [
+    "cat",
+    "owl"
+   ],
+   "funny": "SCRATCH THE NIGHT",
+   "recipe": "scene2:pixel_paradise",
+   "mood": "wild",
+   "face": "laugh",
+   "drinking": 3,
+   "caption": "DRUM AND BASS CHIP 3",
+   "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/drum-and-bass-chip-3.png"
   }
  ]
 }
