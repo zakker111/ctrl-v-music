@@ -11,13 +11,13 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          persist-credentials: true
       - name: Remove long paragraph
         run: |
           python3 - <<'PY'
-          import re
           p = 'index.html'
           s = open(p).read()
-          # Remove any <p>...</p> line containing the long description
           lines = s.splitlines(keepends=True)
           out = []
           for line in lines:
@@ -32,5 +32,6 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add index.html
-          git diff --cached --quiet || git commit -m "Remove long description paragraph from CTRL-C page header"
-          git push
+          git diff --cached --quiet && echo "nothing to commit" && exit 0
+          git commit -m "Remove long description paragraph from CTRL-C page header"
+          git push origin main
