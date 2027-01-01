@@ -1,6 +1,6 @@
 {
  "format": "slave-art-gallery-1",
- "updated": "2027-01-01T00:21:35",
+ "updated": "2027-01-02T00:01:40",
  "arts": [
   {
    "title": "NIGHT SAUNA",
@@ -4270,6 +4270,59 @@
    "drinking": 2,
    "caption": "ONE MORE ROUND",
    "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/jaska-lets-go-20270101-002131-5419.png"
+  },
+  {
+   "title": "LATIN CHIP RPG",
+   "prompt": "cover art for latin chip rpg town remix platformer happy remix, platformer happy style, happy mood, retro pixel art",
+   "date": "2027-01-02",
+   "created": "2027-01-02T00:01:11",
+   "seed": 1939709262,
+   "description": "Night Sauna Radio-style pixel art for Latin Chip Rpg: night sauna scene; with brown owl; tipsy drinking mood; a big moon with a face; funny line \"THE CABIN IS FULL, THE BAR IS OPEN\".",
+   "kind": "art",
+   "source": "idle-auto",
+   "auto": true,
+   "file": "latin-chip-rpg-20270102-000111-9262.png",
+   "width": 512,
+   "height": 512,
+   "style": "sauna",
+   "style_score": 0.9092,
+   "bubble_check": {
+    "ok": true,
+    "count": 5,
+    "issues": []
+   },
+   "bubble_owner_check": {
+    "ok": true,
+    "count": 2,
+    "issues": [],
+    "owners": [
+     "owl",
+     "owl"
+    ]
+   },
+   "bubbles": [
+    {
+     "text": "HOOT!",
+     "owner": "owl"
+    },
+    {
+     "text": "HIC!",
+     "owner": "owl"
+    }
+   ],
+   "scene": "night sauna",
+   "scene_key": "night_sauna",
+   "layout": "mirror:0:14:0.96",
+   "cast": [
+    "owl"
+   ],
+   "funny": "THE CABIN IS FULL, THE BAR IS OPEN",
+   "recipe": "scene2:night_sauna",
+   "mood": "happy",
+   "face": "happy",
+   "drinking": 2,
+   "caption": "SAUNA NIGHT",
+   "path": "/home/jaska/Desktop/Freebu_Buffy_chat/hardcoded-music/gallery/latin-chip-rpg-20270102-000111-9262.png"
   }
  ]
 }
